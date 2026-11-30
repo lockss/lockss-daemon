@@ -19707,7 +19707,7 @@
        #journal_id = glr
        #continues = 1097-5349
 
-       au < manifest ; exists ; 2017 ; Gaming Law Review Volume 21 ; 21 ; glra ; https://journals.sagepub.com/ ; >
+       au < manifest ; exists ; 2017 ; Gaming Law Review Volume 21 [a] ; 21 ; glra ; https://journals.sagepub.com/ ; >
        au < manifest ; exists ; 2018 ; Gaming Law Review Volume 22 ; 22 ; glra ; https://journals.sagepub.com/ ; >
        au < manifest ; exists ; 2019 ; Gaming Law Review Volume 23 ; 23 ; glra ; https://journals.sagepub.com/ ; >
        au < manifest ; exists ; 2020 ; Gaming Law Review Volume 24 ; 24 ; glra ; https://journals.sagepub.com/ ; >
@@ -19733,7 +19733,7 @@
        #continues = 1092-1885
        #continued_by = 2572-5300
 
-      au < manifest ; exists ; 2008 ; Gaming Law Review and Economics Volume 12 ; 12 ; glrb ; https://journals.sagepub.com/ ; >
+      au < manifest ; exists ; 2008 ; Gaming Law Review and Economics Volume 12 [2008] ; 12 ; glrb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2009 ; Gaming Law Review and Economics Volume 13 ; 13 ; glrb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2010 ; Gaming Law Review and Economics Volume 14 ; 14 ; glrb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2011 ; Gaming Law Review and Economics Volume 15 ; 15 ; glrb ; https://journals.sagepub.com/ ; >
@@ -19742,6 +19742,7 @@
       au < manifest ; exists ; 2014 ; Gaming Law Review and Economics Volume 18 ; 18 ; glrb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2015 ; Gaming Law Review and Economics Volume 19 ; 19 ; glrb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2016 ; Gaming Law Review and Economics Volume 20 ; 20 ; glrb ; https://journals.sagepub.com/ ; >
+      au < exists ; exists ; 2017 ; Gaming Law Review and Economics Volume 21 [b] ; 21 ; glrb ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -19768,6 +19769,7 @@
       au < manifest ; exists ; 2005 ; Gaming Law Review Volume 9 ; 9 ; glrc ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2006 ; Gaming Law Review Volume 10 ; 10 ; glrc ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2007 ; Gaming Law Review Volume 11 ; 11 ; glrc ; https://journals.sagepub.com/ ; >
+      au < exists ; exists ; 2007 ; Gaming Law Review Volume 12 [2007] ; 12 ; glrc ; https://journals.sagepub.com/ ; >
 
   }
 
