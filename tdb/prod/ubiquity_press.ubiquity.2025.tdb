@@ -133,6 +133,22 @@
   {
 
       title <
+        name = Energy Demand ;
+        eissn = 3119-4044
+      >
+
+      comment[publisher] = European Council for an Energy Efficient Economy
+      #param[base_url] = https://energydemand.org/
+      nondefparam[base_url2] = https://account.energydemand.org/
+      nondefparam[journal_id] = eceee-j-edejsederu
+
+      au < exists ; 2026 ; 1 ; Energy Demand Volume 2026 ; 2026 ; 1 ; European Council for an Energy Efficient Economy ;  ; https://energydemand.org/ >
+
+  }
+
+  {
+
+      title <
         name = Steiner Studies ;
         eissn = 2698-217X
       >
