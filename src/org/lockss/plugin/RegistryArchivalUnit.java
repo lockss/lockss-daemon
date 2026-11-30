@@ -180,6 +180,12 @@ public class RegistryArchivalUnit extends BaseArchivalUnit {
 	log.warning("recomputeRegName", e);
       }
       return null;
+    } catch (RuntimeException e) {
+      // The name is used in comparators and log messages; an unexpected
+      // error reading the start page mustn't propagate to those callers.
+      // recomputeRegName is left true so the next call tries again.
+      log.warning("recomputeRegName", e);
+      return null;
     }
   }
 

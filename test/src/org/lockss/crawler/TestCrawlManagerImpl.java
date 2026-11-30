@@ -33,6 +33,8 @@ in this Software without prior written authorization from Stanford University.
 package org.lockss.crawler;
 
 import java.util.*;
+import java.util.concurrent.atomic.AtomicInteger;
+
 import junit.framework.Test;
 import org.lockss.util.*;
 import org.lockss.test.*;
@@ -1746,6 +1748,43 @@ public class TestCrawlManagerImpl extends LockssTestCase {
       assertEquals(1, crawlManager.getCrawlPoolSize("foopool"));
     }
 
+    // An unexpected exception while starting crawls mustn't end the
+    // crawl starter thread, which would cause the daemon to exit
+    public void testCrawlStarterSurvivesRuntimeException(boolean odc)
+        throws Exception {
+      Properties p = new Properties();
+      p.put(CrawlManagerImpl.PARAM_USE_ODC, odc ? "true" : "false");
+      p.put(CrawlManagerImpl.PARAM_START_CRAWLS_INITIAL_DELAY, "10");
+      p.put(CrawlManagerImpl.PARAM_START_CRAWLS_INTERVAL, "10");
+      p.put(CrawlManagerImpl.PARAM_QUEUE_EMPTY_SLEEP, "10");
+      ConfigurationUtil.addFromProps(p);
+      crawlManager.crawlStarterErrorSleep = 10;
+      crawlManager.startThrows = 2;
+      crawlManager.ausStartedSem = new OneShotSemaphore();
+      crawlManager.ausStartedSem.fill();
+      crawlManager.startService();
+
+      // Two attempts throw; the starter must go on to make more
+      Deadline until = Deadline.in(TIMEOUT_SHOULDNT);
+      while (crawlManager.startAttempts.get() < 4 && !until.expired()) {
+        crawlManager.startAttemptSem.take(100);
+      }
+      assertEquals(0, crawlManager.startThrows);
+      assertTrue("Crawl starter didn't continue after exception: " +
+              crawlManager.startAttempts.get() + " attempts",
+          crawlManager.startAttempts.get() >= 4);
+    }
+
+    public void testCrawlStarterSurvivesRuntimeExceptionOdc()
+        throws Exception {
+      testCrawlStarterSurvivesRuntimeException(true);
+    }
+
+    public void testCrawlStarterSurvivesRuntimeExceptionNonOdc()
+        throws Exception {
+      testCrawlStarterSurvivesRuntimeException(false);
+    }
+
     public void testOdcCrawlStarter() {
       int num = 15;
       int tot = num+1;
@@ -2063,6 +2102,31 @@ public class TestCrawlManagerImpl extends LockssTestCase {
 	removeFromRunningCrawls(crawler);
 	auCrawlerMap.remove(au);
       }
+    }
+
+    volatile int startThrows = 0;
+    AtomicInteger startAttempts = new AtomicInteger();
+    SimpleBinarySemaphore startAttemptSem = new SimpleBinarySemaphore();
+
+    private void startAttempt() {
+      startAttempts.incrementAndGet();
+      startAttemptSem.give();
+      if (startThrows > 0) {
+        startThrows--;
+        throw new NullPointerException("Expected exception");
+      }
+    }
+
+    @Override
+    boolean startOneCrawl() throws InterruptedException {
+      startAttempt();
+      return super.startOneCrawl();
+    }
+
+    @Override
+    void startSomeCrawls() {
+      startAttempt();
+      super.startSomeCrawls();
     }
 
     int rebuildCount = 0;

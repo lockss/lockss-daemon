@@ -1585,6 +1585,86 @@ public class TestRepositoryNodeImpl extends LockssTestCase {
 
   }
 
+  // A node that can simulate a concurrent writer (e.g. sealNewVersion())
+  // clearing the current props right after a reader's content check
+  static class ClearingNode extends RepositoryNodeImpl {
+    boolean clearAfterNextLoad = false;
+    Boolean heldLockAtCheck = null;
+
+    ClearingNode(RepositoryNodeImpl node) {
+      super(node.url, node.nodeLocation, node.repository);
+    }
+
+    @Override
+    void ensureCurrentInfoLoaded() {
+      super.ensureCurrentInfoLoaded();
+      if (clearAfterNextLoad) {
+        clearAfterNextLoad = false;
+        heldLockAtCheck = Thread.holdsLock(this);
+        curProps = null;
+      }
+    }
+  }
+
+  // The node's current props were cleared
+  // between the content check and the props read, causing an NPE
+  public void testGetPropertiesWhenPropsClearedAfterCheck() throws Exception {
+    Properties props = new Properties();
+    props.setProperty("test 1", "value 1");
+    RepositoryNodeImpl leaf =
+      (RepositoryNodeImpl)createLeaf("http://www.example.com/testDir/test.cache",
+                                     "test stream", props);
+    ClearingNode node = new ClearingNode(leaf);
+    RepositoryNode.RepositoryNodeContents rnc = node.getNodeContents();
+    node.clearAfterNextLoad = true;
+    Properties res = rnc.getProperties();
+    assertNotNull(node.heldLockAtCheck);
+    assertTrue("Content check and props read not done under the node lock",
+               node.heldLockAtCheck);
+    assertEquals("value 1", res.getProperty("test 1"));
+    assertInputStreamMatchesString("test stream", rnc.getInputStream());
+  }
+
+  // Props read with nothing loaded, as after a new version is sealed
+  public void testGetPropsAfterSeal() throws Exception {
+    Properties props = new Properties();
+    props.setProperty("test 1", "value 1");
+    RepositoryNodeImpl leaf =
+      (RepositoryNodeImpl)createLeaf("http://www.example.com/testDir/test.cache",
+                                     "test stream", props);
+    RepositoryNodeImpl.RepositoryNodeContentsImpl rnc =
+      (RepositoryNodeImpl.RepositoryNodeContentsImpl)leaf.getNodeContents();
+    props = new Properties();
+    props.setProperty("test 1", "value 2");
+    createContentVersion(leaf, "test stream 2", props);
+    assertNull(leaf.curProps);
+    assertEquals("value 2", rnc.getProps().getProperty("test 1"));
+    assertEquals("value 2", rnc.getProperties().getProperty("test 1"));
+    assertInputStreamMatchesString("test stream 2", rnc.getInputStream());
+  }
+
+  public void testGetPropertiesNodeLostContent() throws Exception {
+    Properties props = new Properties();
+    props.setProperty("test 1", "value 1");
+    RepositoryNodeImpl leaf =
+      (RepositoryNodeImpl)createLeaf("http://www.example.com/testDir/test.cache",
+                                     "test stream", props);
+    RepositoryNodeImpl.RepositoryNodeContentsImpl rnc =
+      (RepositoryNodeImpl.RepositoryNodeContentsImpl)leaf.getNodeContents();
+    leaf.deactivateContent();
+    assertFalse(leaf.hasContent());
+    try {
+      rnc.getProps();
+      fail("getProps() should throw if node has no content");
+    } catch (UnsupportedOperationException e) {
+    }
+    try {
+      rnc.getProperties();
+      fail("getProperties() should throw if node has no content");
+    } catch (UnsupportedOperationException e) {
+    }
+  }
+
   RepositoryNode createNodeWithCorruptProps(String url) throws Exception {
     Properties props = new Properties();
     props.setProperty("test 1", "value 1");

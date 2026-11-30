@@ -1568,6 +1568,11 @@ public class CrawlManagerImpl extends BaseLockssDaemonManager
 
   // Crawl starter thread.
 
+  /** Pause after an unexpected error in the crawl starter loop */
+  static final long DEFAULT_CRAWL_STARTER_ERROR_SLEEP = 10 * Constants.SECOND;
+  // Not final so tests can shorten it
+  long crawlStarterErrorSleep = DEFAULT_CRAWL_STARTER_ERROR_SLEEP;
+
   private CrawlStarter crawlStarter = null;
   private boolean isCrawlStarterRunning = false;
 
@@ -1666,6 +1671,18 @@ public class CrawlManagerImpl extends BaseLockssDaemonManager
 	  }
 	} catch (InterruptedException e) {
 	  // just wakeup and check for exit
+	} catch (RuntimeException e) {
+	  // An unexpected error starting crawls (e.g., from one AU) mustn't
+	  // end this thread, which would cause the daemon to exit.  Pause
+	  // before trying again so a persistent error doesn't spin.
+	  logger.error("Unexpected error in crawl starter, continuing", e);
+	  if (goOn) {
+	    try {
+	      Deadline.in(crawlStarterErrorSleep).sleep();
+	    } catch (InterruptedException ie) {
+	      // just wakeup and check for exit
+	    }
+	  }
 	}
       }
       if (!goOn) {

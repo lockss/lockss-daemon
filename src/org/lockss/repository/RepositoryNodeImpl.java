@@ -2578,8 +2578,22 @@ public class RepositoryNodeImpl implements RepositoryNode {
       return currentPropsFile;
     }
 
+    /** Return a copy of the current version's props.  Loads them under
+     * the node lock if necessary: curProps is null between the sealing of
+     * a new version (or a deactivation or repair) and the next load, and
+     * this isn't always preceded by a load in the same critical section.
+     * @throws UnsupportedOperationException if the node no longer has
+     * content
+     */
     protected Properties getProps() {
-      return (Properties)curProps.clone();
+      synchronized (RepositoryNodeImpl.this) {
+        ensureCurrentInfoLoaded();
+        if (curProps == null) {
+          throw new UnsupportedOperationException("No content for url '" +
+              url + "'");
+        }
+        return (Properties) curProps.clone();
+      }
     }
 
     protected void handleOpenError(IOException e) {
@@ -2590,21 +2604,33 @@ public class RepositoryNodeImpl implements RepositoryNode {
 
     private void ensureInputStream() {
       if (curIs == null) {
-	assertContent();
-	try {
-	  curIs = new BufferedInputStream(FileUtil.newFileInputStream(getContentFile()));
-	  if (CurrentConfig.getBooleanParam(PARAM_MONITOR_INPUT_STREAMS,
-	                                    DEFAULT_MONITOR_INPUT_STREAMS)) {
-	    curIs = new MonitoringInputStream(curIs, getContentFile().toString());
-	  }
-	  streams.add(curIs);
-	  props = getProps();
-	} catch (IOException e) {
-	  logger.error("Couldn't get inputstream for '" +
-		       getContentFile().getPath() + "'");
-	  handleOpenError(e);
-	  throw new LockssRepository.RepositoryStateException ("Couldn't open InputStream: " + e.toString());
-	}
+        // Read under the node lock; the node's current file may be cleared
+        // by the time an open error is reported
+        File contentFile = null;
+        try {
+          // Check, open and read the props under the node lock, so the
+          // stream and props are those of a single version, and a
+          // concurrent sealNewVersion() (or deactivation or repair) can't
+          // clear the node's current info in between.  Lock order is
+          // always this object, then the node.
+          synchronized (RepositoryNodeImpl.this) {
+            assertContent();
+            contentFile = getContentFile();
+            InputStream is =
+                new BufferedInputStream(FileUtil.newFileInputStream(contentFile));
+            if (CurrentConfig.getBooleanParam(PARAM_MONITOR_INPUT_STREAMS,
+                DEFAULT_MONITOR_INPUT_STREAMS)) {
+              is = new MonitoringInputStream(is, contentFile.toString());
+            }
+            curIs = is;
+            streams.add(curIs);
+            props = getProps();
+          }
+        } catch (IOException e) {
+          logger.error("Couldn't get inputstream for '" + contentFile + "'");
+          handleOpenError(e);
+          throw new LockssRepository.RepositoryStateException("Couldn't open InputStream: " + e.toString());
+        }
       }
     }
   }

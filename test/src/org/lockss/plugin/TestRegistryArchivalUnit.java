@@ -285,6 +285,27 @@ public class TestRegistryArchivalUnit extends LockssTestCase {
     assertEquals(null, au.recomputeRegName());
   }
 
+  // An unexpected error reading the start page mustn't propagate from
+  // getName()
+  public void testGetNameStartPageThrows() throws Exception {
+    Properties auProps = new Properties();
+    auProps.setProperty(ConfigParamDescr.BASE_URL.getKey(), baseUrl);
+    Configuration auConfig = ConfigurationUtil.fromProps(auProps);
+    MyRegistryArchivalUnit au = new MyRegistryArchivalUnit(regPlugin);
+    au.setConfiguration(auConfig);
+    PluginTestUtil.registerArchivalUnit(regPlugin, au);
+    assertTrue(au.isStarted());
+    au.addContent(au.getStartUrls().iterator().next(),
+		  "<html><head><title>Reg Title</title></head></html>");
+    au.toThrow = new NullPointerException("Expected exception");
+    assertNull(au.recomputeRegName());
+    assertEquals(au.makeName(), au.getName());
+    assertTrue(au.makeCuCalls >= 2);
+    // tries again once the start page is readable
+    au.toThrow = null;
+    assertEquals("Reg Title", au.getName());
+  }
+
   // Both of these methods are currently empty implementations on
   // RegistryPlugin, but it's nice to exercise them anyway, since they
   // are part of Plugin's public interface.
@@ -320,8 +341,15 @@ public class TestRegistryArchivalUnit extends LockssTestCase {
       cu.setProperties(new CIProperties());
       cumap.put(url, cu);
     }
+    RuntimeException toThrow;
+    int makeCuCalls = 0;
+
     public CachedUrl makeCachedUrl(String url) {
-      return (CachedUrl)cumap.get(url);
+      makeCuCalls++;
+      if (toThrow != null) {
+        throw toThrow;
+      }
+      return (CachedUrl) cumap.get(url);
     }
   }
 
