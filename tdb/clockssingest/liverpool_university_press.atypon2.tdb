@@ -2951,11 +2951,11 @@
 
     param[journal_id] = archhib 
 
-    au < ready ; exists ; 2020 ; Archivium Hibernicum Volume 73 ; 73 ; >
-    au < ready ; exists ; 2021 ; Archivium Hibernicum Volume 74 ; 74 ; >
-    au < ready ; exists ; 2022 ; Archivium Hibernicum Volume 75 ; 75 ; >
-    au < ready ; exists ; 2023 ; Archivium Hibernicum Volume 76 ; 76 ; >
-    au < ready ; exists ; 2024 ; Archivium Hibernicum Volume 77 ; 77 ; >
+    au < crawling ; exists ; 2020 ; Archivium Hibernicum Volume 73 ; 73 ; >
+    au < crawling ; exists ; 2021 ; Archivium Hibernicum Volume 74 ; 74 ; >
+    au < crawling ; exists ; 2022 ; Archivium Hibernicum Volume 75 ; 75 ; >
+    au < crawling ; exists ; 2023 ; Archivium Hibernicum Volume 76 ; 76 ; >
+    au < crawling ; exists ; 2024 ; Archivium Hibernicum Volume 77 ; 77 ; >
     au < frozen ; exists ; 2025 ; Archivium Hibernicum Volume 78 ; 78 ; >
     au < expected ; exists ; 2026 ; Archivium Hibernicum Volume 79 ; 79 ; >
 
