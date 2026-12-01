@@ -4315,7 +4315,7 @@
     #continued_by = 2398-4686
 
     au < manifest ; 2009 ; 2009 ; International Journal for Researcher Development Volume 1 [2009] ; 1 >
-    au < manifest ; 2010 ; 2010 ; International Journal for Researcher Development Volume 1 [2010] ; 1 >
+    au < ready ; 2010 ; 2010 ; International Journal for Researcher Development Volume 1 [2010] ; 1 >
     au < doNotProcess ; 2011 ; 2011 ; International Journal for Researcher Development Volume 2 ; 2 >
     au < doNotProcess ; 2012 ; 2012 ; International Journal for Researcher Development Volume 3 ; 3 >
     au < doNotProcess ; 2013 ; 2013 ; International Journal for Researcher Development Volume 4 ; 4 >
@@ -4448,7 +4448,7 @@
     au < doNotProcess ; 2015 ; 2015 ; International Journal of Bank Marketing Volume 33 ; 33 >
     au < doNotProcess ; 2016 ; 2016 ; International Journal of Bank Marketing Volume 34 ; 34 >
     au < doNotProcess ; 2017 ; 2017 ; International Journal of Bank Marketing Volume 35 ; 35 >
-    au < manifest ; 2018 ; 2018 ; International Journal of Bank Marketing Volume 36 ; 36 > #500 https://www.emerald.com/insight/content/doi/10.1108/IJBM-10-2016-0150/full/html
+    au < ready ; 2018 ; 2018 ; International Journal of Bank Marketing Volume 36 ; 36 > #500 https://www.emerald.com/insight/content/doi/10.1108/IJBM-10-2016-0150/full/html
     au < doNotProcess ; 2019 ; 2019 ; International Journal of Bank Marketing Volume 37 ; 37 >
     au < doNotProcess ; 2020 ; 2020 ; International Journal of Bank Marketing Volume 38 ; 38 >
     au < doNotProcess ; 2021 ; 2021 ; International Journal of Bank Marketing Volume 39 ; 39 >
@@ -4723,7 +4723,7 @@
     au < doNotProcess ; 2015 ; 2015 ; International Journal of Contemporary Hospitality Management Volume 27 ; 27 >
     au < doNotProcess ; 2016 ; 2016 ; International Journal of Contemporary Hospitality Management Volume 28 ; 28 >
     au < doNotProcess ; 2017 ; 2017 ; International Journal of Contemporary Hospitality Management Volume 29 ; 29 >
-    au < manifest ; 2018 ; 2018 ; International Journal of Contemporary Hospitality Management Volume 30 ; 30 > #500 error
+    au < ready ; 2018 ; 2018 ; International Journal of Contemporary Hospitality Management Volume 30 ; 30 > #500 error
     au < doNotProcess ; 2019 ; 2019 ; International Journal of Contemporary Hospitality Management Volume 31 ; 31 >
     au < doNotProcess ; 2020 ; 2020 ; International Journal of Contemporary Hospitality Management Volume 32 ; 32 >
     au < doNotProcess ; 2021 ; 2021 ; International Journal of Contemporary Hospitality Management Volume 33 ; 33 >
@@ -9034,7 +9034,7 @@
     au < doNotProcess ; 2015 ; 2015 ; Journal of Knowledge Management Volume 19 ; 19 >
     au < doNotProcess ; 2016 ; 2016 ; Journal of Knowledge Management Volume 20 ; 20 >
     au < doNotProcess ; 2017 ; 2017 ; Journal of Knowledge Management Volume 21 ; 21 >
-    au < manifest ; 2018 ; 2018 ; Journal of Knowledge Management Volume 22 ; 22 > #500 error
+    au < ready ; 2018 ; 2018 ; Journal of Knowledge Management Volume 22 ; 22 > #500 error
     au < doNotProcess ; 2019 ; 2019 ; Journal of Knowledge Management Volume 23 ; 23 >
     au < doNotProcess ; 2020 ; 2020 ; Journal of Knowledge Management Volume 24 ; 24 >
     au < doNotProcess ; 2021 ; 2021 ; Journal of Knowledge Management Volume 25 ; 25 >
@@ -13075,7 +13075,7 @@
     au < doNotProcess ; 2015 ; 2015 ; Rapid Prototyping Journal Volume 21 ; 21 >
     au < doNotProcess ; 2016 ; 2016 ; Rapid Prototyping Journal Volume 22 ; 22 >
     au < doNotProcess ; 2017 ; 2017 ; Rapid Prototyping Journal Volume 23 ; 23 >
-    au < manifest ; 2018 ; 2018 ; Rapid Prototyping Journal Volume 24 ; 24 > #500 error
+    au < ready ; 2018 ; 2018 ; Rapid Prototyping Journal Volume 24 ; 24 > #500 error
     au < doNotProcess ; 2019 ; 2019 ; Rapid Prototyping Journal Volume 25 ; 25 >
     au < doNotProcess ; 2020 ; 2020 ; Rapid Prototyping Journal Volume 26 ; 26 >
     au < released ; 2021 ; 2021 ; Rapid Prototyping Journal Volume 27 ; 27 >
@@ -17690,10 +17690,10 @@
       >
       param[journal_id] = imp
 
-      au < manifest ; 2015 ; 2015 ; IMP Journal Volume 9 ; 9 >
-      au < manifest ; 2016 ; 2016 ; IMP Journal Volume 10 ; 10 >
-      au < manifest ; 2017 ; 2017 ; IMP Journal Volume 11 ; 11 >
-      au < manifest ; 2018 ; 2018 ; IMP Journal Volume 12 ; 12 >
+      au < ready ; 2015 ; 2015 ; IMP Journal Volume 9 ; 9 >
+      au < ready ; 2016 ; 2016 ; IMP Journal Volume 10 ; 10 >
+      au < ready ; 2017 ; 2017 ; IMP Journal Volume 11 ; 11 >
+      au < ready ; 2018 ; 2018 ; IMP Journal Volume 12 ; 12 >
 
   }
 
@@ -17812,16 +17812,16 @@
       au < manifest ; 2007 ; 2007 ; Journal of Character Education Volume 5 ; 5 >
       au < manifest ; 2008 ; 2008 ; Journal of Character Education Volume 6 ; 6 >
       au < manifest ; 2009 ; 2009 ; Journal of Character Education Volume 7 ; 7 >
-      au < manifest ; 2010 ; 2010 ; Journal of Character Education Volume 8 ; 8 >
-      au < manifest ; 2011 ; 2011 ; Journal of Character Education Volume 9 ; 9 >
-      au < manifest ; 2015 ; 2015 ; Journal of Character Education Volume 10 [2015] ; 10 >
-      au < manifest ; 2015 ; 2015 ; Journal of Character Education Volume 11 [2015] ; 11 >
-      au < manifest ; 2016 ; 2016 ; Journal of Character Education Volume 11 [2016] ; 11 >
-      au < manifest ; 2017 ; 2017 ; Journal of Character Education Volume 12 [2017] ; 12 >
-      au < manifest ; 2017 ; 2017 ; Journal of Character Education Volume 13 [2017] ; 13 >
-      au < manifest ; 2018 ; 2018 ; Journal of Character Education Volume 13 [2018] ; 13 >
-      au < manifest ; 2018 ; 2018 ; Journal of Character Education Volume 14 [2018] ; 14 >
-      au < manifest ; 2019 ; 2019 ; Journal of Character Education Volume 15 [2019] ; 15 >
+      au < ready ; 2010 ; 2010 ; Journal of Character Education Volume 8 ; 8 >
+      au < ready ; 2011 ; 2011 ; Journal of Character Education Volume 9 ; 9 >
+      au < ready ; 2015 ; 2015 ; Journal of Character Education Volume 10 [2015] ; 10 >
+      au < ready ; 2015 ; 2015 ; Journal of Character Education Volume 11 [2015] ; 11 >
+      au < ready ; 2016 ; 2016 ; Journal of Character Education Volume 11 [2016] ; 11 >
+      au < ready ; 2017 ; 2017 ; Journal of Character Education Volume 12 [2017] ; 12 >
+      au < ready ; 2017 ; 2017 ; Journal of Character Education Volume 13 [2017] ; 13 >
+      au < ready ; 2018 ; 2018 ; Journal of Character Education Volume 13 [2018] ; 13 >
+      au < ready ; 2018 ; 2018 ; Journal of Character Education Volume 14 [2018] ; 14 >
+      au < ready ; 2019 ; 2019 ; Journal of Character Education Volume 15 [2019] ; 15 >
       au < ready ; 2020 ; 2020 ; Journal of Character Education Volume 16 [2020] ; 16 >
       au < ready ; 2021 ; 2021 ; Journal of Character Education Volume 17 [2021] ; 17 >
       au < released ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 >
@@ -17842,7 +17842,7 @@
       >
       param[journal_id] = jed
 
-      au < manifest ; 2019 ; 2019 ; Journal of Economics and Development Volume 21 ; 21 >
+      au < ready ; 2019 ; 2019 ; Journal of Economics and Development Volume 21 ; 21 >
       au < ready ; 2020 ; 2020 ; Journal of Economics and Development Volume 22 ; 22 >
       au < ready ; 2021 ; 2021 ; Journal of Economics and Development Volume 23 ; 23 >
       au < released ; 2022 ; 2022 ; Journal of Economics and Development Volume 24 ; 24 >
@@ -17931,16 +17931,16 @@
       au < manifest ; 2007 ; 2007 ; Journal of International Logistics and Trade Volume 5 ; 5 >
       au < manifest ; 2008 ; 2008 ; Journal of International Logistics and Trade Volume 6 ; 6 >
       au < manifest ; 2009 ; 2009 ; Journal of International Logistics and Trade Volume 7 ; 7 >
-      au < manifest ; 2010 ; 2010 ; Journal of International Logistics and Trade Volume 8 ; 8 >
-      au < manifest ; 2011 ; 2011 ; Journal of International Logistics and Trade Volume 9 ; 9 >
-      au < manifest ; 2012 ; 2012 ; Journal of International Logistics and Trade Volume 10 ; 10 >
-      au < manifest ; 2013 ; 2013 ; Journal of International Logistics and Trade Volume 11 ; 11 >
-      au < manifest ; 2014 ; 2014 ; Journal of International Logistics and Trade Volume 12 ; 12 >
-      au < manifest ; 2015 ; 2015 ; Journal of International Logistics and Trade Volume 13 ; 13 >
-      au < manifest ; 2016 ; 2016 ; Journal of International Logistics and Trade Volume 14 ; 14 >
-      au < manifest ; 2017 ; 2017 ; Journal of International Logistics and Trade Volume 15 ; 15 >
-      au < manifest ; 2018 ; 2018 ; Journal of International Logistics and Trade Volume 16 ; 16 >
-      au < manifest ; 2019 ; 2019 ; Journal of International Logistics and Trade Volume 17 ; 17 >
+      au < ready ; 2010 ; 2010 ; Journal of International Logistics and Trade Volume 8 ; 8 >
+      au < ready ; 2011 ; 2011 ; Journal of International Logistics and Trade Volume 9 ; 9 >
+      au < ready ; 2012 ; 2012 ; Journal of International Logistics and Trade Volume 10 ; 10 >
+      au < ready ; 2013 ; 2013 ; Journal of International Logistics and Trade Volume 11 ; 11 >
+      au < ready ; 2014 ; 2014 ; Journal of International Logistics and Trade Volume 12 ; 12 >
+      au < ready ; 2015 ; 2015 ; Journal of International Logistics and Trade Volume 13 ; 13 >
+      au < ready ; 2016 ; 2016 ; Journal of International Logistics and Trade Volume 14 ; 14 >
+      au < ready ; 2017 ; 2017 ; Journal of International Logistics and Trade Volume 15 ; 15 >
+      au < ready ; 2018 ; 2018 ; Journal of International Logistics and Trade Volume 16 ; 16 >
+      au < ready ; 2019 ; 2019 ; Journal of International Logistics and Trade Volume 17 ; 17 >
       au < ready ; 2020 ; 2020 ; Journal of International Logistics and Trade Volume 18 ; 18 >
       au < ready ; 2021 ; 2021 ; Journal of International Logistics and Trade Volume 19 ; 19 >
       au < ready ; 2022 ; 2022 ; Journal of International Logistics and Trade Volume 20 ; 20 >
@@ -17977,10 +17977,10 @@
       >
       param[journal_id] = jkt
 
-      au < manifest ; 2016 ; 2016 ; Journal of Korea Trade Volume 20 ; 20 >
-      au < manifest ; 2017 ; 2017 ; Journal of Korea Trade Volume 21 ; 21 >
-      au < manifest ; 2018 ; 2018 ; Journal of Korea Trade Volume 22 ; 22 >
-      au < manifest ; 2019 ; 2019 ; Journal of Korea Trade Volume 23 ; 23 >
+      au < ready ; 2016 ; 2016 ; Journal of Korea Trade Volume 20 ; 20 >
+      au < ready ; 2017 ; 2017 ; Journal of Korea Trade Volume 21 ; 21 >
+      au < ready ; 2018 ; 2018 ; Journal of Korea Trade Volume 22 ; 22 >
+      au < ready ; 2019 ; 2019 ; Journal of Korea Trade Volume 23 ; 23 >
 
   }
 
@@ -18000,16 +18000,16 @@
       au < manifest ; 2007 ; 2007 ; Journal of Leadership Education Volume 6 ; 6 >
       au < manifest ; 2008 ; 2008 ; Journal of Leadership Education Volume 7 ; 7 >
       au < manifest ; 2009 ; 2009 ; Journal of Leadership Education Volume 8 ; 8 >
-      au < manifest ; 2010 ; 2010 ; Journal of Leadership Education Volume 9 ; 9 >
-      au < manifest ; 2011 ; 2011 ; Journal of Leadership Education Volume 10 ; 10 >
-      au < manifest ; 2012 ; 2012 ; Journal of Leadership Education Volume 11 ; 11 >
-      au < manifest ; 2013 ; 2013 ; Journal of Leadership Education Volume 12 ; 12 >
-      au < manifest ; 2014 ; 2014 ; Journal of Leadership Education Volume 13 ; 13 >
-      au < manifest ; 2015 ; 2015 ; Journal of Leadership Education Volume 14 ; 14 >
-      au < manifest ; 2016 ; 2016 ; Journal of Leadership Education Volume 15 ; 15 >
-      au < manifest ; 2017 ; 2017 ; Journal of Leadership Education Volume 16 ; 16 >
-      au < manifest ; 2018 ; 2018 ; Journal of Leadership Education Volume 17 ; 17 >
-      au < manifest ; 2019 ; 2019 ; Journal of Leadership Education Volume 18 ; 18 >
+      au < ready ; 2010 ; 2010 ; Journal of Leadership Education Volume 9 ; 9 >
+      au < ready ; 2011 ; 2011 ; Journal of Leadership Education Volume 10 ; 10 >
+      au < ready ; 2012 ; 2012 ; Journal of Leadership Education Volume 11 ; 11 >
+      au < ready ; 2013 ; 2013 ; Journal of Leadership Education Volume 12 ; 12 >
+      au < ready ; 2014 ; 2014 ; Journal of Leadership Education Volume 13 ; 13 >
+      au < ready ; 2015 ; 2015 ; Journal of Leadership Education Volume 14 ; 14 >
+      au < ready ; 2016 ; 2016 ; Journal of Leadership Education Volume 15 ; 15 >
+      au < ready ; 2017 ; 2017 ; Journal of Leadership Education Volume 16 ; 16 >
+      au < ready ; 2018 ; 2018 ; Journal of Leadership Education Volume 17 ; 17 >
+      au < ready ; 2019 ; 2019 ; Journal of Leadership Education Volume 18 ; 18 >
       au < ready ; 2020 ; 2020 ; Journal of Leadership Education Volume 19 ; 19 >
       au < ready ; 2021 ; 2021 ; Journal of Leadership Education Volume 20 ; 20 >
       au < ready ; 2022 ; 2022 ; Journal of Leadership Education Volume 21 ; 21 >
@@ -18246,16 +18246,16 @@
       au < manifest ; 2007 ; 2007 ; Middle Grades Research Journal Volume 2 ; 2 >
       au < manifest ; 2008 ; 2008 ; Middle Grades Research Journal Volume 3 ; 3 >
       au < manifest ; 2009 ; 2009 ; Middle Grades Research Journal Volume 4 ; 4 >
-      au < manifest ; 2010 ; 2010 ; Middle Grades Research Journal Volume 5 ; 5 >
-      au < manifest ; 2011 ; 2011 ; Middle Grades Research Journal Volume 6 ; 6 >
-      au < manifest ; 2012 ; 2012 ; Middle Grades Research Journal Volume 7 ; 7 >
-      au < manifest ; 2013 ; 2013 ; Middle Grades Research Journal Volume 8 ; 8 >
-      au < manifest ; 2014 ; 2014 ; Middle Grades Research Journal Volume 9 ; 9 >
-      au < manifest ; 2015 ; 2015 ; Middle Grades Research Journal Volume 10 [2015] ; 10 >
-      au < manifest ; 2016 ; 2016 ; Middle Grades Research Journal Volume 10 [2016] ; 10 >
-      au < manifest ; 2017 ; 2017 ; Middle Grades Research Journal Volume 11 [2017] ; 11 >
-      au < manifest ; 2018 ; 2018 ; Middle Grades Research Journal Volume 11 [2018] ; 11 >
-      au < manifest ; 2019 ; 2019 ; Middle Grades Research Journal Volume 12 [2019] ; 12 >
+      au < ready ; 2010 ; 2010 ; Middle Grades Research Journal Volume 5 ; 5 >
+      au < ready ; 2011 ; 2011 ; Middle Grades Research Journal Volume 6 ; 6 >
+      au < ready ; 2012 ; 2012 ; Middle Grades Research Journal Volume 7 ; 7 >
+      au < ready ; 2013 ; 2013 ; Middle Grades Research Journal Volume 8 ; 8 >
+      au < ready ; 2014 ; 2014 ; Middle Grades Research Journal Volume 9 ; 9 >
+      au < ready ; 2015 ; 2015 ; Middle Grades Research Journal Volume 10 [2015] ; 10 >
+      au < ready ; 2016 ; 2016 ; Middle Grades Research Journal Volume 10 [2016] ; 10 >
+      au < ready ; 2017 ; 2017 ; Middle Grades Research Journal Volume 11 [2017] ; 11 >
+      au < ready ; 2018 ; 2018 ; Middle Grades Research Journal Volume 11 [2018] ; 11 >
+      au < ready ; 2019 ; 2019 ; Middle Grades Research Journal Volume 12 [2019] ; 12 >
       au < ready ; 2022 ; 2022 ; Middle Grades Research Journal Volume 13 [2022] ; 13 >
       au < ready ; 2023 ; 2023 ; Middle Grades Research Journal Volume 13 [2023] ; 13 >
       au < ready ; 2024 ; 2024 ; Middle Grades Research Journal Volume 13 [2024] ; 13 >
@@ -18329,21 +18329,21 @@
       au < manifest ; 2007 ; 2007 ; Quarterly Review of Education Volume 8 ; 8 >
       au < manifest ; 2008 ; 2008 ; Quarterly Review of Education Volume 9 ; 9 >
       au < manifest ; 2009 ; 2009 ; Quarterly Review of Education Volume 10 ; 10 >
-      au < manifest ; 2010 ; 2010 ; Quarterly Review of Education Volume 11 ; 11 >
-      au < manifest ; 2011 ; 2011 ; Quarterly Review of Education Volume 12 ; 12 >
-      au < manifest ; 2012 ; 2012 ; Quarterly Review of Education Volume 13 ; 13 >
-      au < manifest ; 2013 ; 2013 ; Quarterly Review of Education Volume 14 ; 14 >
-      au < manifest ; 2014 ; 2014 ; Quarterly Review of Education Volume 15 ; 15 >
-      au < manifest ; 2015 ; 2015 ; Quarterly Review of Education Volume 15 [2015] ; 15 >
-      au < manifest ; 2015 ; 2015 ; Quarterly Review of Education Volume 16 [2015] ; 16 >
-      au < manifest ; 2016 ; 2016 ; Quarterly Review of Education Volume 16 [2016] ; 16 >
-      au < manifest ; 2016 ; 2016 ; Quarterly Review of Education Volume 17 [2016] ; 17 >
-      au < manifest ; 2017 ; 2017 ; Quarterly Review of Education Volume 17 [2017] ; 17 >
-      au < manifest ; 2017 ; 2017 ; Quarterly Review of Education Volume 18 [2017] ; 18 >
-      au < manifest ; 2018 ; 2018 ; Quarterly Review of Education Volume 18 [2018] ; 18 >
-      au < manifest ; 2018 ; 2018 ; Quarterly Review of Education Volume 19 [2018] ; 19 >
-      au < manifest ; 2019 ; 2019 ; Quarterly Review of Education Volume 19 [2019] ; 19 >
-      au < manifest ; 2019 ; 2019 ; Quarterly Review of Education Volume 20 [2019] ; 20 >
+      au < ready ; 2010 ; 2010 ; Quarterly Review of Education Volume 11 ; 11 >
+      au < ready ; 2011 ; 2011 ; Quarterly Review of Education Volume 12 ; 12 >
+      au < ready ; 2012 ; 2012 ; Quarterly Review of Education Volume 13 ; 13 >
+      au < ready ; 2013 ; 2013 ; Quarterly Review of Education Volume 14 ; 14 >
+      au < ready ; 2014 ; 2014 ; Quarterly Review of Education Volume 15 ; 15 >
+      au < ready ; 2015 ; 2015 ; Quarterly Review of Education Volume 15 [2015] ; 15 >
+      au < ready ; 2015 ; 2015 ; Quarterly Review of Education Volume 16 [2015] ; 16 >
+      au < ready ; 2016 ; 2016 ; Quarterly Review of Education Volume 16 [2016] ; 16 >
+      au < ready ; 2016 ; 2016 ; Quarterly Review of Education Volume 17 [2016] ; 17 >
+      au < ready ; 2017 ; 2017 ; Quarterly Review of Education Volume 17 [2017] ; 17 >
+      au < ready ; 2017 ; 2017 ; Quarterly Review of Education Volume 18 [2017] ; 18 >
+      au < ready ; 2018 ; 2018 ; Quarterly Review of Education Volume 18 [2018] ; 18 >
+      au < ready ; 2018 ; 2018 ; Quarterly Review of Education Volume 19 [2018] ; 19 >
+      au < ready ; 2019 ; 2019 ; Quarterly Review of Education Volume 19 [2019] ; 19 >
+      au < ready ; 2019 ; 2019 ; Quarterly Review of Education Volume 20 [2019] ; 20 >
       au < ready ; 2020 ; 2020 ; Quarterly Review of Education Volume 20 [2020] ; 20 >
       au < ready ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 >
       au < ready ; 2021 ; 2021 ; Quarterly Review of Education Volume 22 [2021] ; 22 >
@@ -18474,18 +18474,18 @@
       au < manifest ; 2009 ; 2009 ; The CASE Journal Volume 5 [2009] ; 5 >
       au < manifest ; 2009 ; 2009 ; The CASE Journal Volume 6 [2009] ; 6 >
       au < manifest ; 2010 ; 2010 ; The CASE Journal Volume 6 [2010] ; 6 >
-      au < manifest ; 2010 ; 2010 ; The CASE Journal Volume 7 [2010] ; 7 >
+      au < ready ; 2010 ; 2010 ; The CASE Journal Volume 7 [2010] ; 7 >
       au < manifest ; 2011 ; 2011 ; The CASE Journal Volume 7 [2011] ; 7 >
-      au < manifest ; 2011 ; 2011 ; The CASE Journal Volume 8 [2011] ; 8 >
+      au < ready ; 2011 ; 2011 ; The CASE Journal Volume 8 [2011] ; 8 >
       au < manifest ; 2012 ; 2012 ; The CASE Journal Volume 8 [2012] ; 8 >
-      au < manifest ; 2012 ; 2012 ; The CASE Journal Volume 9 [2012] ; 9 >
-      au < manifest ; 2013 ; 2013 ; The CASE Journal Volume 9 [2013] ; 9 >
-      au < manifest ; 2014 ; 2014 ; The CASE Journal Volume 10 ; 10 >
-      au < manifest ; 2015 ; 2015 ; The CASE Journal Volume 11 ; 11 >
-      au < manifest ; 2016 ; 2016 ; The CASE Journal Volume 12 ; 12 >
-      au < manifest ; 2017 ; 2017 ; The CASE Journal Volume 13 ; 13 >
-      au < manifest ; 2018 ; 2018 ; The CASE Journal Volume 14 ; 14 >
-      au < manifest ; 2019 ; 2019 ; The CASE Journal Volume 15 ; 15 >
+      au < ready ; 2012 ; 2012 ; The CASE Journal Volume 9 [2012] ; 9 >
+      au < ready ; 2013 ; 2013 ; The CASE Journal Volume 9 [2013] ; 9 >
+      au < ready ; 2014 ; 2014 ; The CASE Journal Volume 10 ; 10 >
+      au < ready ; 2015 ; 2015 ; The CASE Journal Volume 11 ; 11 >
+      au < ready ; 2016 ; 2016 ; The CASE Journal Volume 12 ; 12 >
+      au < ready ; 2017 ; 2017 ; The CASE Journal Volume 13 ; 13 >
+      au < ready ; 2018 ; 2018 ; The CASE Journal Volume 14 ; 14 >
+      au < ready ; 2019 ; 2019 ; The CASE Journal Volume 15 ; 15 >
       au < ready ; 2020 ; 2020 ; The CASE Journal Volume 16 ; 16 >
       au < ready ; 2021 ; 2021 ; The CASE Journal Volume 17 ; 17 >
       au < ready ; 2022 ; 2022 ; The CASE Journal Volume 18 ; 18 >
@@ -18505,13 +18505,13 @@
       >
       param[journal_id] = sojo
 
-      au < manifest ; 2015 ; 2015 ; The SoJo Journal Volume 1 [2015] ; 1 >
-      au < manifest ; 2016 ; 2016 ; The SoJo Journal Volume 1 [2016] ; 1 >
-      au < manifest ; 2017 ; 2017 ; The SoJo Journal Volume 2 [2017] ; 2 >
-      au < manifest ; 2018 ; 2018 ; The SoJo Journal Volume 3 [2018] ; 3 >
-      au < manifest ; 2018 ; 2018 ; The SoJo Journal Volume 4 [2018] ; 4 >
-      au < manifest ; 2019 ; 2019 ; The SoJo Journal Volume 4 [2019] ; 4 >
-      au < manifest ; 2019 ; 2019 ; The SoJo Journal Volume 5 [2019] ; 5 >
+      au < ready ; 2015 ; 2015 ; The SoJo Journal Volume 1 [2015] ; 1 >
+      au < ready ; 2016 ; 2016 ; The SoJo Journal Volume 1 [2016] ; 1 >
+      au < ready ; 2017 ; 2017 ; The SoJo Journal Volume 2 [2017] ; 2 >
+      au < ready ; 2018 ; 2018 ; The SoJo Journal Volume 3 [2018] ; 3 >
+      au < ready ; 2018 ; 2018 ; The SoJo Journal Volume 4 [2018] ; 4 >
+      au < ready ; 2019 ; 2019 ; The SoJo Journal Volume 4 [2019] ; 4 >
+      au < ready ; 2019 ; 2019 ; The SoJo Journal Volume 5 [2019] ; 5 >
       au < ready ; 2021 ; 2021 ; The SoJo Journal Volume 6 [2021] ; 6 >
       au < ready ; 2021 ; 2021 ; The SoJo Journal Volume 7 [2021] ; 7 >
       au < released ; 2022 ; 2022 ; The SoJo Journal Volume 7 [2022] ; 7 >
@@ -18551,16 +18551,16 @@
       au < manifest ; 2007 ; 2007 ; Distance Learning Volume 4 ; 4 >
       au < manifest ; 2008 ; 2008 ; Distance Learning Volume 5 ; 5 >
       au < manifest ; 2009 ; 2009 ; Distance Learning Volume 6 ; 6 >
-      au < manifest ; 2010 ; 2010 ; Distance Learning Volume 7 ; 7 >
-      au < manifest ; 2011 ; 2011 ; Distance Learning Volume 8 ; 8 >
-      au < manifest ; 2012 ; 2012 ; Distance Learning Volume 9 ; 9 >
-      au < manifest ; 2013 ; 2013 ; Distance Learning Volume 10 ; 10 >
-      au < manifest ; 2014 ; 2014 ; Distance Learning Volume 11 ; 11 >
-      au < manifest ; 2015 ; 2015 ; Distance Learning Volume 12 ; 12 >
-      au < manifest ; 2016 ; 2016 ; Distance Learning Volume 13 ; 13 >
-      au < manifest ; 2017 ; 2017 ; Distance Learning Volume 14 ; 14 >
-      au < manifest ; 2018 ; 2018 ; Distance Learning Volume 15 ; 15 >
-      au < manifest ; 2019 ; 2019 ; Distance Learning Volume 16 ; 16 >
+      au < ready ; 2010 ; 2010 ; Distance Learning Volume 7 ; 7 >
+      au < ready ; 2011 ; 2011 ; Distance Learning Volume 8 ; 8 >
+      au < ready ; 2012 ; 2012 ; Distance Learning Volume 9 ; 9 >
+      au < ready ; 2013 ; 2013 ; Distance Learning Volume 10 ; 10 >
+      au < ready ; 2014 ; 2014 ; Distance Learning Volume 11 ; 11 >
+      au < ready ; 2015 ; 2015 ; Distance Learning Volume 12 ; 12 >
+      au < ready ; 2016 ; 2016 ; Distance Learning Volume 13 ; 13 >
+      au < ready ; 2017 ; 2017 ; Distance Learning Volume 14 ; 14 >
+      au < ready ; 2018 ; 2018 ; Distance Learning Volume 15 ; 15 >
+      au < ready ; 2019 ; 2019 ; Distance Learning Volume 16 ; 16 >
       au < ready ; 2020 ; 2020 ; Distance Learning Volume 17 ; 17 >
       au < ready ; 2021 ; 2021 ; Distance Learning Volume 18 ; 18 >
       au < released ; 2022 ; 2022 ; Distance Learning Volume 19 ; 19 >
