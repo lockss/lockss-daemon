@@ -462,7 +462,7 @@
 
       #journal_id = aet
 
-      au < ready ; exists ; 1981 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 6 ; 6 ; aeta ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1981 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 6 ; 6 ; aeta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1982 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 7 ; 7 ; aeta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1983 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 8 ; 8 ; aeta ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1984 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 9 ; 9 ; aeta ; https://journals.sagepub.com/ ; >
@@ -662,7 +662,7 @@
       au < frozen ; exists ; 1994-1995 ; Administration & Society Volume 26 ; 26 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1995-1996 ; Administration & Society Volume 27 ; 27 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996-1997 ; Administration & Society Volume 28 ; 28 ; aasb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1997-1998 ; Administration & Society Volume 29 ; 29 ; aasb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1997-1998 ; Administration & Society Volume 29 ; 29 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1998-1999 ; Administration & Society Volume 30 ; 30 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1999-2000 ; Administration & Society Volume 31 ; 31 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2000-2001 ; Administration & Society Volume 32 ; 32 ; aasb ; https://journals.sagepub.com/ ; >
@@ -1048,7 +1048,7 @@
       #param[base_url] = http://adr.sagepub.com/
 
       au < frozen ; exists ; 1987 ; Advances in Dental Research Volume 1 ; 1 ; adra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1988 ; Advances in Dental Research Volume 2 ; 2 ; adra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1988 ; Advances in Dental Research Volume 2 ; 2 ; adra ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 1989 ; Advances in Dental Research Volume 3 ; 3 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990 ; Advances in Dental Research Volume 4 ; 4 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1991 ; Advances in Dental Research Volume 5 ; 5 ; adra ; https://journals.sagepub.com/ ; >
@@ -1486,7 +1486,7 @@
       au < frozen ; exists ; 1996 ; AIDS Research and Human Retroviruses Volume 12 ; 12 ; aida ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1997 ; AIDS Research and Human Retroviruses Volume 13 ; 13 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1998 ; AIDS Research and Human Retroviruses Volume 14 ; 14 ; aida ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1999 ; AIDS Research and Human Retroviruses Volume 15 ; 15 ; aida ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1999 ; AIDS Research and Human Retroviruses Volume 15 ; 15 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2000 ; AIDS Research and Human Retroviruses Volume 16 ; 16 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2001 ; AIDS Research and Human Retroviruses Volume 17 ; 17 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2002 ; AIDS Research and Human Retroviruses Volume 18 ; 18 ; aida ; https://journals.sagepub.com/ ; >
@@ -1814,7 +1814,7 @@
       au < ready ; exists ; 1976-1977 ; American Behavioral Scientist Volume 20 ; 20 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1977-1978 ; American Behavioral Scientist Volume 21 ; 21 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1978-1979 ; American Behavioral Scientist Volume 22 ; 22 ; absb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1979-1980 ; American Behavioral Scientist Volume 23 ; 23 ; absb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1979-1980 ; American Behavioral Scientist Volume 23 ; 23 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1980-1981 ; American Behavioral Scientist Volume 24 ; 24 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1981-1982 ; American Behavioral Scientist Volume 25 ; 25 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1982-1983 ; American Behavioral Scientist Volume 26 ; 26 ; absb ; https://journals.sagepub.com/ ; >
@@ -1822,14 +1822,14 @@
       au < frozen ; exists ; 1984-1985 ; American Behavioral Scientist Volume 28 ; 28 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1985-1986 ; American Behavioral Scientist Volume 29 ; 29 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1986-1987 ; American Behavioral Scientist Volume 30 ; 30 ; absb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1987-1988 ; American Behavioral Scientist Volume 31 ; 31 ; absb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1987-1988 ; American Behavioral Scientist Volume 31 ; 31 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1988-1989 ; American Behavioral Scientist Volume 32 ; 32 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1989-1990 ; American Behavioral Scientist Volume 33 ; 33 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990-1991 ; American Behavioral Scientist Volume 34 ; 34 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1991-1992 ; American Behavioral Scientist Volume 35 ; 35 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1992-1993 ; American Behavioral Scientist Volume 36 ; 36 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1993-1994 ; American Behavioral Scientist Volume 37 ; 37 ; absb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1994-1995 ; American Behavioral Scientist Volume 38 ; 38 ; absb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1994-1995 ; American Behavioral Scientist Volume 38 ; 38 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1995-1996 ; American Behavioral Scientist Volume 39 ; 39 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1996-1997 ; American Behavioral Scientist Volume 40 ; 40 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1997-1998 ; American Behavioral Scientist Volume 41 ; 41 ; absb ; https://journals.sagepub.com/ ; >
@@ -1891,11 +1891,11 @@
       au < ready ; exists ; 1974 ; The American Economist Volume 18 ; 18 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1975 ; The American Economist Volume 19 ; 19 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1976 ; The American Economist Volume 20 ; 20 ; aexb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1977 ; The American Economist Volume 21 ; 21 ; aexb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1977 ; The American Economist Volume 21 ; 21 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1978 ; The American Economist Volume 22 ; 22 ; aexb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1979 ; The American Economist Volume 23 ; 23 ; aexb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1979 ; The American Economist Volume 23 ; 23 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1980 ; The American Economist Volume 24 ; 24 ; aexb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1981 ; The American Economist Volume 25 ; 25 ; aexb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1981 ; The American Economist Volume 25 ; 25 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1982 ; The American Economist Volume 26 ; 26 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1983 ; The American Economist Volume 27 ; 27 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1984 ; The American Economist Volume 28 ; 28 ; aexb ; https://journals.sagepub.com/ ; >
@@ -1903,7 +1903,7 @@
       au < ready ; exists ; 1986 ; The American Economist Volume 30 ; 30 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1987 ; The American Economist Volume 31 ; 31 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1988 ; The American Economist Volume 32 ; 32 ; aexb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1989 ; The American Economist Volume 33 ; 33 ; aexb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1989 ; The American Economist Volume 33 ; 33 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990 ; The American Economist Volume 34 ; 34 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1991 ; The American Economist Volume 35 ; 35 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1992 ; The American Economist Volume 36 ; 36 ; aexb ; https://journals.sagepub.com/ ; >
@@ -3673,7 +3673,7 @@
       au < frozen ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 573 ; 573 ; anna ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 574 ; 574 ; anna ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 575 ; 575 ; anna ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 576 ; 576 ; anna ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 576 ; 576 ; anna ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 577 ; 577 ; anna ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2001 ; The Annals of the American Academy of Political and Social Science Volume 578 ; 578 ; anna ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2002 ; The Annals of the American Academy of Political and Social Science Volume 579 ; 579 ; anna ; https://journals.sagepub.com/ ; >
@@ -6822,7 +6822,7 @@
       au < frozen ; exists ; 2010 ; Biotechnology Law Report Volume 29 ; 29 ; blra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2011 ; Biotechnology Law Report Volume 30 ; 30 ; blra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2012 ; Biotechnology Law Report Volume 31 ; 31 ; blra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2013 ; Biotechnology Law Report Volume 32 ; 32 ; blra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2013 ; Biotechnology Law Report Volume 32 ; 32 ; blra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2014 ; Biotechnology Law Report Volume 33 ; 33 ; blra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2015 ; Biotechnology Law Report Volume 34 ; 34 ; blra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2016 ; Biotechnology Law Report Volume 35 ; 35 ; blra ; https://journals.sagepub.com/ ; >
@@ -6923,7 +6923,7 @@
       au < ready ; exists ; 2015 ; Brain Connectivity Volume 5 ; 5 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2016 ; Brain Connectivity Volume 6 ; 6 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2017 ; Brain Connectivity Volume 7 ; 7 ; brca ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2018 ; Brain Connectivity Volume 8 ; 8 ; brca ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2018 ; Brain Connectivity Volume 8 ; 8 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2019 ; Brain Connectivity Volume 9 ; 9 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2020 ; Brain Connectivity Volume 10 ; 10 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2021 ; Brain Connectivity Volume 11 ; 11 ; brca ; https://journals.sagepub.com/ ; >
@@ -14095,7 +14095,7 @@
       au < manifest ; exists ; 2015 ; DNA and Cell Biology Volume 34 ; 34 ; dnaa ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2016 ; DNA and Cell Biology Volume 35 ; 35 ; dnaa ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2017 ; DNA and Cell Biology Volume 36 ; 36 ; dnaa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2018 ; DNA and Cell Biology Volume 37 ; 37 ; dnaa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2018 ; DNA and Cell Biology Volume 37 ; 37 ; dnaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2019 ; DNA and Cell Biology Volume 38 ; 38 ; dnaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2020 ; DNA and Cell Biology Volume 39 ; 39 ; dnaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2021 ; DNA and Cell Biology Volume 40 ; 40 ; dnaa ; https://journals.sagepub.com/ ; >
@@ -62323,7 +62323,7 @@
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1822 ; 1822 ; trra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 2003 ; Transportation Research Record Volume 1823 ; 1823 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1824 ; 1824 ; trra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2003 ; Transportation Research Record Volume 1825 ; 1825 ; trra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2003 ; Transportation Research Record Volume 1825 ; 1825 ; trra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 2003 ; Transportation Research Record Volume 1826 ; 1826 ; trra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 2003 ; Transportation Research Record Volume 1827 ; 1827 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1828 ; 1828 ; trra ; https://journals.sagepub.com/ ; >
