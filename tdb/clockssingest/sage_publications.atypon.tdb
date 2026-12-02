@@ -32,10 +32,10 @@
        au < ready ; exists ; 2017 ; 3D Printing and Additive Manufacturing Volume 4 ; 4 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2018 ; 3D Printing and Additive Manufacturing Volume 5 ; 5 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2019 ; 3D Printing and Additive Manufacturing Volume 6 ; 6 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < ready ; exists ; 2020 ; 3D Printing and Additive Manufacturing Volume 7 ; 7 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < ready ; exists ; 2021 ; 3D Printing and Additive Manufacturing Volume 8 ; 8 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < crawling ; exists ; 2020 ; 3D Printing and Additive Manufacturing Volume 7 ; 7 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < crawling ; exists ; 2021 ; 3D Printing and Additive Manufacturing Volume 8 ; 8 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2022 ; 3D Printing and Additive Manufacturing Volume 9 ; 9 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < ready ; exists ; 2023 ; 3D Printing and Additive Manufacturing Volume 10 ; 10 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < crawling ; exists ; 2023 ; 3D Printing and Additive Manufacturing Volume 10 ; 10 ; tdpa ; https://journals.sagepub.com/ ; >
        au < frozen ; exists ; 2024 ; 3D Printing and Additive Manufacturing Volume 11 ; 11 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2025 ; 3D Printing and Additive Manufacturing Volume 12 ; 12 ; tdpa ; https://journals.sagepub.com/ ; >
        au < crawling ; exists ; 2026 ; 3D Printing and Additive Manufacturing Volume 13 ; 13 ; tdpa ; https://journals.sagepub.com/ ; >
@@ -1049,7 +1049,7 @@
 
       au < frozen ; exists ; 1987 ; Advances in Dental Research Volume 1 ; 1 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1988 ; Advances in Dental Research Volume 2 ; 2 ; adra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1989 ; Advances in Dental Research Volume 3 ; 3 ; adra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1989 ; Advances in Dental Research Volume 3 ; 3 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990 ; Advances in Dental Research Volume 4 ; 4 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1991 ; Advances in Dental Research Volume 5 ; 5 ; adra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1992 ; Advances in Dental Research Volume 6 ; 6 ; adra ; https://journals.sagepub.com/ ; >
@@ -5569,7 +5569,7 @@
       au < crawling ; exists ; 2026 ; Asymptotic Analysis Volume 147 ; 147 ; asya ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 2026 ; Asymptotic Analysis Volume 148 ; 148 ; asya ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 2026 ; Asymptotic Analysis Volume 149 ; 149 ; asya ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Asymptotic Analysis Volume 150 ; 150 ; asya ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Asymptotic Analysis Volume 150 ; 150 ; asya ; https://journals.sagepub.com/ ; >
 
 
   }
@@ -25102,7 +25102,7 @@
       au < deepCrawl ; exists ; 2023 ; International Journal of Behavioral Development Volume 47 ; 47 ; jbda ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; International Journal of Behavioral Development Volume 48 ; 48 ; jbda ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; International Journal of Behavioral Development Volume 49 ; 49 ; jbda ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; International Journal of Behavioral Development Volume 50 ; 50 ; jbda ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; International Journal of Behavioral Development Volume 50 ; 50 ; jbda ; https://journals.sagepub.com/ ; >
 
     }
 
@@ -26017,7 +26017,7 @@
       au < deepCrawl ; exists ; 2023 ; International Journal of Immunopathology and Pharmacology Volume 37 ; 37 ; ijia ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; International Journal of Immunopathology and Pharmacology Volume 38 ; 38 ; ijia ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2025 ; International Journal of Immunopathology and Pharmacology Volume 39 ; 39 ; ijia ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; International Journal of Immunopathology and Pharmacology Volume 40 ; 40 ; ijia ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; International Journal of Immunopathology and Pharmacology Volume 40 ; 40 ; ijia ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -26860,7 +26860,7 @@
       au < deepCrawl ; exists ; 2023 ; International Journal of Rural Management Volume 19 ; 19 ; irma ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; International Journal of Rural Management Volume 20 ; 20 ; irma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2025 ; International Journal of Rural Management Volume 21 ; 21 ; irma ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; International Journal of Rural Management Volume 22 ; 22 ; irma ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; International Journal of Rural Management Volume 22 ; 22 ; irma ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -26994,7 +26994,7 @@
       au < deepCrawl ; exists ; 2023 ; International Journal of Social Psychiatry Volume 69 ; 69 ; ispa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; International Journal of Social Psychiatry Volume 70 ; 70 ; ispa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; International Journal of Social Psychiatry Volume 71 ; 71 ; ispa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; International Journal of Social Psychiatry Volume 72 ; 72 ; ispa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; International Journal of Social Psychiatry Volume 72 ; 72 ; ispa ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -36466,7 +36466,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Interpersonal Violence Volume 38 ; 38 ; jiva ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Interpersonal Violence Volume 39 ; 39 ; jiva ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Interpersonal Violence Volume 40 ; 40 ; jiva ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Interpersonal Violence Volume 41 ; 41 ; jiva ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Interpersonal Violence Volume 41 ; 41 ; jiva ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -36571,7 +36571,7 @@
         au < deepCrawl ; exists ; 2023 ; Journal of Land and Rural Studies Volume 11 ; 11 ; lrsa ; https://journals.sagepub.com/ ; >
         au < deepCrawl ; exists ; 2024 ; Journal of Land and Rural Studies Volume 12 ; 12 ; lrsa ; https://journals.sagepub.com/ ; >
         au < deepCrawl ; exists ; 2025 ; Journal of Land and Rural Studies Volume 13 ; 13 ; lrsa ; https://journals.sagepub.com/ ; >
-        au < ready ; exists ; 2026 ; Journal of Land and Rural Studies Volume 14 ; 14 ; lrsa ; https://journals.sagepub.com/ ; >
+        au < crawling ; exists ; 2026 ; Journal of Land and Rural Studies Volume 14 ; 14 ; lrsa ; https://journals.sagepub.com/ ; >
 
     }
 
@@ -37079,7 +37079,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Literacy Research Volume 55 ; 55 ; jlrb ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Literacy Research Volume 56 ; 56 ; jlrb ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Literacy Research Volume 57 ; 57 ; jlrb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Literacy Research Volume 58 ; 58 ; jlrb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Literacy Research Volume 58 ; 58 ; jlrb ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -40696,7 +40696,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Sociology Volume 59 ; 59 ; josb ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Sociology Volume 60 ; 60 ; josb ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Sociology Volume 61 ; 61 ; josb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Sociology Volume 62 ; 62 ; josb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Sociology Volume 62 ; 62 ; josb ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -42603,7 +42603,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Visual Culture Volume 22 ; 22 ; vcua ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; Journal of Visual Culture Volume 23 ; 23 ; vcua ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Journal of Visual Culture Volume 24 ; 24 ; vcua ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Visual Culture Volume 25 ; 25 ; vcua ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Visual Culture Volume 25 ; 25 ; vcua ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -44038,7 +44038,7 @@
       au < deepCrawl ; exists ; 2023 ; Literature & History Volume 32 ; 32 ; laha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Literature & History Volume 33 ; 33 ; laha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Literature & History Volume 34 ; 34 ; laha ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Literature & History Volume 35 ; 35 ; laha ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Literature & History Volume 35 ; 35 ; laha ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -45934,7 +45934,7 @@
       au < frozen ; exists ; 2023 ; Model Assisted Statistics and Applications Volume 18 ; 18 ; moda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2024 ; Model Assisted Statistics and Applications Volume 19 ; 19 ; moda ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Model Assisted Statistics and Applications Volume 20 ; 20 ; moda ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Model Assisted Statistics and Applications Volume 21 ; 21 ; moda ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Model Assisted Statistics and Applications Volume 21 ; 21 ; moda ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -50179,7 +50179,7 @@
     au < frozen ; exists ; 2023 ; Physiotherapy Practice and Research Volume 44 ; 44 ; ppra ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2024 ; Physiotherapy Practice and Research Volume 45 ; 45 ; ppra ; https://journals.sagepub.com/ ; >
     au < deepCrawl ; exists ; 2025 ; Physiotherapy Practice and Research Volume 46 ; 46 ; ppra ; https://journals.sagepub.com/ ; >
-    au < ready ; exists ; 2026 ; Physiotherapy Practice and Research Volume 47 ; 47 ; ppra ; https://journals.sagepub.com/ ; >
+    au < crawling ; exists ; 2026 ; Physiotherapy Practice and Research Volume 47 ; 47 ; ppra ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -51115,7 +51115,7 @@
       au < deepCrawl ; exists ; 2023 ; Polymers from Renewable Resources Volume 14 ; 14 ; prra ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Polymers from Renewable Resources Volume 15 ; 15 ; prra ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Polymers from Renewable Resources Volume 16 ; 16 ; prra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Polymers from Renewable Resources Volume 17 ; 17 ; prra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Polymers from Renewable Resources Volume 17 ; 17 ; prra ; https://journals.sagepub.com/ ; >
 
   }
 
