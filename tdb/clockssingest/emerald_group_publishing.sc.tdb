@@ -2247,7 +2247,7 @@
     comment[continued_by] = 1477-7282
     #No pdfs 2002
 
-    au < doNotProcess ; exists ; 2002 ; 2002 ; Training Strategies for Tomorrow Volume 16 ; 16 ; >
+    au < manifest ; exists ; 2002 ; 2002 ; Training Strategies for Tomorrow Volume 16 ; 16 ; >
 
   }
 
@@ -3499,7 +3499,7 @@
     # no pdfs 2003
 
     au < doNotProcess ; doNotProcess ; 2002 ; 2002 ; Human Resource Management International Digest Volume 10 ; 10 ; >
-    au < doNotProcess ; exists ; 2003 ; 2003 ; Human Resource Management International Digest Volume 11 ; 11 ; >
+    au < manifest ; exists ; 2003 ; 2003 ; Human Resource Management International Digest Volume 11 ; 11 ; >
     au < doNotProcess ; doNotProcess ; 2004 ; 2004 ; Human Resource Management International Digest Volume 12 ; 12 ; >
     au < doNotProcess ; doNotProcess ; 2005 ; 2005 ; Human Resource Management International Digest Volume 13 ; 13 ; >
     au < doNotProcess ; doNotProcess ; 2006 ; 2006 ; Human Resource Management International Digest Volume 14 ; 14 ; >
@@ -10658,7 +10658,7 @@
     au < doNotProcess ; doNotProcess ; 2000 ; 2000 ; Library Hi Tech News Volume 17 ; 17 ; >
     au < doNotProcess ; exists ; 2001 ; 2001 ; Library Hi Tech News Volume 18 ; 18 ; >
     au < doNotProcess ; doNotProcess ; 2002 ; 2002 ; Library Hi Tech News Volume 19 ; 19 ; >
-    au < doNotProcess ; exists ; 2003 ; 2003 ; Library Hi Tech News Volume 20 ; 20 ; >
+    au < manifest ; exists ; 2003 ; 2003 ; Library Hi Tech News Volume 20 ; 20 ; >
     au < doNotProcess ; doNotProcess ; 2004 ; 2004 ; Library Hi Tech News Volume 21 ; 21 ; >
     au < doNotProcess ; doNotProcess ; 2005 ; 2005 ; Library Hi Tech News Volume 22 ; 22 ; >
     au < doNotProcess ; doNotProcess ; 2006 ; 2006 ; Library Hi Tech News Volume 23 ; 23 ; >
@@ -13150,9 +13150,9 @@
     au < doNotProcess ; exists ; 1999 ; 1999 ; Reference Reviews Volume 13 ; 13 ; >
     au < doNotProcess ; exists ; 2000 ; 2000 ; Reference Reviews Volume 14 ; 14 ; >
     au < doNotProcess ; exists ; 2001 ; 2001 ; Reference Reviews Volume 15 ; 15 ; >
-    au < doNotProcess ; exists ; 2002 ; 2002 ; Reference Reviews Volume 16 ; 16 ; >
-    au < doNotProcess ; exists ; 2003 ; 2003 ; Reference Reviews Volume 17 ; 17 ; >
-    au < doNotProcess ; exists ; 2004 ; 2004 ; Reference Reviews Volume 18 ; 18 ; >
+    au < manifest ; exists ; 2002 ; 2002 ; Reference Reviews Volume 16 ; 16 ; >
+    au < manifest ; exists ; 2003 ; 2003 ; Reference Reviews Volume 17 ; 17 ; >
+    au < manifest ; exists ; 2004 ; 2004 ; Reference Reviews Volume 18 ; 18 ; >
     au < doNotProcess ; doNotProcess ; 2005 ; 2005 ; Reference Reviews Volume 19 ; 19 ; >
     au < doNotProcess ; doNotProcess ; 2006 ; 2006 ; Reference Reviews Volume 20 ; 20 ; >
     au < doNotProcess ; doNotProcess ; 2007 ; 2007 ; Reference Reviews Volume 21 ; 21 ; >
@@ -17468,7 +17468,7 @@
       >
       param[journal_id] = baj
 
-      au < crawling ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
+      au < ready ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Business Analyst Journal Volume 44 ; 44 ; >
       au < manifest ; exists ; 2024 ; 2024 ; Business Analyst Journal Volume 45 ; 45 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Business Analyst Journal Volume 46 ; 46 ; >
@@ -17779,7 +17779,7 @@
       param[journal_id] = jbse
 
       au < crawling ; exists ; 2023 ; 2023 ; Journal of Blood Service Economics Volume 2 ; 2 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Journal of Blood Service Economics Volume 3 ; 3 ; >
+      au < ready ; exists ; 2024 ; 2024 ; Journal of Blood Service Economics Volume 3 ; 3 ; >
       au < ready ; exists ; 2025 ; 2025 ; Journal of Blood Service Economics Volume 4 ; 4 ; >
       au < expected ; exists ; 2026 ; 2026 ; Journal of Blood Service Economics Volume 5 ; 5 ; >
 
@@ -17813,7 +17813,7 @@
       au < manifest ; exists ; 2019 ; 2019 ; Journal of Character Education Volume 15 [2019] ; 15 ; >
       au < manifest ; exists ; 2020 ; 2020 ; Journal of Character Education Volume 16 [2020] ; 16 ; >
       au < ready ; exists ; 2021 ; 2021 ; Journal of Character Education Volume 17 [2021] ; 17 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 ; >
+      au < ready ; exists ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Character Education Volume 18 [2023] ; 18 ; >
       au < ready ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 19 [2024] ; 19 ; >
       au < crawling ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 20 [2024] ; 20 ; >
@@ -17951,7 +17951,7 @@
 
       au < manifest ; exists ; 2021 ; 2021 ; Journal of Internet and Digital Economics Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Journal of Internet and Digital Economics Volume 2 ; 2 ; >
-      au < crawling ; exists ; 2023 ; 2023 ; Journal of Internet and Digital Economics Volume 3 ; 3 ; >
+      au < ready ; exists ; 2023 ; 2023 ; Journal of Internet and Digital Economics Volume 3 ; 3 ; >
       au < manifest ; exists ; 2024 ; 2024 ; Journal of Internet and Digital Economics Volume 4 ; 4 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Journal of Internet and Digital Economics Volume 5 ; 5 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Journal of Internet and Digital Economics Volume 6 ; 6 ; >
@@ -18336,8 +18336,8 @@
       au < manifest ; exists ; 2020 ; 2020 ; Quarterly Review of Education Volume 20 [2020] ; 20 ; >
       au < crawling ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 22 [2021] ; 22 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 22 [2022] ; 22 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
+      au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 22 [2022] ; 22 ; >
+      au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 23 [2023] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 24 [2023] ; 24 ; >
       au < ready ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 ; >
@@ -18389,7 +18389,7 @@
 
       au < ready ; exists ; 2021 ; 2021 ; Saudi Journal of Language Studies Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Saudi Journal of Language Studies Volume 2 ; 2 ; >
-      au < crawling ; exists ; 2023 ; 2023 ; Saudi Journal of Language Studies Volume 3 ; 3 ; >
+      au < ready ; exists ; 2023 ; 2023 ; Saudi Journal of Language Studies Volume 3 ; 3 ; >
       au < manifest ; exists ; 2024 ; 2024 ; Saudi Journal of Language Studies Volume 4 ; 4 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Saudi Journal of Language Studies Volume 5 ; 5 ; >
       au < expected ; exists ; 2026 ; 2026 ; Saudi Journal of Language Studies Volume 6 ; 6 ; >
@@ -18502,7 +18502,7 @@
       au < manifest ; exists ; 2019 ; 2019 ; The SoJo Journal Volume 4 [2019] ; 4 ; >
       au < manifest ; exists ; 2019 ; 2019 ; The SoJo Journal Volume 5 [2019] ; 5 ; >
       au < manifest ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 6 [2021] ; 6 ; >
-      au < crawling ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 7 [2021] ; 7 ; >
+      au < ready ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 7 [2021] ; 7 ; >
       au < manifest ; exists ; 2022 ; 2022 ; The SoJo Journal Volume 7 [2022] ; 7 ; >
       au < manifest ; exists ; 2023 ; 2023 ; The SoJo Journal Volume 8 ; 8 ; >
       au < ready ; exists ; 2024 ; 2024 ; The SoJo Journal Volume 9 ; 9 ; >
