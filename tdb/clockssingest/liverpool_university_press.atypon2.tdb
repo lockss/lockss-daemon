@@ -2961,4 +2961,70 @@
 
   }
 
+  {
+
+    title <
+      name = Art Libraries Journal ;
+      issn = 0307-4722 ;
+      eissn = 2059-7525
+    >
+
+    param[journal_id] = artlib
+    #move from Cambridge University Press in 2027, Volume 52
+
+    au < exists ; exists ; 1976 ; Art Libraries Journal Volume 1 ; 1 ; >
+    au < exists ; exists ; 1977 ; Art Libraries Journal Volume 2 ; 2 ; >
+    au < exists ; exists ; 1978 ; Art Libraries Journal Volume 3 ; 3 ; >
+    au < exists ; exists ; 1979 ; Art Libraries Journal Volume 4 ; 4 ; >
+    au < exists ; exists ; 1980 ; Art Libraries Journal Volume 5 ; 5 ; >
+    au < exists ; exists ; 1981 ; Art Libraries Journal Volume 6 ; 6 ; >
+    au < exists ; exists ; 1982 ; Art Libraries Journal Volume 7 ; 7 ; >
+    au < exists ; exists ; 1983 ; Art Libraries Journal Volume 8 ; 8 ; >
+    au < exists ; exists ; 1984 ; Art Libraries Journal Volume 9 ; 9 ; >
+    au < exists ; exists ; 1985 ; Art Libraries Journal Volume 10 ; 10 ; >
+    au < exists ; exists ; 1986 ; Art Libraries Journal Volume 11 ; 11 ; >
+    au < manifest ; exists ; 1987 ; Art Libraries Journal Volume 12 ; 12 ; >
+    au < manifest ; exists ; 1988 ; Art Libraries Journal Volume 13 ; 13 ; >
+    au < manifest ; exists ; 1989 ; Art Libraries Journal Volume 14 ; 14 ; >
+    au < manifest ; exists ; 1990 ; Art Libraries Journal Volume 15 ; 15 ; >
+    au < manifest ; exists ; 1991 ; Art Libraries Journal Volume 16 ; 16 ; >
+    au < manifest ; exists ; 1992 ; Art Libraries Journal Volume 17 ; 17 ; >
+    au < manifest ; exists ; 1993 ; Art Libraries Journal Volume 18 ; 18 ; >
+    au < exists ; exists ; 1994 ; Art Libraries Journal Volume 19 ; 19 ; >
+    au < exists ; exists ; 1995 ; Art Libraries Journal Volume 20 ; 20 ; >
+    au < exists ; exists ; 1996 ; Art Libraries Journal Volume 21 ; 21 ; >
+    au < exists ; exists ; 1997 ; Art Libraries Journal Volume 22 ; 22 ; >
+    au < exists ; exists ; 1998 ; Art Libraries Journal Volume 23 ; 23 ; >
+    au < exists ; exists ; 1999 ; Art Libraries Journal Volume 24 ; 24 ; >
+    au < exists ; exists ; 2000 ; Art Libraries Journal Volume 25 ; 25 ; >
+    au < exists ; exists ; 2001 ; Art Libraries Journal Volume 26 ; 26 ; >
+    au < exists ; exists ; 2002 ; Art Libraries Journal Volume 27 ; 27 ; >
+    au < exists ; exists ; 2003 ; Art Libraries Journal Volume 28 ; 28 ; >
+    au < exists ; exists ; 2004 ; Art Libraries Journal Volume 29 ; 29 ; >
+    au < exists ; exists ; 2005 ; Art Libraries Journal Volume 30 ; 30 ; >
+    au < exists ; exists ; 2006 ; Art Libraries Journal Volume 31 ; 31 ; >
+    au < exists ; exists ; 2007 ; Art Libraries Journal Volume 32 ; 32 ; >
+    au < exists ; exists ; 2008 ; Art Libraries Journal Volume 33 ; 33 ; >
+    au < exists ; exists ; 2009 ; Art Libraries Journal Volume 34 ; 34 ; >
+    au < exists ; exists ; 2010 ; Art Libraries Journal Volume 35 ; 35 ; >
+    au < exists ; exists ; 2011 ; Art Libraries Journal Volume 36 ; 36 ; >
+    au < exists ; exists ; 2012 ; Art Libraries Journal Volume 37 ; 37 ; >
+    au < exists ; exists ; 2013 ; Art Libraries Journal Volume 38 ; 38 ; >
+    au < exists ; exists ; 2014 ; Art Libraries Journal Volume 39 ; 39 ; >
+    au < exists ; exists ; 2015 ; Art Libraries Journal Volume 40 ; 40 ; >
+    au < doNotProcess ; exists ; 2016 ; Art Libraries Journal Volume 41 ; 41 ; >
+    au < doNotProcess ; exists ; 2017 ; Art Libraries Journal Volume 42 ; 42 ; >
+    au < doNotProcess ; exists ; 2018 ; Art Libraries Journal Volume 43 ; 43 ; >
+    au < doNotProcess ; exists ; 2019 ; Art Libraries Journal Volume 44 ; 44 ; >
+    au < doNotProcess ; exists ; 2020 ; Art Libraries Journal Volume 45 ; 45 ; >
+    au < doNotProcess ; exists ; 2021 ; Art Libraries Journal Volume 46 ; 46 ; >
+    au < doNotProcess ; exists ; 2022 ; Art Libraries Journal Volume 47 ; 47 ; >
+    au < doNotProcess ; exists ; 2023 ; Art Libraries Journal Volume 48 ; 48 ; >
+    au < doNotProcess ; exists ; 2024 ; Art Libraries Journal Volume 49 ; 49 ; >
+    au < doNotProcess ; exists ; 2025 ; Art Libraries Journal Volume 50 ; 50 ; >
+    au < doNotProcess ; exists ; 2026 ; Art Libraries Journal Volume 51 ; 51 ; >
+    au < expected ; exists ; 2027 ; Art Libraries Journal Volume 52 ; 52 ; >
+
+  }
+
 }
