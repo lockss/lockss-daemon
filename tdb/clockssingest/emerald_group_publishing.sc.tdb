@@ -17468,7 +17468,7 @@
       >
       param[journal_id] = baj
 
-      au < ready ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
+      au < crawling ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Business Analyst Journal Volume 44 ; 44 ; >
       au < manifest ; exists ; 2024 ; 2024 ; Business Analyst Journal Volume 45 ; 45 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Business Analyst Journal Volume 46 ; 46 ; >
@@ -17520,7 +17520,7 @@
 
       au < crawling ; exists ; 2022 ; 2022 ; Digital Transformation and Society Volume 1 ; 1 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Digital Transformation and Society Volume 2 ; 2 ; >
-      au < ready ; exists ; 2024 ; 2024 ; Digital Transformation and Society Volume 3 ; 3 ; >
+      au < crawling ; exists ; 2024 ; 2024 ; Digital Transformation and Society Volume 3 ; 3 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Digital Transformation and Society Volume 4 ; 4 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Digital Transformation and Society Volume 5 ; 5 ; >
 
@@ -18021,7 +18021,7 @@
       au < manifest ; exists ; 2021 ; 2021 ; Journal of Money and Business Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Journal of Money and Business Volume 2 ; 2 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Money and Business Volume 3 ; 3 ; >
-      au < ready ; exists ; 2024 ; 2024 ; Journal of Money and Business Volume 4 ; 4 ; >
+      au < crawling ; exists ; 2024 ; 2024 ; Journal of Money and Business Volume 4 ; 4 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Journal of Money and Business Volume 5 ; 5 ; >
       au < expected ; exists ; 2026 ; 2026 ; Journal of Money and Business Volume 6 ; 6 ; >
 
@@ -18104,7 +18104,7 @@
       >
       param[journal_id] = lbsjmr
 
-      au < ready ; exists ; 2022 ; 2022 ; LBS Journal of Management & Research Volume 20 ; 20 ; >
+      au < crawling ; exists ; 2022 ; 2022 ; LBS Journal of Management & Research Volume 20 ; 20 ; >
       au < manifest ; exists ; 2023 ; 2023 ; LBS Journal of Management & Research Volume 21 ; 21 ; >
       au < manifest ; exists ; 2024 ; 2024 ; LBS Journal of Management & Research Volume 22 ; 22 ; >
       au < manifest ; exists ; 2025 ; 2025 ; LBS Journal of Management & Research Volume 23 ; 23 ; >
@@ -18337,10 +18337,10 @@
       au < frozen ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 22 [2021] ; 22 ; >
       au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 22 [2022] ; 22 ; >
-      au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
+      au < crawling ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 23 [2023] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 24 [2023] ; 24 ; >
-      au < ready ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 ; >
+      au < crawling ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 ; >
       au < frozen ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 25 [2024] ; 25 ; >
       au < ready ; exists ; 2025 ; 2025 ; Quarterly Review of Education Volume 26 ; 26 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Quarterly Review of Education Volume 27 ; 27 ; >
@@ -18553,7 +18553,7 @@
       au < crawling ; exists ; 2020 ; 2020 ; Distance Learning Volume 17 ; 17 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Distance Learning Volume 18 ; 18 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Distance Learning Volume 19 ; 19 ; >
-      au < ready ; exists ; 2023 ; 2023 ; Distance Learning Volume 20 ; 20 ; >
+      au < crawling ; exists ; 2023 ; 2023 ; Distance Learning Volume 20 ; 20 ; >
       au < ready ; exists ; 2024 ; 2024 ; Distance Learning Volume 21 ; 21 ; >
 
   }
