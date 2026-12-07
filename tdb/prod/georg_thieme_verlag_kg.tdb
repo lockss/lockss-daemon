@@ -2982,7 +2982,7 @@
 
     >
     param[journal_id] = 10.1055/s-00000167
-    comment[years] = 1992-current
+    comment[years] = 1992-2026. 
 
     au < doNotProcess ; 1992 ; 1992 ; International Journal of Angiology Volume 1 ; 1 >
     au < doNotProcess ; 1993 ; 1993 ; International Journal of Angiology Volume 2 ; 2 >
@@ -3019,7 +3019,7 @@
     au < released ; 2024 ; 2024 ; International Journal of Angiology Volume 33 ; 33 >
     au < released ; 2025 ; 2025 ; International Journal of Angiology Volume 34 ; 34 >
     au < manifest ; 2026 ; 2026 ; International Journal of Angiology Volume 35 ; 35 >
-
+    #Last issue published by Thieme: 04/2026, Vol. 35
   }
 
   {

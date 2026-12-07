@@ -2993,7 +2993,7 @@
 
     >
     param[journal_id] = 10.1055/s-00000167
-    comment[years] = 1992-current
+    comment[years] = 1992-2026
 
     au < finished ; finished ; 1992 ; 1992 ; International Journal of Angiology Volume 1 ; 1 ; reingest5.clockss.org:8082 >
     au < finished ; finished ; 1993 ; 1993 ; International Journal of Angiology Volume 2 ; 2 ; reingest1.clockss.org:8082 >
@@ -3030,7 +3030,7 @@
     au < finished ; manifest ; 2024 ; 2024 ; International Journal of Angiology Volume 33 ; 33 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; International Journal of Angiology Volume 34 ; 34 ; >
     au < crawling ; exists ; 2026 ; 2026 ; International Journal of Angiology Volume 35 ; 35 ; >
-
+    #Last issue published by Thieme: 04/2026, Vol. 35
   }
 
   {
