@@ -17501,9 +17501,9 @@
       >
       param[journal_id] = cafr
 
-      au < crawling ; exists ; 2022 ; 2022 ; China Accounting and Finance Review Volume 24 ; 24 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; China Accounting and Finance Review Volume 24 ; 24 ; >
       au < manifest ; exists ; 2023 ; 2023 ; China Accounting and Finance Review Volume 25 ; 25 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; China Accounting and Finance Review Volume 26 ; 26 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; China Accounting and Finance Review Volume 26 ; 26 ; >
       au < manifest ; exists ; 2025 ; 2025 ; China Accounting and Finance Review Volume 27 ; 27 ; >
       au < manifest ; exists ; 2026 ; 2026 ; China Accounting and Finance Review Volume 28 ; 28 ; >
 
@@ -17566,7 +17566,7 @@
 
       au < manifest ; exists ; 2020 ; 2020 ; European Journal of Management Studies Volume 25 ; 25 ; >
       au < crawling ; exists ; 2021 ; 2021 ; European Journal of Management Studies Volume 26 ; 26 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; European Journal of Management Studies Volume 27 ; 27 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; European Journal of Management Studies Volume 27 ; 27 ; >
       au < ready ; exists ; 2023 ; 2023 ; European Journal of Management Studies Volume 28 ; 28 ; >
       au < manifest ; exists ; 2024 ; 2024 ; European Journal of Management Studies Volume 29 ; 29 ; >
       au < ready ; exists ; 2025 ; 2025 ; European Journal of Management Studies Volume 30 ; 30 ; >
@@ -17778,7 +17778,7 @@
       >
       param[journal_id] = jbse
 
-      au < crawling ; exists ; 2023 ; 2023 ; Journal of Blood Service Economics Volume 2 ; 2 ; >
+      au < frozen ; exists ; 2023 ; 2023 ; Journal of Blood Service Economics Volume 2 ; 2 ; >
       au < ready ; exists ; 2024 ; 2024 ; Journal of Blood Service Economics Volume 3 ; 3 ; >
       au < ready ; exists ; 2025 ; 2025 ; Journal of Blood Service Economics Volume 4 ; 4 ; >
       au < expected ; exists ; 2026 ; 2026 ; Journal of Blood Service Economics Volume 5 ; 5 ; >
@@ -17816,7 +17816,7 @@
       au < crawling ; exists ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Character Education Volume 18 [2023] ; 18 ; >
       au < ready ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 19 [2024] ; 19 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 20 [2024] ; 20 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 20 [2024] ; 20 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Journal of Character Education Volume 21 [2025] ; 21 ; >
       au < expected ; exists ; 2026 ; 2026 ; Journal of Character Education Volume 24 ; 24 ; >
 
@@ -17832,7 +17832,7 @@
       param[journal_id] = jed
 
       au < manifest ; exists ; 2019 ; 2019 ; Journal of Economics and Development Volume 21 ; 21 ; >
-      au < crawling ; exists ; 2020 ; 2020 ; Journal of Economics and Development Volume 22 ; 22 ; >
+      au < frozen ; exists ; 2020 ; 2020 ; Journal of Economics and Development Volume 22 ; 22 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Journal of Economics and Development Volume 23 ; 23 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Journal of Economics and Development Volume 24 ; 24 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Economics and Development Volume 25 ; 25 ; >
@@ -18201,8 +18201,8 @@
 
       au < manifest ; exists ; 2022 ; 2022 ; Management Matters Volume 19 ; 19 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Management Matters Volume 20 ; 20 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Management Matters Volume 21 ; 21 ; >
-      au < crawling ; exists ; 2025 ; 2025 ; Management Matters Volume 22 ; 22 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Management Matters Volume 21 ; 21 ; >
+      au < frozen ; exists ; 2025 ; 2025 ; Management Matters Volume 22 ; 22 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Management Matters Volume 23 ; 23 ; >
 
   }
@@ -18263,7 +18263,7 @@
       au < manifest ; exists ; 2021 ; 2021 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 2 ; 2 ; >
       au < ready ; exists ; 2023 ; 2023 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 3 ; 3 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 4 ; 4 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 4 ; 4 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 5 ; 5 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Organizational Cybersecurity Journal: Practice, Process and People Volume 6 ; 6 ; >
 
@@ -18334,7 +18334,7 @@
       au < manifest ; exists ; 2019 ; 2019 ; Quarterly Review of Education Volume 19 [2019] ; 19 ; >
       au < manifest ; exists ; 2019 ; 2019 ; Quarterly Review of Education Volume 20 [2019] ; 20 ; >
       au < manifest ; exists ; 2020 ; 2020 ; Quarterly Review of Education Volume 20 [2020] ; 20 ; >
-      au < crawling ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 ; >
+      au < frozen ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 22 [2021] ; 22 ; >
       au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 22 [2022] ; 22 ; >
       au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
@@ -18421,11 +18421,11 @@
       >
       param[journal_id] = seamj
 
-      au < crawling ; exists ; 2020 ; 2020 ; Southeast Asia: A Multidisciplinary Journal Volume 20 ; 20 ; >
+      au < frozen ; exists ; 2020 ; 2020 ; Southeast Asia: A Multidisciplinary Journal Volume 20 ; 20 ; >
       au < frozen ; exists ; 2021 ; 2021 ; Southeast Asia: A Multidisciplinary Journal Volume 21 ; 21 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Southeast Asia: A Multidisciplinary Journal Volume 22 ; 22 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Southeast Asia: A Multidisciplinary Journal Volume 23 ; 23 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Southeast Asia: A Multidisciplinary Journal Volume 24 ; 24 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Southeast Asia: A Multidisciplinary Journal Volume 24 ; 24 ; >
       au < frozen ; exists ; 2025 ; 2025 ; Southeast Asia: A Multidisciplinary Journal Volume 25 ; 25 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Southeast Asia: A Multidisciplinary Journal Volume 26 ; 26 ; >
 
@@ -18475,7 +18475,7 @@
       au < manifest ; exists ; 2017 ; 2017 ; The CASE Journal Volume 13 ; 13 ; >
       au < manifest ; exists ; 2018 ; 2018 ; The CASE Journal Volume 14 ; 14 ; >
       au < manifest ; exists ; 2019 ; 2019 ; The CASE Journal Volume 15 ; 15 ; >
-      au < crawling ; exists ; 2020 ; 2020 ; The CASE Journal Volume 16 ; 16 ; >
+      au < frozen ; exists ; 2020 ; 2020 ; The CASE Journal Volume 16 ; 16 ; >
       au < ready ; exists ; 2021 ; 2021 ; The CASE Journal Volume 17 ; 17 ; >
       au < manifest ; exists ; 2022 ; 2022 ; The CASE Journal Volume 18 ; 18 ; >
       au < manifest ; exists ; 2023 ; 2023 ; The CASE Journal Volume 19 ; 19 ; >
@@ -18519,7 +18519,7 @@
       >
       param[journal_id] = uss
 
-      au < crawling ; exists ; 2024 ; 2024 ; Urbanization, Sustainability and Society Volume 1 ; 1 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Urbanization, Sustainability and Society Volume 1 ; 1 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Urbanization, Sustainability and Society Volume 2 ; 2 ; >
       au < crawling ; exists ; 2026 ; 2026 ; Urbanization, Sustainability and Society Volume 3 ; 3 ; >
 

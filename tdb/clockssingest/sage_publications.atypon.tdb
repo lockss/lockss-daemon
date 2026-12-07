@@ -28,12 +28,12 @@
 
        au < ready ; exists ; 2014 ; 3D Printing and Additive Manufacturing Volume 1 ; 1 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2015 ; 3D Printing and Additive Manufacturing Volume 2 ; 2 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < crawling ; exists ; 2016 ; 3D Printing and Additive Manufacturing Volume 3 ; 3 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < frozen ; exists ; 2016 ; 3D Printing and Additive Manufacturing Volume 3 ; 3 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2017 ; 3D Printing and Additive Manufacturing Volume 4 ; 4 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2018 ; 3D Printing and Additive Manufacturing Volume 5 ; 5 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2019 ; 3D Printing and Additive Manufacturing Volume 6 ; 6 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < crawling ; exists ; 2020 ; 3D Printing and Additive Manufacturing Volume 7 ; 7 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < crawling ; exists ; 2021 ; 3D Printing and Additive Manufacturing Volume 8 ; 8 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < frozen ; exists ; 2020 ; 3D Printing and Additive Manufacturing Volume 7 ; 7 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < frozen ; exists ; 2021 ; 3D Printing and Additive Manufacturing Volume 8 ; 8 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2022 ; 3D Printing and Additive Manufacturing Volume 9 ; 9 ; tdpa ; https://journals.sagepub.com/ ; >
        au < crawling ; exists ; 2023 ; 3D Printing and Additive Manufacturing Volume 10 ; 10 ; tdpa ; https://journals.sagepub.com/ ; >
        au < frozen ; exists ; 2024 ; 3D Printing and Additive Manufacturing Volume 11 ; 11 ; tdpa ; https://journals.sagepub.com/ ; >
@@ -123,7 +123,7 @@
       #param[base_url] = http://aax.sagepub.com/
 
       au < frozen ; exists ; 1970 ; Abstracts in Anthropology Volume 1 ; 1 ; aaxa ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1971 ; Abstracts in Anthropology Volume 2 ; 2 ; aaxa ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1971 ; Abstracts in Anthropology Volume 2 ; 2 ; aaxa ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1972 ; Abstracts in Anthropology Volume 3 ; 3 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1973 ; Abstracts in Anthropology Volume 4 ; 4 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1974 ; Abstracts in Anthropology Volume 5 ; 5 ; aaxa ; https://journals.sagepub.com/ ; >
@@ -288,7 +288,7 @@
       au < frozen ; exists ; 1982 ; Acta Sociologica Volume 25 ; 25 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1983 ; Acta Sociologica Volume 26 ; 26 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1984 ; Acta Sociologica Volume 27 ; 27 ; asja ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1985 ; Acta Sociologica Volume 28 ; 28 ; asja ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1985 ; Acta Sociologica Volume 28 ; 28 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1986 ; Acta Sociologica Volume 29 ; 29 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1987 ; Acta Sociologica Volume 30 ; 30 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1988 ; Acta Sociologica Volume 31 ; 31 ; asja ; https://journals.sagepub.com/ ; >
@@ -462,7 +462,7 @@
 
       #journal_id = aet
 
-      au < crawling ; exists ; 1981 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 6 ; 6 ; aeta ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1981 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 6 ; 6 ; aeta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1982 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 7 ; 7 ; aeta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1983 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 8 ; 8 ; aeta ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1984 ; Acupuncture & Electro-Therapeutics Research: International Journal of Integrated Medicine Volume 9 ; 9 ; aeta ; https://journals.sagepub.com/ ; >
@@ -518,7 +518,7 @@
 
       #journal_id = aim
 
-      au < crawling ; exists ; 1983 ; Acupuncture in Medicine Volume 1 ; 1 ; aima ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1983 ; Acupuncture in Medicine Volume 1 ; 1 ; aima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1984 ; Acupuncture in Medicine Volume 2 ; 2 ; aima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1985 ; Acupuncture in Medicine Volume 3 ; 3 ; aima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1986 ; Acupuncture in Medicine Volume 4 ; 4 ; aima ; https://journals.sagepub.com/ ; >
@@ -650,19 +650,19 @@
       au < ready ; exists ; 1982-1983 ; Administration & Society Volume 14 ; 14 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1983-1984 ; Administration & Society Volume 15 ; 15 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1984-1985 ; Administration & Society Volume 16 ; 16 ; aasb ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1985-1986 ; Administration & Society Volume 17 ; 17 ; aasb ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1985-1986 ; Administration & Society Volume 17 ; 17 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1986-1987 ; Administration & Society Volume 18 ; 18 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1987-1988 ; Administration & Society Volume 19 ; 19 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1988-1989 ; Administration & Society Volume 20 ; 20 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1989-1990 ; Administration & Society Volume 21 ; 21 ; aasb ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1990-1991 ; Administration & Society Volume 22 ; 22 ; aasb ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1990-1991 ; Administration & Society Volume 22 ; 22 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1991-1992 ; Administration & Society Volume 23 ; 23 ; aasb ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1992-1993 ; Administration & Society Volume 24 ; 24 ; aasb ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1992-1993 ; Administration & Society Volume 24 ; 24 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1993-1994 ; Administration & Society Volume 25 ; 25 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1994-1995 ; Administration & Society Volume 26 ; 26 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1995-1996 ; Administration & Society Volume 27 ; 27 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996-1997 ; Administration & Society Volume 28 ; 28 ; aasb ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1997-1998 ; Administration & Society Volume 29 ; 29 ; aasb ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1997-1998 ; Administration & Society Volume 29 ; 29 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1998-1999 ; Administration & Society Volume 30 ; 30 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1999-2000 ; Administration & Society Volume 31 ; 31 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2000-2001 ; Administration & Society Volume 32 ; 32 ; aasb ; https://journals.sagepub.com/ ; >
@@ -753,7 +753,7 @@
       au < ready ; exists ; 1990 ; Adsorption Science & Technology Volume 7 ; 7 ; adta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1991 ; Adsorption Science & Technology Volume 8 ; 8 ; adta ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1992 ; Adsorption Science & Technology Volume 9 ; 9 ; adta ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1993 ; Adsorption Science & Technology Volume 10 ; 10 ; adta ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1993 ; Adsorption Science & Technology Volume 10 ; 10 ; adta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1994 ; Adsorption Science & Technology Volume 11 ; 11 ; adta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1995 ; Adsorption Science & Technology Volume 12 ; 12 ; adta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996 ; Adsorption Science & Technology Volume 13 ; 13 ; adta ; https://journals.sagepub.com/ ; >
@@ -932,7 +932,7 @@
       au < frozen ; exists ; 1974-1975 ; Adult Education Volume 25 ; 25 ; aeqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1975-1976 ; Adult Education Volume 26 ; 26 ; aeqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1976-1977 ; Adult Education Volume 27 ; 27 ; aeqa ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1977-1978 ; Adult Education Volume 28 ; 28 ; aeqa ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1977-1978 ; Adult Education Volume 28 ; 28 ; aeqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1978-1979 ; Adult Education Volume 29 ; 29 ; aeqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1979-1980 ; Adult Education Volume 30 ; 30 ; aeqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1980-1981 ; Adult Education Volume 31 ; 31 ; aeqa ; https://journals.sagepub.com/ ; >
@@ -1048,8 +1048,8 @@
       #param[base_url] = http://adr.sagepub.com/
 
       au < frozen ; exists ; 1987 ; Advances in Dental Research Volume 1 ; 1 ; adra ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1988 ; Advances in Dental Research Volume 2 ; 2 ; adra ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1989 ; Advances in Dental Research Volume 3 ; 3 ; adra ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1988 ; Advances in Dental Research Volume 2 ; 2 ; adra ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1989 ; Advances in Dental Research Volume 3 ; 3 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990 ; Advances in Dental Research Volume 4 ; 4 ; adra ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1991 ; Advances in Dental Research Volume 5 ; 5 ; adra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1992 ; Advances in Dental Research Volume 6 ; 6 ; adra ; https://journals.sagepub.com/ ; >
@@ -1486,7 +1486,7 @@
       au < frozen ; exists ; 1996 ; AIDS Research and Human Retroviruses Volume 12 ; 12 ; aida ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1997 ; AIDS Research and Human Retroviruses Volume 13 ; 13 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1998 ; AIDS Research and Human Retroviruses Volume 14 ; 14 ; aida ; https://journals.sagepub.com/ ; >
-      au < crawling ; exists ; 1999 ; AIDS Research and Human Retroviruses Volume 15 ; 15 ; aida ; https://journals.sagepub.com/ ; >
+      au < frozen ; exists ; 1999 ; AIDS Research and Human Retroviruses Volume 15 ; 15 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2000 ; AIDS Research and Human Retroviruses Volume 16 ; 16 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2001 ; AIDS Research and Human Retroviruses Volume 17 ; 17 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2002 ; AIDS Research and Human Retroviruses Volume 18 ; 18 ; aida ; https://journals.sagepub.com/ ; >
