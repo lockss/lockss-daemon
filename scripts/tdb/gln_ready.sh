@@ -29,12 +29,12 @@ fi
    #set -x
    # Make a list of AUids from clockss
    #echo "Make a list of AUids from clockss"
-   ./scripts/tdb/tdbout -CZLIF -t auidplus -Q 'plugin ~ "'$plugin'" and year !~ "'$year'"' tdb/clockssingest/*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_clockss_c.txt
-   #./scripts/tdb/tdbout -CZLIF -t auidplus -Q 'plugin ~ "'$plugin'" and year ~ "'$year'"' tdb/clockssingest/emer*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_clockss_c.txt #Emerald for the current year
+   #./scripts/tdb/tdbout -CZLIF -t auidplus -Q 'plugin ~ "'$plugin'" and year !~ "'$year'"' tdb/clockssingest/*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_clockss_c.txt
+   ./scripts/tdb/tdbout -CZLIF -t auidplus -Q 'plugin ~ "'$plugin'" and year ~ "'$year'"' tdb/clockssingest/emer*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_clockss_c.txt #Emerald for the current year
    # Make a list of AUids from gln
    #echo "Make a list of AUids from gln"
-   ./scripts/tdb/tdbout -M -t auidplus -Q 'plugin ~ "'$plugin'" and year !~ "'$year'"' tdb/prod/*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_gln_m.txt
-   #./scripts/tdb/tdbout -M -t auidplus -Q 'plugin ~ "'$plugin'" and year ~ "'$year'"' tdb/prod/emer*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_gln_m.txt #Emerald for the current year
+   #./scripts/tdb/tdbout -M -t auidplus -Q 'plugin ~ "'$plugin'" and year !~ "'$year'"' tdb/prod/*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_gln_m.txt
+   ./scripts/tdb/tdbout -M -t auidplus -Q 'plugin ~ "'$plugin'" and year ~ "'$year'"' tdb/prod/emer*.tdb | sed s'/@@@NONDEF@@@/\&/' | sort > $tpath/gr_gln_m.txt #Emerald for the current year
 
    # Convert the gln list to clockss format, and start a list
    #echo "Convert the gln list to clockss format and start a list"
