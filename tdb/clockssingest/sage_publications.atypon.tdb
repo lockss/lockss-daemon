@@ -36,7 +36,7 @@
        au < frozen ; exists ; 2021 ; 3D Printing and Additive Manufacturing Volume 8 ; 8 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2022 ; 3D Printing and Additive Manufacturing Volume 9 ; 9 ; tdpa ; https://journals.sagepub.com/ ; >
        au < frozen ; exists ; 2023 ; 3D Printing and Additive Manufacturing Volume 10 ; 10 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < frozen ; exists ; 2024 ; 3D Printing and Additive Manufacturing Volume 11 ; 11 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < finished ; manifest ; 2024 ; 3D Printing and Additive Manufacturing Volume 11 ; 11 ; tdpa ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
        au < frozen ; exists ; 2025 ; 3D Printing and Additive Manufacturing Volume 12 ; 12 ; tdpa ; https://journals.sagepub.com/ ; >
        au < crawling ; exists ; 2026 ; 3D Printing and Additive Manufacturing Volume 13 ; 13 ; tdpa ; https://journals.sagepub.com/ ; >
 
@@ -1182,7 +1182,7 @@
       au < frozen ; exists ; 2021 ; Advances in Wound Care Volume 10 ; 10 ; wnda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Advances in Wound Care Volume 11 ; 11 ; wnda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Advances in Wound Care Volume 12 ; 12 ; wnda ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Advances in Wound Care Volume 13 ; 13 ; wnda ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Advances in Wound Care Volume 13 ; 13 ; wnda ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Advances in Wound Care Volume 14 ; 14 ; wnda ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Advances in Wound Care Volume 15 ; 15 ; wnda ; https://journals.sagepub.com/ ; >
 
@@ -1379,7 +1379,7 @@
     >
       #journal_id = AII
 
-      au < frozen ; exists ; 2024 ; AI in Precision Oncology Volume 1 ; 1 ; aiia ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; AI in Precision Oncology Volume 1 ; 1 ; aiia ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; AI in Precision Oncology Volume 2 ; 2 ; aiia ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; AI in Precision Oncology Volume 3 ; 3 ; aiia ; https://journals.sagepub.com/ ; >
 
@@ -1444,7 +1444,7 @@
       au < frozen ; exists ; 2021 ; AIDS Patient Care and STDs Volume 35 ; 35 ; adsa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; AIDS Patient Care and STDs Volume 36 ; 36 ; adsa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; AIDS Patient Care and STDs Volume 37 ; 37 ; adsa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; AIDS Patient Care and STDs Volume 38 ; 38 ; adsa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; AIDS Patient Care and STDs Volume 38 ; 38 ; adsa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; AIDS Patient Care and STDs Volume 39 ; 39 ; adsa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; AIDS Patient Care and STDs Volume 40 ; 40 ; adsa ; https://journals.sagepub.com/ ; >
 
@@ -1511,7 +1511,7 @@
       au < frozen ; exists ; 2021 ; AIDS Research and Human Retroviruses Volume 37 ; 37 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; AIDS Research and Human Retroviruses Volume 38 ; 38 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; AIDS Research and Human Retroviruses Volume 39 ; 39 ; aida ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; AIDS Research and Human Retroviruses Volume 40 ; 40 ; aida ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; AIDS Research and Human Retroviruses Volume 40 ; 40 ; aida ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; AIDS Research and Human Retroviruses Volume 41 ; 41 ; aida ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; AIDS Research and Human Retroviruses Volume 42 ; 42 ; aida ; https://journals.sagepub.com/ ; >
 
@@ -3810,10 +3810,10 @@
       au < frozen ; exists ; 2023 ; The Annals of the American Academy of Political and Social Science Volume 710 ; 710 ; anna ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 711 ; 711 ; anna ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 712 ; 712 ; anna ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
-      au < frozen ; exists ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 713 ; 713 ; anna ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 713 ; 713 ; anna ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 714 ; 714 ; anna ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 715 ; 715 ; anna ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
-      au < frozen ; exists ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 716 ; 716 ; anna ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; The Annals of the American Academy of Political and Social Science Volume 716 ; 716 ; anna ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; The Annals of the American Academy of Political and Social Science Volume 717 ; 717 ; anna ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; The Annals of the American Academy of Political and Social Science Volume 718 ; 718 ; anna ; https://journals.sagepub.com/ ; >
 
@@ -4186,7 +4186,7 @@
       au < frozen ; exists ; 2023 ; Antioxidants & Redox Signaling Volume 38 ; 38 ; area ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Antioxidants & Redox Signaling Volume 39 ; 39 ; area ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; Antioxidants & Redox Signaling Volume 40 ; 40 ; area ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
-      au < frozen ; exists ; 2024 ; Antioxidants & Redox Signaling Volume 41 ; 41 ; area ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Antioxidants & Redox Signaling Volume 41 ; 41 ; area ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; Antioxidants & Redox Signaling Volume 42 ; 42 ; area ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Antioxidants & Redox Signaling Volume 43 ; 43 ; area ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Antioxidants & Redox Signaling Volume 44 ; 44 ; area ; https://journals.sagepub.com/ ; >
@@ -4418,7 +4418,7 @@
       au < frozen ; exists ; 2021 ; Applied In Vitro Toxicology Volume 7 ; 7 ; aiva ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Applied In Vitro Toxicology Volume 8 ; 8 ; aiva ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Applied In Vitro Toxicology Volume 9 ; 9 ; aiva ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Applied In Vitro Toxicology Volume 10 ; 10 ; aiva ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Applied In Vitro Toxicology Volume 10 ; 10 ; aiva ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Applied In Vitro Toxicology Volume 11 ; 11 ; aiva ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Applied In Vitro Toxicology Volume 12 ; 12 ; aiva ; https://journals.sagepub.com/ ; >
 
@@ -5288,7 +5288,7 @@
       au < frozen ; exists ; 2021 ; ASSAY and Drug Development Technologies Volume 19 ; 19 ; adda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; ASSAY and Drug Development Technologies Volume 20 ; 20 ; adda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; ASSAY and Drug Development Technologies Volume 21 ; 21 ; adda ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; ASSAY and Drug Development Technologies Volume 22 ; 22 ; adda ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; ASSAY and Drug Development Technologies Volume 22 ; 22 ; adda ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; ASSAY and Drug Development Technologies Volume 23 ; 23 ; adda ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; ASSAY and Drug Development Technologies Volume 24 ; 24 ; adda ; https://journals.sagepub.com/ ; >
 
@@ -5405,7 +5405,7 @@
       au < frozen ; exists ; 2021 ; Astrobiology Volume 21 ; 21 ; asba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Astrobiology Volume 22 ; 22 ; asba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Astrobiology Volume 23 ; 23 ; asba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Astrobiology Volume 24 ; 24 ; asba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Astrobiology Volume 24 ; 24 ; asba ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Astrobiology Volume 25 ; 25 ; asba ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Astrobiology Volume 26 ; 26 ; asba ; https://journals.sagepub.com/ ; >
 
@@ -6057,7 +6057,7 @@
       au < frozen ; exists ; 2021 ; Autism in Adulthood Volume 3 ; 3 ; auaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Autism in Adulthood Volume 4 ; 4 ; auaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Autism in Adulthood Volume 5 ; 5 ; auaa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Autism in Adulthood Volume 6 ; 6 ; auaa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Autism in Adulthood Volume 6 ; 6 ; auaa ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Autism in Adulthood Volume 7 ; 7 ; auaa ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Autism in Adulthood Volume 8 ; 8 ; auaa ; https://journals.sagepub.com/ ; >
 
@@ -6135,7 +6135,7 @@
       au < frozen ; exists ; 2021 ; Bariatric Surgical Practice and Patient Care Volume 16 ; 16 ; bara ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Bariatric Surgical Practice and Patient Care Volume 17 ; 17 ; bara ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Bariatric Surgical Practice and Patient Care Volume 18 ; 18 ; bara ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Bariatric Surgical Practice and Patient Care Volume 19 ; 19 ; bara ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Bariatric Surgical Practice and Patient Care Volume 19 ; 19 ; bara ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < deepCrawl ; exists ; 2025 ; Bariatric Surgical Practice and Patient Care Volume 20 ; 20 ; bara ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 2026 ; Bariatric Surgical Practice and Patient Care Volume 21 ; 21 ; bara ; https://journals.sagepub.com/ ; >
 
@@ -6298,7 +6298,7 @@
       au < frozen ; exists ; 2021 ; Beijing International Review of Education Volume 3 ; 3 ; brea ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2022 ; Beijing International Review of Education Volume 4 ; 4 ; brea ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < frozen ; exists ; 2023 ; Beijing International Review of Education Volume 5 ; 5 ; brea ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Beijing International Review of Education Volume 6 ; 6 ; brea ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Beijing International Review of Education Volume 6 ; 6 ; brea ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Beijing International Review of Education Volume 7 ; 7 ; brea ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Beijing International Review of Education Volume 8 ; 8 ; brea ; https://journals.sagepub.com/ ; >
 
@@ -6312,7 +6312,7 @@
       >
         #journal_id = bel
 
-        au < frozen ; exists ; 2024 ; Belonging Volume 1 ; 1 ; bela ; https://journals.sagepub.com/ ; >
+        au < finished ; manifest ; 2024 ; Belonging Volume 1 ; 1 ; bela ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
         au < finished ; manifest ; 2025 ; Belonging Volume 2 ; 2 ; bela ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
         au < expected ; exists ; 2026 ; Belonging Volume 3 ; 3 ; bela ; https://journals.sagepub.com/ ; >
 
@@ -6467,7 +6467,7 @@
       au < frozen ; exists ; 2021 ; Big Data Volume 9 ; 9 ; biga ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Big Data Volume 10 ; 10 ; biga ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Big Data Volume 11 ; 11 ; biga ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Big Data Volume 12 ; 12 ; biga ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Big Data Volume 12 ; 12 ; biga ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Big Data Volume 13 ; 13 ; biga ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Big Data Volume 14 ; 14 ; biga ; https://journals.sagepub.com/ ; >
 
@@ -6674,7 +6674,7 @@
       au < frozen ; exists ; 2021 ; Biopreservation and Biobanking Volume 19 ; 19 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Biopreservation and Biobanking Volume 20 ; 20 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Biopreservation and Biobanking Volume 21 ; 21 ; bpba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Biopreservation and Biobanking Volume 22 ; 22 ; bpba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Biopreservation and Biobanking Volume 22 ; 22 ; bpba ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Biopreservation and Biobanking Volume 23 ; 23 ; bpba ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Biopreservation and Biobanking Volume 24 ; 24 ; bpba ; https://journals.sagepub.com/ ; >
 
@@ -6929,7 +6929,7 @@
       au < frozen ; exists ; 2021 ; Brain Connectivity Volume 11 ; 11 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Brain Connectivity Volume 12 ; 12 ; brca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Brain Connectivity Volume 13 ; 13 ; brca ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Brain Connectivity Volume 14 ; 14 ; brca ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Brain Connectivity Volume 14 ; 14 ; brca ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; Brain Connectivity Volume 15 ; 15 ; brca ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Brain Connectivity Volume 16 ; 16 ; brca ; https://journals.sagepub.com/ ; >
 
@@ -6952,7 +6952,7 @@
       au < frozen ; exists ; 2020 ; Brain Plasticity Volume 6 ; 6 ; bpla ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2021 ; Brain Plasticity Volume 7 ; 7 ; bpla ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2022 ; Brain Plasticity Volume 8 ; 8 ; bpla ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
-      au < frozen ; exists ; 2024 ; Brain Plasticity Volume 9 ; 9 ; bpla ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Brain Plasticity Volume 9 ; 9 ; bpla ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
 
   }
 
@@ -7031,7 +7031,7 @@
       au < frozen ; exists ; 2021 ; Breastfeeding Medicine Volume 16 ; 16 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Breastfeeding Medicine Volume 17 ; 17 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Breastfeeding Medicine Volume 18 ; 18 ; bfma ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Breastfeeding Medicine Volume 19 ; 19 ; bfma ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Breastfeeding Medicine Volume 19 ; 19 ; bfma ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Breastfeeding Medicine Volume 20 ; 20 ; bfma ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Breastfeeding Medicine Volume 21 ; 21 ; bfma ; https://journals.sagepub.com/ ; >
 
@@ -8760,7 +8760,7 @@
       au < frozen ; exists ; 2021 ; Cancer Biotherapy and Radiopharmaceuticals Volume 36 ; 36 ; cbta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Cancer Biotherapy and Radiopharmaceuticals Volume 37 ; 37 ; cbta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Cancer Biotherapy and Radiopharmaceuticals Volume 38 ; 38 ; cbta ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Cancer Biotherapy and Radiopharmaceuticals Volume 39 ; 39 ; cbta ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Cancer Biotherapy and Radiopharmaceuticals Volume 39 ; 39 ; cbta ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Cancer Biotherapy and Radiopharmaceuticals Volume 40 ; 40 ; cbta ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Cancer Biotherapy and Radiopharmaceuticals Volume 41 ; 41 ; cbta ; https://journals.sagepub.com/ ; >
 
@@ -8783,7 +8783,7 @@
       au < frozen ; exists ; 2021 ; Cannabis & Cannabinoid Research Volume 6 ; 6 ; ccba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Cannabis & Cannabinoid Research Volume 7 ; 7 ; ccba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Cannabis & Cannabinoid Research Volume 8 ; 8 ; ccba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Cannabis & Cannabinoid Research Volume 9 ; 9 ; ccba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Cannabis & Cannabinoid Research Volume 9 ; 9 ; ccba ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Cannabis & Cannabinoid Research Volume 10 ; 10 ; ccba ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Cannabis & Cannabinoid Research Volume 11 ; 11 ; ccba ; https://journals.sagepub.com/ ; >
 
@@ -9157,7 +9157,7 @@
       au < frozen ; exists ; 2021 ; Cellular Reprogramming Volume 23 ; 23 ; clra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Cellular Reprogramming Volume 24 ; 24 ; clra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Cellular Reprogramming Volume 25 ; 25 ; clra ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Cellular Reprogramming Volume 26 ; 26 ; clra ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Cellular Reprogramming Volume 26 ; 26 ; clra ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; Cellular Reprogramming Volume 27 ; 27 ; clra ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Cellular Reprogramming Volume 28 ; 28 ; clra ; https://journals.sagepub.com/ ; >
 
@@ -9458,7 +9458,7 @@
       au < frozen ; exists ; 2021 ; Childhood Obesity Volume 17 ; 17 ; cdoa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Childhood Obesity Volume 18 ; 18 ; cdoa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Childhood Obesity Volume 19 ; 19 ; cdoa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Childhood Obesity Volume 20 ; 20 ; cdoa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Childhood Obesity Volume 20 ; 20 ; cdoa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Childhood Obesity Volume 21 ; 21 ; cdoa ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Childhood Obesity Volume 22 ; 22 ; cdoa ; https://journals.sagepub.com/ ; >
 
@@ -10530,7 +10530,7 @@
       au < frozen ; exists ; 2021 ; Clinical Thyroidology Volume 33 ; 33 ; ctha ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Clinical Thyroidology Volume 34 ; 34 ; ctha ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Clinical Thyroidology Volume 35 ; 35 ; ctha ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Clinical Thyroidology Volume 36 ; 36 ; ctha ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Clinical Thyroidology Volume 36 ; 36 ; ctha ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Clinical Thyroidology Volume 37 ; 37 ; ctha ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Clinical Thyroidology Volume 38 ; 38 ; ctha ; https://journals.sagepub.com/ ; >
 
@@ -12571,7 +12571,7 @@
       au < frozen ; exists ; 2021 ; The CRISPR Journal Volume 4 ; 4 ; tcja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; The CRISPR Journal Volume 5 ; 5 ; tcja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; The CRISPR Journal Volume 6 ; 6 ; tcja ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; The CRISPR Journal Volume 7 ; 7 ; tcja ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; The CRISPR Journal Volume 7 ; 7 ; tcja ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; The CRISPR Journal Volume 8 ; 8 ; tcja ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; The CRISPR Journal Volume 9 ; 9 ; tcja ; https://journals.sagepub.com/ ; >
 
@@ -13462,7 +13462,7 @@
       au < frozen ; exists ; 2021 ; Cyberpsychology, Behavior, and Social Networking Volume 24 ; 24 ; cyba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Cyberpsychology, Behavior, and Social Networking Volume 25 ; 25 ; cyba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Cyberpsychology, Behavior, and Social Networking Volume 26 ; 26 ; cyba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Cyberpsychology, Behavior, and Social Networking Volume 27 ; 27 ; cyba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Cyberpsychology, Behavior, and Social Networking Volume 27 ; 27 ; cyba ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Cyberpsychology, Behavior, and Social Networking Volume 28 ; 28 ; cyba ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Cyberpsychology, Behavior, and Social Networking Volume 29 ; 29 ; cyba ; https://journals.sagepub.com/ ; >
 
@@ -13582,7 +13582,7 @@
       au < frozen ; exists ; 2021 ; Dermatitis Volume 32 ; 32 ; drma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Dermatitis Volume 33 ; 33 ; drma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Dermatitis Volume 34 ; 34 ; drma ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Dermatitis Volume 35 ; 35 ; drma ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Dermatitis Volume 35 ; 35 ; drma ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; Dermatitis Volume 36 ; 36 ; drma ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Dermatitis Volume 37 ; 37 ; drma ; https://journals.sagepub.com/ ; >
 
@@ -13743,7 +13743,7 @@
       au < frozen ; exists ; 2021 ; Diabetes Technology & Therapeutics Volume 23 ; 23 ; dtta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Diabetes Technology & Therapeutics Volume 24 ; 24 ; dtta ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Diabetes Technology & Therapeutics Volume 25 ; 25 ; dtta ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Diabetes Technology & Therapeutics Volume 26 ; 26 ; dtta ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Diabetes Technology & Therapeutics Volume 26 ; 26 ; dtta ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Diabetes Technology & Therapeutics Volume 27 ; 27 ; dtta ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Diabetes Technology & Therapeutics Volume 28 ; 28 ; dtta ; https://journals.sagepub.com/ ; >
 
@@ -14101,7 +14101,7 @@
       au < frozen ; exists ; 2021 ; DNA and Cell Biology Volume 40 ; 40 ; dnaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; DNA and Cell Biology Volume 41 ; 41 ; dnaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; DNA and Cell Biology Volume 42 ; 42 ; dnaa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; DNA and Cell Biology Volume 43 ; 43 ; dnaa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; DNA and Cell Biology Volume 43 ; 43 ; dnaa ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; DNA and Cell Biology Volume 44 ; 44 ; dnaa ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; DNA and Cell Biology Volume 45 ; 45 ; dnaa ; https://journals.sagepub.com/ ; >
 
@@ -14805,7 +14805,7 @@
       au < frozen ; exists ; 2021 ; Ecopsychology Volume 13 ; 13 ; ecoa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Ecopsychology Volume 14 ; 14 ; ecoa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Ecopsychology Volume 15 ; 15 ; ecoa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Ecopsychology Volume 16 ; 16 ; ecoa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Ecopsychology Volume 16 ; 16 ; ecoa ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Ecopsychology Volume 17 ; 17 ; ecoa ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Ecopsychology Volume 18 ; 18 ; ecoa ; https://journals.sagepub.com/ ; >
 
@@ -15475,7 +15475,7 @@
       au < frozen ; exists ; 2021 ; Election Law Journal: Rules, Politics, and Policy Volume 20 ; 20 ; elea ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Election Law Journal: Rules, Politics, and Policy Volume 21 ; 21 ; elea ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Election Law Journal: Rules, Politics, and Policy Volume 22 ; 22 ; elea ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Election Law Journal: Rules, Politics, and Policy Volume 23 ; 23 ; elea ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Election Law Journal: Rules, Politics, and Policy Volume 23 ; 23 ; elea ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Election Law Journal: Rules, Politics, and Policy Volume 24 ; 24 ; elea ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Election Law Journal: Rules, Politics, and Policy Volume 25 ; 25 ; elea ; https://journals.sagepub.com/ ; >
 
@@ -16314,7 +16314,7 @@
       au < frozen ; exists ; 2021 ; Environmental Engineering Science Volume 38 ; 38 ; eena ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Environmental Engineering Science Volume 39 ; 39 ; eena ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Environmental Engineering Science Volume 40 ; 40 ; eena ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Environmental Engineering Science Volume 41 ; 41 ; eena ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Environmental Engineering Science Volume 41 ; 41 ; eena ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; Environmental Engineering Science Volume 42 ; 42 ; eena ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Environmental Engineering Science Volume 43 ; 43 ; eena ; https://journals.sagepub.com/ ; >
 
@@ -16346,7 +16346,7 @@
       au < frozen ; exists ; 2021 ; Environmental Justice Volume 14 ; 14 ; ejua ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Environmental Justice Volume 15 ; 15 ; ejua ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Environmental Justice Volume 16 ; 16 ; ejua ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Environmental Justice Volume 17 ; 17 ; ejua ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Environmental Justice Volume 17 ; 17 ; ejua ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Environmental Justice Volume 18 ; 18 ; ejua ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Environmental Justice Volume 19 ; 19 ; ejua ; https://journals.sagepub.com/ ; >
 
@@ -19291,7 +19291,7 @@
       au < frozen ; exists ; 2021 ; Foodborne Pathogens and Disease Volume 18 ; 18 ; fpda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Foodborne Pathogens and Disease Volume 19 ; 19 ; fpda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Foodborne Pathogens and Disease Volume 20 ; 20 ; fpda ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Foodborne Pathogens and Disease Volume 21 ; 21 ; fpda ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Foodborne Pathogens and Disease Volume 21 ; 21 ; fpda ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Foodborne Pathogens and Disease Volume 22 ; 22 ; fpda ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Foodborne Pathogens and Disease Volume 23 ; 23 ; fpda ; https://journals.sagepub.com/ ; >
 
@@ -19363,7 +19363,7 @@
       au < frozen ; exists ; 2021 ; Forensic Genomics Volume 1 ; 1 ; fora ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Forensic Genomics Volume 2 ; 2 ; fora ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Forensic Genomics Volume 3 ; 3 ; fora ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Forensic Genomics Volume 4 ; 4 ; fora ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Forensic Genomics Volume 4 ; 4 ; fora ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Forensic Genomics Volume 5 ; 5 ; fora ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < manifest ; exists ; 2026 ; Forensic Genomics Volume 6 ; 6 ; fora ; https://journals.sagepub.com/ ; >
 
@@ -19689,7 +19689,7 @@
       au < frozen ; exists ; 2021 ; Games for Health Journal Volume 10 ; 10 ; gfha ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Games for Health Journal Volume 11 ; 11 ; gfha ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Games for Health Journal Volume 12 ; 12 ; gfha ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Games for Health Journal Volume 13 ; 13 ; gfha ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Games for Health Journal Volume 13 ; 13 ; gfha ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Games for Health Journal Volume 14 ; 14 ; gfha ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; Games for Health Journal Volume 15 ; 15 ; gfha ; https://journals.sagepub.com/ ; >
 
@@ -19785,7 +19785,7 @@
 
       au < frozen ; exists ; 2022 ; GEN Biotechnology Volume 1 ; 1 ; gnba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; GEN Biotechnology Volume 2 ; 2 ; gnba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; GEN Biotechnology Volume 3 ; 3 ; gnba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; GEN Biotechnology Volume 3 ; 3 ; gnba ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; GEN Biotechnology Volume 4 ; 4 ; gnba ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; GEN Biotechnology Volume 5 ; 5 ; gnba ; https://journals.sagepub.com/ ; >
 
@@ -20032,7 +20032,7 @@
       au < frozen ; exists ; 2021 ; Genetic Engineering & Biotechnology News Volume 41 ; 41 ; geba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Genetic Engineering & Biotechnology News Volume 42 ; 42 ; geba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Genetic Engineering & Biotechnology News Volume 43 ; 43 ; geba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Genetic Engineering & Biotechnology News Volume 44 ; 44 ; geba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Genetic Engineering & Biotechnology News Volume 44 ; 44 ; geba ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Genetic Engineering & Biotechnology News Volume 45 ; 45 ; geba ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Genetic Engineering & Biotechnology News Volume 46 ; 46 ; geba ; https://journals.sagepub.com/ ; >
 
@@ -20090,7 +20090,7 @@
       au < frozen ; exists ; 2021 ; Genetic Testing and Molecular Biomarkers Volume 25 ; 25 ; gtma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Genetic Testing and Molecular Biomarkers Volume 26 ; 26 ; gtma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Genetic Testing and Molecular Biomarkers Volume 27 ; 27 ; gtma ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Genetic Testing and Molecular Biomarkers Volume 28 ; 28 ; gtma ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Genetic Testing and Molecular Biomarkers Volume 28 ; 28 ; gtma ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Genetic Testing and Molecular Biomarkers Volume 29 ; 29 ; gtma ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Genetic Testing and Molecular Biomarkers Volume 30 ; 30 ; gtma ; https://journals.sagepub.com/ ; >
 
@@ -21410,7 +21410,7 @@
       au < frozen ; exists ; 2021 ; Health Equity Volume 5 ; 5 ; heqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Health Equity Volume 6 ; 6 ; heqa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Health Equity Volume 7 ; 7 ; heqa ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Health Equity Volume 8 ; 8 ; heqa ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Health Equity Volume 8 ; 8 ; heqa ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Health Equity Volume 9 ; 9 ; heqa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Health Equity Volume 10 ; 10 ; heqa ; https://journals.sagepub.com/ ; >
 
@@ -21462,7 +21462,7 @@
       au < frozen ; exists ; 2021 ; Health Security Volume 19 ; 19 ; hsca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Health Security Volume 20 ; 20 ; hsca ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Health Security Volume 21 ; 21 ; hsca ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Health Security Volume 22 ; 22 ; hsca ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Health Security Volume 22 ; 22 ; hsca ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Health Security Volume 23 ; 23 ; hsca ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < crawling ; exists ; 2026 ; Health Security Volume 24 ; 24 ; hsca ; https://journals.sagepub.com/ ; >
 
@@ -21608,7 +21608,7 @@
       au < frozen ; exists ; 2021 ; High Altitude Medicine & Biology Volume 22 ; 22 ; hama ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; High Altitude Medicine & Biology Volume 23 ; 23 ; hama ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; High Altitude Medicine & Biology Volume 24 ; 24 ; hama ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; High Altitude Medicine & Biology Volume 25 ; 25 ; hama ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; High Altitude Medicine & Biology Volume 25 ; 25 ; hama ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2025 ; High Altitude Medicine & Biology Volume 26 ; 26 ; hama ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
       au < crawling ; exists ; 2026 ; High Altitude Medicine & Biology Volume 27 ; 27 ; hama ; https://journals.sagepub.com/ ; >
 
@@ -38087,7 +38087,7 @@
     au < frozen ; exists ; 2021 ; Journal of Neurotrauma Volume 37 ; 37 ; nrta ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Journal of Neurotrauma Volume 38 ; 38 ; nrta ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Journal of Neurotrauma Volume 39 ; 39 ; nrta ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Journal of Neurotrauma Volume 40 ; 40 ; nrta ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Journal of Neurotrauma Volume 40 ; 40 ; nrta ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Journal of Neurotrauma Volume 41 ; 41 ; nrta ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < crawling ; exists ; 2026 ; Journal of Neurotrauma Volume 42 ; 42 ; nrta ; https://journals.sagepub.com/ ; >
 
@@ -38181,7 +38181,7 @@
     au < frozen ; exists ; 2021 ; Journal of Ocular Pharmacology and Therapeutics Volume 37 ; 37 ; opta ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Journal of Ocular Pharmacology and Therapeutics Volume 38 ; 38 ; opta ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Journal of Ocular Pharmacology and Therapeutics Volume 39 ; 39 ; opta ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Journal of Ocular Pharmacology and Therapeutics Volume 40 ; 40 ; opta ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Journal of Ocular Pharmacology and Therapeutics Volume 40 ; 40 ; opta ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Journal of Ocular Pharmacology and Therapeutics Volume 41 ; 41 ; opta ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; Journal of Ocular Pharmacology and Therapeutics Volume 42 ; 42 ; opta ; https://journals.sagepub.com/ ; >
 
@@ -38500,7 +38500,7 @@
     au < frozen ; exists ; 2021 ; Journal of Palliative Medicine Volume 24 ; 24 ; plma ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Journal of Palliative Medicine Volume 25 ; 25 ; plma ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Journal of Palliative Medicine Volume 26 ; 26 ; plma ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Journal of Palliative Medicine Volume 27 ; 27 ; plma ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Journal of Palliative Medicine Volume 27 ; 27 ; plma ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Journal of Palliative Medicine Volume 28 ; 28 ; plma ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < manifest ; exists ; 2026 ; Journal of Palliative Medicine Volume 29 ; 29 ; plma ; https://journals.sagepub.com/ ; >
 
@@ -42861,7 +42861,7 @@
     au < frozen ; exists ; 2021 ; Journal of Women's Health Volume 30 ; 30 ; jwha ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Journal of Women's Health Volume 31 ; 31 ; jwha ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Journal of Women's Health Volume 32 ; 32 ; jwha ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Journal of Women's Health Volume 33 ; 33 ; jwha ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Journal of Women's Health Volume 33 ; 33 ; jwha ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2025 ; Journal of Women's Health Volume 34 ; 34 ; jwha ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
     au < manifest ; exists ; 2026 ; Journal of Women's Health Volume 35 ; 35 ; jwha ; https://journals.sagepub.com/ ; >
 
@@ -43288,7 +43288,7 @@
     au < frozen ; exists ; 2021 ; LGBT Health Volume 8 ; 8 ; lgba ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; LGBT Health Volume 9 ; 9 ; lgba ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; LGBT Health Volume 10 ; 10 ; lgba ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; LGBT Health Volume 11 ; 11 ; lgba ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; LGBT Health Volume 11 ; 11 ; lgba ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2025 ; LGBT Health Volume 12 ; 12 ; lgba ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; LGBT Health Volume 13 ; 13 ; lgba ; https://journals.sagepub.com/ ; >
 
@@ -45097,7 +45097,7 @@
     au < frozen ; exists ; 2021 ; Medical Acupuncture Volume 33 ; 33 ; acua ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Medical Acupuncture Volume 34 ; 34 ; acua ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Medical Acupuncture Volume 35 ; 35 ; acua ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Medical Acupuncture Volume 36 ; 36 ; acua ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Medical Acupuncture Volume 36 ; 36 ; acua ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Medical Acupuncture Volume 37 ; 37 ; acua ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < crawling ; exists ; 2026 ; Medical Acupuncture Volume 38 ; 38 ; acua ; https://journals.sagepub.com/ ; >
 
@@ -45724,7 +45724,7 @@
       au < frozen ; exists ; 2021 ; Metabolic Syndrome and Related Disorders Volume 19 ; 19 ; mtba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Metabolic Syndrome and Related Disorders Volume 20 ; 20 ; mtba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Metabolic Syndrome and Related Disorders Volume 21 ; 21 ; mtba ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Metabolic Syndrome and Related Disorders Volume 22 ; 22 ; mtba ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Metabolic Syndrome and Related Disorders Volume 22 ; 22 ; mtba ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Metabolic Syndrome and Related Disorders Volume 23 ; 23 ; mtba ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < manifest ; exists ; 2026 ; Metabolic Syndrome and Related Disorders Volume 24 ; 24 ; mtba ; https://journals.sagepub.com/ ; >
 
@@ -45805,7 +45805,7 @@
     au < frozen ; exists ; 2021 ; Microbial Drug Resistance Volume 27 ; 27 ; mdra ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Microbial Drug Resistance Volume 28 ; 28 ; mdra ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Microbial Drug Resistance Volume 29 ; 29 ; mdra ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Microbial Drug Resistance Volume 30 ; 30 ; mdra ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Microbial Drug Resistance Volume 30 ; 30 ; mdra ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Microbial Drug Resistance Volume 31 ; 31 ; mdra ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; Microbial Drug Resistance Volume 32 ; 32 ; mdra ; https://journals.sagepub.com/ ; >
 
@@ -45932,7 +45932,7 @@
       au < frozen ; exists ; 2021 ; Model Assisted Statistics and Applications Volume 16 ; 16 ; moda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Model Assisted Statistics and Applications Volume 17 ; 17 ; moda ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Model Assisted Statistics and Applications Volume 18 ; 18 ; moda ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Model Assisted Statistics and Applications Volume 19 ; 19 ; moda ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Model Assisted Statistics and Applications Volume 19 ; 19 ; moda ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < deepCrawl ; exists ; 2025 ; Model Assisted Statistics and Applications Volume 20 ; 20 ; moda ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 2026 ; Model Assisted Statistics and Applications Volume 21 ; 21 ; moda ; https://journals.sagepub.com/ ; >
 
@@ -46159,7 +46159,7 @@
     au < frozen ; exists ; 2021 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 40 ; 40 ; maia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 41 ; 41 ; maia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 42 ; 42 ; maia ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 43 ; 43 ; maia ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 43 ; 43 ; maia ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2025 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 44 ; 44 ; maia ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
     au < manifest ; exists ; 2026 ; Monoclonal Antibodies in Immunodiagnosis & Immunotherapy Volume 45 ; 45 ; maia ; https://journals.sagepub.com/ ; >
 
@@ -46226,7 +46226,7 @@
         au < frozen ; exists ; 2021 ; Multiagent and Grid Systems Volume 17 ; 17 ; mgsa ; https://journals.sagepub.com/ ; >
         au < frozen ; exists ; 2022 ; Multiagent and Grid Systems Volume 18 ; 18 ; mgsa ; https://journals.sagepub.com/ ; >
         au < frozen ; exists ; 2023 ; Multiagent and Grid Systems Volume 19 ; 19 ; mgsa ; https://journals.sagepub.com/ ; >
-        au < frozen ; exists ; 2024 ; Multiagent and Grid Systems Volume 20 ; 20 ; mgsa ; https://journals.sagepub.com/ ; >
+        au < finished ; manifest ; 2024 ; Multiagent and Grid Systems Volume 20 ; 20 ; mgsa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
         au < deepCrawl ; exists ; 2025 ; Multiagent and Grid Systems Volume 21 ; 21 ; mgsa ; https://journals.sagepub.com/ ; >
         au < manifest ; exists ; 2026 ; Multiagent and Grid Systems Volume 22 ; 22 ; mgsa ; https://journals.sagepub.com/ ; >
 
@@ -47281,8 +47281,8 @@
         au < frozen ; exists ; 2022 ; NeuroRehabilitation Volume 51 ; 51 ; nrea ; https://journals.sagepub.com/ ; >
         au < frozen ; exists ; 2023 ; NeuroRehabilitation Volume 52 ; 52 ; nrea ; https://journals.sagepub.com/ ; >
         au < frozen ; exists ; 2023 ; NeuroRehabilitation Volume 53 ; 53 ; nrea ; https://journals.sagepub.com/ ; >
-        au < frozen ; exists ; 2024 ; NeuroRehabilitation Volume 54 ; 54 ; nrea ; https://journals.sagepub.com/ ; >
-        au < frozen ; exists ; 2024 ; NeuroRehabilitation Volume 55 ; 55 ; nrea ; https://journals.sagepub.com/ ; >
+        au < finished ; manifest ; 2024 ; NeuroRehabilitation Volume 54 ; 54 ; nrea ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
+        au < finished ; manifest ; 2024 ; NeuroRehabilitation Volume 55 ; 55 ; nrea ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
         au < finished ; manifest ; 2025 ; NeuroRehabilitation Volume 56 ; 56 ; nrea ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
         au < finished ; manifest ; 2025 ; NeuroRehabilitation Volume 57 ; 57 ; nrea ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
         au < crawling ; exists ; 2026 ; NeuroRehabilitation Volume 58 ; 58 ; nrea ; https://journals.sagepub.com/ ; >
@@ -47387,7 +47387,7 @@
       au < frozen ; exists ; 2021 ; Neurotrauma Reports Volume 2 ; 2 ; ntra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Neurotrauma Reports Volume 3 ; 3 ; ntra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Neurotrauma Reports Volume 4 ; 4 ; ntra ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Neurotrauma Reports Volume 5 ; 5 ; ntra ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Neurotrauma Reports Volume 5 ; 5 ; ntra ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2025 ; Neurotrauma Reports Volume 6 ; 6 ; ntra ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Neurotrauma Reports Volume 7 ; 7 ; ntra ; https://journals.sagepub.com/ ; >
 
@@ -47561,7 +47561,7 @@
     au < frozen ; exists ; 2021 ; New Space Volume 9 ; 9 ; nspa ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; New Space Volume 10 ; 10 ; nspa ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; New Space Volume 11 ; 11 ; nspa ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; New Space Volume 12 ; 12 ; nspa ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; New Space Volume 12 ; 12 ; nspa ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2025 ; New Space Volume 13 ; 13 ; nspa ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; New Space Volume 14 ; 14 ; nspa ; https://journals.sagepub.com/ ; >
 
@@ -48176,7 +48176,7 @@
     au < frozen ; exists ; 2021 ; Nucleic Acid Therapeutics Volume 31 ; 31 ; nata ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Nucleic Acid Therapeutics Volume 32 ; 32 ; nata ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Nucleic Acid Therapeutics Volume 33 ; 33 ; nata ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Nucleic Acid Therapeutics Volume 34 ; 34 ; nata ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Nucleic Acid Therapeutics Volume 34 ; 34 ; nata ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; Nucleic Acid Therapeutics Volume 35 ; 35 ; nata ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
     au < manifest ; exists ; 2026 ; Nucleic Acid Therapeutics Volume 36 ; 36 ; nata ; https://journals.sagepub.com/ ; >
 
@@ -48343,7 +48343,7 @@
       au < frozen ; exists ; 2021-2022 ; Nutrition and Healthy Aging Volume 6 ; 6 ; nutb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Nutrition and Healthy Aging Volume 7 ; 7 ; nutb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Nutrition and Healthy Aging Volume 8 ; 8 ; nutb ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Nutrition and Healthy Aging Volume 9 ; 9 ; nutb ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Nutrition and Healthy Aging Volume 9 ; 9 ; nutb ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Nutrition and Healthy Aging Volume 10 ; 10 ; nutb ; https://journals.sagepub.com/ ; >
       au < expected ; exists ; 2026 ; Nutrition and Healthy Aging Volume 11 ; 11 ; nutb ; https://journals.sagepub.com/ ; >
 
@@ -48570,7 +48570,7 @@
     au < frozen ; exists ; 2021 ; OMICS: A Journal of Integrative Biology Volume 25 ; 25 ; omia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; OMICS: A Journal of Integrative Biology Volume 26 ; 26 ; omia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; OMICS: A Journal of Integrative Biology Volume 27 ; 27 ; omia ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; OMICS: A Journal of Integrative Biology Volume 28 ; 28 ; omia ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; OMICS: A Journal of Integrative Biology Volume 28 ; 28 ; omia ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2025 ; OMICS: A Journal of Integrative Biology Volume 29 ; 29 ; omia ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; OMICS: A Journal of Integrative Biology Volume 30 ; 30 ; omia ; https://journals.sagepub.com/ ; >
 
@@ -49340,7 +49340,7 @@
     au < frozen ; exists ; 2021 ; Pediatric Allergy, Immunology, and Pulmonology Volume 34 ; 34 ; paia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; Pediatric Allergy, Immunology, and Pulmonology Volume 35 ; 35 ; paia ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; Pediatric Allergy, Immunology, and Pulmonology Volume 36 ; 36 ; paia ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; Pediatric Allergy, Immunology, and Pulmonology Volume 37 ; 37 ; paia ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; Pediatric Allergy, Immunology, and Pulmonology Volume 37 ; 37 ; paia ; https://journals.sagepub.com/ ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2025 ; Pediatric Allergy, Immunology, and Pulmonology Volume 38 ; 38 ; paia ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < crawling ; exists ; 2026 ; Pediatric Allergy, Immunology, and Pulmonology Volume 39 ; 39 ; paia ; https://journals.sagepub.com/ ; >
 
@@ -49908,7 +49908,7 @@
     au < frozen ; exists ; 2021 ; PHAGE Volume 2 ; 2 ; ptaa ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2022 ; PHAGE Volume 3 ; 3 ; ptaa ; https://journals.sagepub.com/ ; >
     au < frozen ; exists ; 2023 ; PHAGE Volume 4 ; 4 ; ptaa ; https://journals.sagepub.com/ ; >
-    au < frozen ; exists ; 2024 ; PHAGE Volume 5 ; 5 ; ptaa ; https://journals.sagepub.com/ ; >
+    au < finished ; manifest ; 2024 ; PHAGE Volume 5 ; 5 ; ptaa ; https://journals.sagepub.com/ ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2025 ; PHAGE Volume 6 ; 6 ; ptaa ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
     au < crawling ; exists ; 2026 ; PHAGE Volume 7 ; 7 ; ptaa ; https://journals.sagepub.com/ ; >
 
@@ -72224,7 +72224,7 @@
       au < frozen ; exists ; 2021 ; Earthquake Spectra Volume 37 ; 37 ; eqsa ; https://journals.sagepub.com/ ;  >
       au < frozen ; exists ; 2022 ; Earthquake Spectra Volume 38 ; 38 ; eqsa ; https://journals.sagepub.com/ ;  >
       au < frozen ; exists ; 2023 ; Earthquake Spectra Volume 39 ; 39 ; eqsa ; https://journals.sagepub.com/ ;  >
-      au < frozen ; exists ; 2024 ; Earthquake Spectra Volume 40 ; 40 ; eqsa ; https://journals.sagepub.com/ ;  >
+      au < finished ; manifest ; 2024 ; Earthquake Spectra Volume 40 ; 40 ; eqsa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Earthquake Spectra Volume 41 ; 41 ; eqsa ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < expected ; exists ; 2026 ; Earthquake Spectra Volume 42 ; 42 ; eqsa ; https://journals.sagepub.com/ ;  >
 
@@ -77693,7 +77693,7 @@
       au < frozen ; exists ; 2021 ; Public Finance and Management Volume 20 ; 20 ; pfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022-2023 ; Public Finance and Management Volume 21 ; 21 ; pfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2023 ; Public Finance and Management Volume 22 ; 22 ; pfma ; https://journals.sagepub.com/ ; >
-      au < frozen ; exists ; 2024 ; Public Finance and Management Volume 23 ; 23 ; pfma ; https://journals.sagepub.com/ ; >
+      au < finished ; manifest ; 2024 ; Public Finance and Management Volume 23 ; 23 ; pfma ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Public Finance and Management Volume 24 ; 24 ; pfma ; https://journals.sagepub.com/ ; >
       au < crawling ; exists ; 2026 ; Public Finance and Management Volume 25 ; 25 ; pfma ; https://journals.sagepub.com/ ; >
 
