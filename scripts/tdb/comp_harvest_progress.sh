@@ -14,14 +14,14 @@ now=$(date)
 echo "Generated: $now" > $tpath/$logfile
 
 #Report on processing the current year's content
-echo
-echo "***Processing CLOCKSS $YEAR content:"
-$tdbout -Q "publisher:info[contract] is \"$YEAR\"" -t publisher,plugin,year,publisher:info[tester],publisher:info[contract],status,publisher:info[platform],file tdb/clockssingest/*.tdb | python3 ./scripts/tdb/statuses_clockss_harvest.py
+#echo
+#echo "***Processing CLOCKSS $YEAR content:"
+#$tdbout -Q "publisher:info[contract] is \"$YEAR\"" -t publisher,plugin,year,publisher:info[tester],publisher:info[contract],status,publisher:info[platform],file tdb/clockssingest/*.tdb | python3 ./scripts/tdb/statuses_clockss_harvest.py
 
 #Update above to this in 2027
-#echo
-#echo "***Processing CLOCKSS $YEAR and $LAST_YEAR content:"
-#tdbout -Q "publisher:info[contract] is \"$YEAR\" or publisher:info[contract] is \"$LAST_YEAR\"" -t publisher,plugin,year,publisher:info[tester],publisher:info[contract],status,publisher:info[platform],file tdb/clockssingest/*.tdb | python3 ./scripts/tdb/statuses_clockss_harvest.py
+echo
+echo "***Processing CLOCKSS $YEAR and $LAST_YEAR content:"
+tdbout -Q "publisher:info[contract] is \"$YEAR\" or publisher:info[contract] is \"$LAST_YEAR\"" -t publisher,plugin,year,publisher:info[tester],publisher:info[contract],status,publisher:info[platform],file tdb/clockssingest/*.tdb | python3 ./scripts/tdb/statuses_clockss_harvest.py
 
 #List titles for harvest plugins in development pending
 echo
