@@ -17468,7 +17468,7 @@
       >
       param[journal_id] = baj
 
-      au < crawling ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; Business Analyst Journal Volume 43 ; 43 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Business Analyst Journal Volume 44 ; 44 ; >
       au < ready ; exists ; 2024 ; 2024 ; Business Analyst Journal Volume 45 ; 45 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Business Analyst Journal Volume 46 ; 46 ; >
@@ -17518,9 +17518,9 @@
       >
       param[journal_id] = dts
 
-      au < crawling ; exists ; 2022 ; 2022 ; Digital Transformation and Society Volume 1 ; 1 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; Digital Transformation and Society Volume 1 ; 1 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Digital Transformation and Society Volume 2 ; 2 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Digital Transformation and Society Volume 3 ; 3 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Digital Transformation and Society Volume 3 ; 3 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Digital Transformation and Society Volume 4 ; 4 ; >
       au < ready ; exists ; 2026 ; 2026 ; Digital Transformation and Society Volume 5 ; 5 ; >
 
@@ -17565,7 +17565,7 @@
       param[journal_id] = ejms
 
       au < manifest ; exists ; 2020 ; 2020 ; European Journal of Management Studies Volume 25 ; 25 ; >
-      au < crawling ; exists ; 2021 ; 2021 ; European Journal of Management Studies Volume 26 ; 26 ; >
+      au < frozen ; exists ; 2021 ; 2021 ; European Journal of Management Studies Volume 26 ; 26 ; >
       au < frozen ; exists ; 2022 ; 2022 ; European Journal of Management Studies Volume 27 ; 27 ; >
       au < ready ; exists ; 2023 ; 2023 ; European Journal of Management Studies Volume 28 ; 28 ; >
       au < manifest ; exists ; 2024 ; 2024 ; European Journal of Management Studies Volume 29 ; 29 ; >
@@ -17618,7 +17618,7 @@
       au < manifest ; exists ; 2021 ; 2021 ; Fulbright Review of Economics and Policy Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Fulbright Review of Economics and Policy Volume 2 ; 2 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Fulbright Review of Economics and Policy Volume 3 ; 3 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Fulbright Review of Economics and Policy Volume 4 ; 4 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Fulbright Review of Economics and Policy Volume 4 ; 4 ; >
 
   }
 
@@ -17813,7 +17813,7 @@
       au < manifest ; exists ; 2019 ; 2019 ; Journal of Character Education Volume 15 [2019] ; 15 ; >
       au < manifest ; exists ; 2020 ; 2020 ; Journal of Character Education Volume 16 [2020] ; 16 ; >
       au < ready ; exists ; 2021 ; 2021 ; Journal of Character Education Volume 17 [2021] ; 17 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; Journal of Character Education Volume 18 [2022] ; 18 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Character Education Volume 18 [2023] ; 18 ; >
       au < ready ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 19 [2024] ; 19 ; >
       au < frozen ; exists ; 2024 ; 2024 ; Journal of Character Education Volume 20 [2024] ; 20 ; >
@@ -18021,7 +18021,7 @@
       au < manifest ; exists ; 2021 ; 2021 ; Journal of Money and Business Volume 1 ; 1 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Journal of Money and Business Volume 2 ; 2 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Journal of Money and Business Volume 3 ; 3 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Journal of Money and Business Volume 4 ; 4 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Journal of Money and Business Volume 4 ; 4 ; >
       au < ready ; exists ; 2025 ; 2025 ; Journal of Money and Business Volume 5 ; 5 ; >
       au < expected ; exists ; 2026 ; 2026 ; Journal of Money and Business Volume 6 ; 6 ; >
 
@@ -18076,7 +18076,7 @@
       param[journal_id] = jts
 
       au < ready ; exists ; 2023 ; 2023 ; Journal of Trade Science Volume 11 ; 11 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Journal of Trade Science Volume 12 ; 12 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Journal of Trade Science Volume 12 ; 12 ; >
       au < manifest ; exists ; 2025 ; 2025 ; Journal of Trade Science Volume 13 ; 13 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Journal of Trade Science Volume 14 ; 14 ; >
 
@@ -18104,7 +18104,7 @@
       >
       param[journal_id] = lbsjmr
 
-      au < crawling ; exists ; 2022 ; 2022 ; LBS Journal of Management & Research Volume 20 ; 20 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; LBS Journal of Management & Research Volume 20 ; 20 ; >
       au < manifest ; exists ; 2023 ; 2023 ; LBS Journal of Management & Research Volume 21 ; 21 ; >
       au < ready ; exists ; 2024 ; 2024 ; LBS Journal of Management & Research Volume 22 ; 22 ; >
       au < ready ; exists ; 2025 ; 2025 ; LBS Journal of Management & Research Volume 23 ; 23 ; >
@@ -18337,10 +18337,10 @@
       au < frozen ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 21 [2021] ; 21 ; >
       au < manifest ; exists ; 2021 ; 2021 ; Quarterly Review of Education Volume 22 [2021] ; 22 ; >
       au < ready ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 22 [2022] ; 22 ; >
-      au < crawling ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
+      au < frozen ; exists ; 2022 ; 2022 ; Quarterly Review of Education Volume 23 [2022] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 23 [2023] ; 23 ; >
       au < manifest ; exists ; 2023 ; 2023 ; Quarterly Review of Education Volume 24 [2023] ; 24 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 ; >
       au < frozen ; exists ; 2024 ; 2024 ; Quarterly Review of Education Volume 25 [2024] ; 25 ; >
       au < ready ; exists ; 2025 ; 2025 ; Quarterly Review of Education Volume 26 ; 26 ; >
       au < manifest ; exists ; 2026 ; 2026 ; Quarterly Review of Education Volume 27 ; 27 ; >
@@ -18502,10 +18502,10 @@
       au < manifest ; exists ; 2019 ; 2019 ; The SoJo Journal Volume 4 [2019] ; 4 ; >
       au < manifest ; exists ; 2019 ; 2019 ; The SoJo Journal Volume 5 [2019] ; 5 ; >
       au < manifest ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 6 [2021] ; 6 ; >
-      au < crawling ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 7 [2021] ; 7 ; >
+      au < frozen ; exists ; 2021 ; 2021 ; The SoJo Journal Volume 7 [2021] ; 7 ; >
       au < manifest ; exists ; 2022 ; 2022 ; The SoJo Journal Volume 7 [2022] ; 7 ; >
       au < manifest ; exists ; 2023 ; 2023 ; The SoJo Journal Volume 8 ; 8 ; >
-      au < crawling ; exists ; 2024 ; 2024 ; The SoJo Journal Volume 9 ; 9 ; >
+      au < frozen ; exists ; 2024 ; 2024 ; The SoJo Journal Volume 9 ; 9 ; >
       au < frozen ; exists ; 2025 ; 2025 ; The SoJo Journal Volume 11 ; 11 ; >
       au < manifest ; exists ; 2026 ; 2026 ; The SoJo Journal Volume 12 ; 12 ; >
 
@@ -18550,10 +18550,10 @@
       au < manifest ; exists ; 2017 ; 2017 ; Distance Learning Volume 14 ; 14 ; >
       au < manifest ; exists ; 2018 ; 2018 ; Distance Learning Volume 15 ; 15 ; >
       au < manifest ; exists ; 2019 ; 2019 ; Distance Learning Volume 16 ; 16 ; >
-      au < crawling ; exists ; 2020 ; 2020 ; Distance Learning Volume 17 ; 17 ; >
+      au < frozen ; exists ; 2020 ; 2020 ; Distance Learning Volume 17 ; 17 ; >
       au < ready ; exists ; 2021 ; 2021 ; Distance Learning Volume 18 ; 18 ; >
       au < manifest ; exists ; 2022 ; 2022 ; Distance Learning Volume 19 ; 19 ; >
-      au < crawling ; exists ; 2023 ; 2023 ; Distance Learning Volume 20 ; 20 ; >
+      au < frozen ; exists ; 2023 ; 2023 ; Distance Learning Volume 20 ; 20 ; >
       au < ready ; exists ; 2024 ; 2024 ; Distance Learning Volume 21 ; 21 ; >
 
   }
