@@ -11,7 +11,6 @@ import org.lockss.plugin.ArticleIteratorFactory;
 import org.lockss.plugin.SubTreeArticleIteratorBuilder;
 import org.lockss.util.Logger;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.regex.Pattern;
@@ -66,8 +65,13 @@ public class SilverchairCommonThemeArticleIteratorFactory implements ArticleIter
     // vol/issue/page/id must all be numeric, and slug must be the final segment
     // since we got doi as relative url as in <div class="comment">doi: <a class="link" href="10.1666/13-053" target="_blank">10.1666/13-053</a>.</div>
     private static Pattern HTML_PATTERN = Pattern.compile(
-            "/article/([\\w-]+/[\\w-]+/[^/]+/\\d+)/([\\w][\\w-]*)$",
+            "/article/([\\w-]+/[\\w%()-]+/[^/]+/\\d+)/([\\w][\\w-]*)$",
             Pattern.CASE_INSENSITIVE);
+    // DOI-form URLs (older content, no volume in path), e.g.
+    // https://online.ucpress.edu/representations/article/doi/10.2307/2902922/82567/Errata-Spenser-s-Ravishment-Rape-and-Rapture-in
+    private static final Pattern DOI_HTML_PATTERN = Pattern.compile(
+            "/article/(doi/10\\.\\d{4,}/[^/]+/\\d+)/([\\w][\\w-]*)$", Pattern.CASE_INSENSITIVE);
+
 
     private static String HTML_REPLACEMENT = "/article/$1/$2";
     private static String CITATION_REPLACEMENT = "/downloadcitation/$1?format=ris";
@@ -87,8 +91,11 @@ public class SilverchairCommonThemeArticleIteratorFactory implements ArticleIter
                         PATTERN_TEMPLATE,
                         Pattern.CASE_INSENSITIVE);
 
-        builder.addAspect(  HTML_PATTERN,
-                            HTML_REPLACEMENT,
+        // One aspect, two match patterns: volume-path URLs and DOI-form URLs.
+        // Must stay a single aspect -- a separate, lower-priority DOI aspect defers to
+        // this one (same replacement URL) and the DOI article is never emitted.
+        builder.addAspect(  Arrays.asList(HTML_PATTERN, DOI_HTML_PATTERN),
+                            Arrays.asList(HTML_REPLACEMENT, HTML_REPLACEMENT),
                             ArticleFiles.ROLE_FULL_TEXT_HTML,
                             ArticleFiles.ROLE_ARTICLE_METADATA);
 
