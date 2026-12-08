@@ -64,11 +64,11 @@
     param[journal_id] = arj
     # online from 2005
 
-    au < manifest ; 2005 ; 2005 ; Accounting Research Journal Volume 18 ; 18 >
-    au < manifest ; 2006 ; 2006 ; Accounting Research Journal Volume 19 ; 19 >
-    au < manifest ; 2007 ; 2007 ; Accounting Research Journal Volume 20 ; 20 >
-    au < manifest ; 2008 ; 2008 ; Accounting Research Journal Volume 21 ; 21 >
-    au < manifest ; 2009 ; 2009 ; Accounting Research Journal Volume 22 ; 22 >
+    au < ready ; 2005 ; 2005 ; Accounting Research Journal Volume 18 ; 18 >
+    au < ready ; 2006 ; 2006 ; Accounting Research Journal Volume 19 ; 19 >
+    au < ready ; 2007 ; 2007 ; Accounting Research Journal Volume 20 ; 20 >
+    au < ready ; 2008 ; 2008 ; Accounting Research Journal Volume 21 ; 21 >
+    au < ready ; 2009 ; 2009 ; Accounting Research Journal Volume 22 ; 22 >
     au < doNotProcess ; 2010 ; 2010 ; Accounting Research Journal Volume 23 ; 23 >
     au < doNotProcess ; 2011 ; 2011 ; Accounting Research Journal Volume 24 ; 24 >
     au < doNotProcess ; 2012 ; 2012 ; Accounting Research Journal Volume 25 ; 25 >
@@ -100,28 +100,28 @@
     comment[journal_issn] = 0951-3574
     param[journal_id] = aaaj
 
-    au < manifest ; 1988 ; 1988 ; Accounting, Auditing & Accountability Journal Volume 1 ; 1 >
+    au < ready ; 1988 ; 1988 ; Accounting, Auditing & Accountability Journal Volume 1 ; 1 >
     au < manifest ; 1989 ; 1989 ; Accounting, Auditing & Accountability Journal Volume 2 ; 2 >
     au < manifest ; 1990 ; 1990 ; Accounting, Auditing & Accountability Journal Volume 3 ; 3 >
     au < manifest ; 1991 ; 1991 ; Accounting, Auditing & Accountability Journal Volume 4 ; 4 >
     au < manifest ; 1992 ; 1992 ; Accounting, Auditing & Accountability Journal Volume 5 ; 5 >
     au < manifest ; 1993 ; 1993 ; Accounting, Auditing & Accountability Journal Volume 6 ; 6 >
-    au < manifest ; 1994 ; 1994 ; Accounting, Auditing & Accountability Journal Volume 7 ; 7 >
-    au < manifest ; 1995 ; 1995 ; Accounting, Auditing & Accountability Journal Volume 8 ; 8 >
+    au < ready ; 1994 ; 1994 ; Accounting, Auditing & Accountability Journal Volume 7 ; 7 >
+    au < ready ; 1995 ; 1995 ; Accounting, Auditing & Accountability Journal Volume 8 ; 8 >
     au < doNotProcess ; 1996 ; 1996 ; Accounting, Auditing & Accountability Journal Volume 9 ; 9 >
-    au < manifest ; 1997 ; 1997 ; Accounting, Auditing & Accountability Journal Volume 10 ; 10 >
-    au < manifest ; 1998 ; 1998 ; Accounting, Auditing & Accountability Journal Volume 11 ; 11 >
-    au < manifest ; 1999 ; 1999 ; Accounting, Auditing & Accountability Journal Volume 12 ; 12 >
-    au < manifest ; 2000 ; 2000 ; Accounting, Auditing & Accountability Journal Volume 13 ; 13 >
-    au < manifest ; 2001 ; 2001 ; Accounting, Auditing & Accountability Journal Volume 14 ; 14 >
-    au < manifest ; 2002 ; 2002 ; Accounting, Auditing & Accountability Journal Volume 15 ; 15 >
-    au < manifest ; 2003 ; 2003 ; Accounting, Auditing & Accountability Journal Volume 16 ; 16 >
-    au < manifest ; 2004 ; 2004 ; Accounting, Auditing & Accountability Journal Volume 17 ; 17 >
-    au < manifest ; 2005 ; 2005 ; Accounting, Auditing & Accountability Journal Volume 18 ; 18 >
-    au < manifest ; 2006 ; 2006 ; Accounting, Auditing & Accountability Journal Volume 19 ; 19 >
-    au < manifest ; 2007 ; 2007 ; Accounting, Auditing & Accountability Journal Volume 20 ; 20 >
-    au < manifest ; 2008 ; 2008 ; Accounting, Auditing & Accountability Journal Volume 21 ; 21 >
-    au < manifest ; 2009 ; 2009 ; Accounting, Auditing & Accountability Journal Volume 22 ; 22 >
+    au < ready ; 1997 ; 1997 ; Accounting, Auditing & Accountability Journal Volume 10 ; 10 >
+    au < ready ; 1998 ; 1998 ; Accounting, Auditing & Accountability Journal Volume 11 ; 11 >
+    au < ready ; 1999 ; 1999 ; Accounting, Auditing & Accountability Journal Volume 12 ; 12 >
+    au < ready ; 2000 ; 2000 ; Accounting, Auditing & Accountability Journal Volume 13 ; 13 >
+    au < ready ; 2001 ; 2001 ; Accounting, Auditing & Accountability Journal Volume 14 ; 14 >
+    au < ready ; 2002 ; 2002 ; Accounting, Auditing & Accountability Journal Volume 15 ; 15 >
+    au < ready ; 2003 ; 2003 ; Accounting, Auditing & Accountability Journal Volume 16 ; 16 >
+    au < ready ; 2004 ; 2004 ; Accounting, Auditing & Accountability Journal Volume 17 ; 17 >
+    au < ready ; 2005 ; 2005 ; Accounting, Auditing & Accountability Journal Volume 18 ; 18 >
+    au < ready ; 2006 ; 2006 ; Accounting, Auditing & Accountability Journal Volume 19 ; 19 >
+    au < ready ; 2007 ; 2007 ; Accounting, Auditing & Accountability Journal Volume 20 ; 20 >
+    au < ready ; 2008 ; 2008 ; Accounting, Auditing & Accountability Journal Volume 21 ; 21 >
+    au < ready ; 2009 ; 2009 ; Accounting, Auditing & Accountability Journal Volume 22 ; 22 >
     au < doNotProcess ; 2010 ; 2010 ; Accounting, Auditing & Accountability Journal Volume 23 ; 23 >
     au < doNotProcess ; 2011 ; 2011 ; Accounting, Auditing & Accountability Journal Volume 24 ; 24 >
     au < doNotProcess ; 2012 ; 2012 ; Accounting, Auditing & Accountability Journal Volume 25 ; 25 >
@@ -154,7 +154,7 @@
     param[journal_id] = add
 
     au < doNotProcess ; 2008 ; 2008 ; Advances in Dual Diagnosis Volume 1 ; 1 >
-    au < manifest ; 2009 ; 2009 ; Advances in Dual Diagnosis Volume 2 ; 2 >
+    au < ready ; 2009 ; 2009 ; Advances in Dual Diagnosis Volume 2 ; 2 >
     au < doNotProcess ; 2010 ; 2010 ; Advances in Dual Diagnosis Volume 3 ; 3 >
     au < doNotProcess ; 2011 ; 2011 ; Advances in Dual Diagnosis Volume 4 ; 4 >
     au < doNotProcess ; 2012 ; 2012 ; Advances in Dual Diagnosis Volume 5 ; 5 >
@@ -186,8 +186,8 @@
     param[journal_id] = amhld
     comment[continued_by] = 2044-1282
 
-    au < manifest ; 2007 ; 2007 ; Advances in Mental Health and Learning Disabilities Volume 1 ; 1 >
-    au < manifest ; 2008 ; 2008 ; Advances in Mental Health and Learning Disabilities Volume 2 ; 2 >
+    au < ready ; 2007 ; 2007 ; Advances in Mental Health and Learning Disabilities Volume 1 ; 1 >
+    au < ready ; 2008 ; 2008 ; Advances in Mental Health and Learning Disabilities Volume 2 ; 2 >
     au < doNotProcess ; 2009 ; 2009 ; Advances in Mental Health and Learning Disabilities Volume 3 ; 3 >
     au < doNotProcess ; 2010 ; 2010 ; Advances in Mental Health and Learning Disabilities Volume 4 ; 4 >
 
@@ -267,16 +267,16 @@
     param[journal_id] = afr
     # online from 2000
 
-    au < manifest ; 2000 ; 2000 ; Agricultural Finance Review Volume 60 ; 60 >
-    au < manifest ; 2001 ; 2001 ; Agricultural Finance Review Volume 61 ; 61 >
-    au < manifest ; 2002 ; 2002 ; Agricultural Finance Review Volume 62 ; 62 >
-    au < manifest ; 2003 ; 2003 ; Agricultural Finance Review Volume 63 ; 63 >
-    au < manifest ; 2004 ; 2004 ; Agricultural Finance Review Volume 64 ; 64 >
-    au < manifest ; 2005 ; 2005 ; Agricultural Finance Review Volume 65 ; 65 >
-    au < manifest ; 2006 ; 2006 ; Agricultural Finance Review Volume 66 ; 66 >
-    au < manifest ; 2007 ; 2007 ; Agricultural Finance Review Volume 67 ; 67 >
-    au < manifest ; 2008 ; 2008 ; Agricultural Finance Review Volume 68 ; 68 >
-    au < manifest ; 2009 ; 2009 ; Agricultural Finance Review Volume 69 ; 69 >
+    au < ready ; 2000 ; 2000 ; Agricultural Finance Review Volume 60 ; 60 >
+    au < ready ; 2001 ; 2001 ; Agricultural Finance Review Volume 61 ; 61 >
+    au < ready ; 2002 ; 2002 ; Agricultural Finance Review Volume 62 ; 62 >
+    au < ready ; 2003 ; 2003 ; Agricultural Finance Review Volume 63 ; 63 >
+    au < ready ; 2004 ; 2004 ; Agricultural Finance Review Volume 64 ; 64 >
+    au < ready ; 2005 ; 2005 ; Agricultural Finance Review Volume 65 ; 65 >
+    au < ready ; 2006 ; 2006 ; Agricultural Finance Review Volume 66 ; 66 >
+    au < ready ; 2007 ; 2007 ; Agricultural Finance Review Volume 67 ; 67 >
+    au < ready ; 2008 ; 2008 ; Agricultural Finance Review Volume 68 ; 68 >
+    au < ready ; 2009 ; 2009 ; Agricultural Finance Review Volume 69 ; 69 >
     au < doNotProcess ; 2010 ; 2010 ; Agricultural Finance Review Volume 70 ; 70 >
     au < doNotProcess ; 2011 ; 2011 ; Agricultural Finance Review Volume 71 ; 71 >
     au < doNotProcess ; 2012 ; 2012 ; Agricultural Finance Review Volume 72 ; 72 >
@@ -307,17 +307,17 @@
     comment[journal_issn] = 0002-2667
     param[journal_id] = aeat
 
-    au < manifest ; 1929 ; 1929 ; Aircraft Engineering and Aerospace Technology Volume 1 ; 1 >
-    au < manifest ; 1930 ; 1930 ; Aircraft Engineering and Aerospace Technology Volume 2 ; 2 >
-    au < manifest ; 1931 ; 1931 ; Aircraft Engineering and Aerospace Technology Volume 3 ; 3 >
-    au < manifest ; 1932 ; 1932 ; Aircraft Engineering and Aerospace Technology Volume 4 ; 4 >
-    au < manifest ; 1933 ; 1933 ; Aircraft Engineering and Aerospace Technology Volume 5 ; 5 >
-    au < manifest ; 1934 ; 1934 ; Aircraft Engineering and Aerospace Technology Volume 6 ; 6 >
-    au < manifest ; 1935 ; 1935 ; Aircraft Engineering and Aerospace Technology Volume 7 ; 7 >
-    au < manifest ; 1936 ; 1936 ; Aircraft Engineering and Aerospace Technology Volume 8 ; 8 >
-    au < manifest ; 1937 ; 1937 ; Aircraft Engineering and Aerospace Technology Volume 9 ; 9 >
-    au < manifest ; 1938 ; 1938 ; Aircraft Engineering and Aerospace Technology Volume 10 ; 10 >
-    au < manifest ; 1939 ; 1939 ; Aircraft Engineering and Aerospace Technology Volume 11 ; 11 >
+    au < ready ; 1929 ; 1929 ; Aircraft Engineering and Aerospace Technology Volume 1 ; 1 >
+    au < ready ; 1930 ; 1930 ; Aircraft Engineering and Aerospace Technology Volume 2 ; 2 >
+    au < ready ; 1931 ; 1931 ; Aircraft Engineering and Aerospace Technology Volume 3 ; 3 >
+    au < ready ; 1932 ; 1932 ; Aircraft Engineering and Aerospace Technology Volume 4 ; 4 >
+    au < ready ; 1933 ; 1933 ; Aircraft Engineering and Aerospace Technology Volume 5 ; 5 >
+    au < ready ; 1934 ; 1934 ; Aircraft Engineering and Aerospace Technology Volume 6 ; 6 >
+    au < ready ; 1935 ; 1935 ; Aircraft Engineering and Aerospace Technology Volume 7 ; 7 >
+    au < ready ; 1936 ; 1936 ; Aircraft Engineering and Aerospace Technology Volume 8 ; 8 >
+    au < ready ; 1937 ; 1937 ; Aircraft Engineering and Aerospace Technology Volume 9 ; 9 >
+    au < ready ; 1938 ; 1938 ; Aircraft Engineering and Aerospace Technology Volume 10 ; 10 >
+    au < ready ; 1939 ; 1939 ; Aircraft Engineering and Aerospace Technology Volume 11 ; 11 >
     au < manifest ; 1940 ; 1940 ; Aircraft Engineering and Aerospace Technology Volume 12 ; 12 >
     au < manifest ; 1941 ; 1941 ; Aircraft Engineering and Aerospace Technology Volume 13 ; 13 >
     au < manifest ; 1942 ; 1942 ; Aircraft Engineering and Aerospace Technology Volume 14 ; 14 >
@@ -378,7 +378,7 @@
     au < manifest ; 1997 ; 1997 ; Aircraft Engineering and Aerospace Technology Volume 69 ; 69 >
     au < manifest ; 1998 ; 1998 ; Aircraft Engineering and Aerospace Technology Volume 70 ; 70 >
     au < manifest ; 1999 ; 1999 ; Aircraft Engineering and Aerospace Technology Volume 71 ; 71 >
-    au < manifest ; 2000 ; 2000 ; Aircraft Engineering and Aerospace Technology Volume 72 ; 72 >
+    au < ready ; 2000 ; 2000 ; Aircraft Engineering and Aerospace Technology Volume 72 ; 72 >
     au < manifest ; 2001 ; 2001 ; Aircraft Engineering and Aerospace Technology Volume 73 ; 73 >
     au < manifest ; 2002 ; 2002 ; Aircraft Engineering and Aerospace Technology Volume 74 ; 74 >
     au < manifest ; 2003 ; 2003 ; Aircraft Engineering and Aerospace Technology Volume 75 ; 75 >
@@ -386,7 +386,7 @@
     au < manifest ; 2005 ; 2005 ; Aircraft Engineering and Aerospace Technology Volume 77 ; 77 >
     au < manifest ; 2006 ; 2006 ; Aircraft Engineering and Aerospace Technology Volume 78 ; 78 >
     au < manifest ; 2007 ; 2007 ; Aircraft Engineering and Aerospace Technology Volume 79 ; 79 >
-    au < manifest ; 2008 ; 2008 ; Aircraft Engineering and Aerospace Technology Volume 80 ; 80 >
+    au < ready ; 2008 ; 2008 ; Aircraft Engineering and Aerospace Technology Volume 80 ; 80 >
     au < manifest ; 2009 ; 2009 ; Aircraft Engineering and Aerospace Technology Volume 81 ; 81 >
     au < doNotProcess ; 2010 ; 2010 ; Aircraft Engineering and Aerospace Technology Volume 82 ; 82 >
     au < doNotProcess ; 2011 ; 2011 ; Aircraft Engineering and Aerospace Technology Volume 83 ; 83 >
@@ -438,7 +438,7 @@
     au < manifest ; 2003 ; 2003 ; American Journal of Business Volume 18 ; 18 >
     au < manifest ; 2004 ; 2004 ; American Journal of Business Volume 19 ; 19 >
     au < manifest ; 2005 ; 2005 ; American Journal of Business Volume 20 ; 20 >
-    au < manifest ; 2006 ; 2006 ; American Journal of Business Volume 21 ; 21 >
+    au < ready ; 2006 ; 2006 ; American Journal of Business Volume 21 ; 21 >
     au < manifest ; 2007 ; 2007 ; American Journal of Business Volume 22 ; 22 >
     au < manifest ; 2008 ; 2008 ; American Journal of Business Volume 23 ; 23 >
     au < manifest ; 2009 ; 2009 ; American Journal of Business Volume 24 ; 24 >
@@ -540,12 +540,12 @@
     au < manifest ; 2001 ; 2001 ; Anti-Corrosion Methods and Materials Volume 48 ; 48 >
     au < manifest ; 2002 ; 2002 ; Anti-Corrosion Methods and Materials Volume 49 ; 49 >
     au < manifest ; 2003 ; 2003 ; Anti-Corrosion Methods and Materials Volume 50 ; 50 >
-    au < manifest ; 2004 ; 2004 ; Anti-Corrosion Methods and Materials Volume 51 ; 51 >
+    au < ready ; 2004 ; 2004 ; Anti-Corrosion Methods and Materials Volume 51 ; 51 >
     au < manifest ; 2005 ; 2005 ; Anti-Corrosion Methods and Materials Volume 52 ; 52 >
-    au < manifest ; 2006 ; 2006 ; Anti-Corrosion Methods and Materials Volume 53 ; 53 >
+    au < ready ; 2006 ; 2006 ; Anti-Corrosion Methods and Materials Volume 53 ; 53 >
     au < manifest ; 2007 ; 2007 ; Anti-Corrosion Methods and Materials Volume 54 ; 54 >
     au < manifest ; 2008 ; 2008 ; Anti-Corrosion Methods and Materials Volume 55 ; 55 >
-    au < manifest ; 2009 ; 2009 ; Anti-Corrosion Methods and Materials Volume 56 ; 56 >
+    au < ready ; 2009 ; 2009 ; Anti-Corrosion Methods and Materials Volume 56 ; 56 >
     au < doNotProcess ; 2010 ; 2010 ; Anti-Corrosion Methods and Materials Volume 57 ; 57 >
     au < doNotProcess ; 2011 ; 2011 ; Anti-Corrosion Methods and Materials Volume 58 ; 58 >
     au < doNotProcess ; 2012 ; 2012 ; Anti-Corrosion Methods and Materials Volume 59 ; 59 >
@@ -670,9 +670,9 @@
     au < manifest ; 1998 ; 1998 ; Asia Pacific Journal of Marketing and Logistics Volume 10 ; 10 >
     au < manifest ; 1999 ; 1999 ; Asia Pacific Journal of Marketing and Logistics Volume 11 ; 11 >
     au < manifest ; 2000 ; 2000 ; Asia Pacific Journal of Marketing and Logistics Volume 12 ; 12 >
-    au < manifest ; 2001 ; 2001 ; Asia Pacific Journal of Marketing and Logistics Volume 13 ; 13 >
+    au < ready ; 2001 ; 2001 ; Asia Pacific Journal of Marketing and Logistics Volume 13 ; 13 >
     au < manifest ; 2002 ; 2002 ; Asia Pacific Journal of Marketing and Logistics Volume 14 ; 14 >
-    au < manifest ; 2003 ; 2003 ; Asia Pacific Journal of Marketing and Logistics Volume 15 ; 15 >
+    au < ready ; 2003 ; 2003 ; Asia Pacific Journal of Marketing and Logistics Volume 15 ; 15 >
     au < manifest ; 2004 ; 2004 ; Asia Pacific Journal of Marketing and Logistics Volume 16 ; 16 >
     au < manifest ; 2005 ; 2005 ; Asia Pacific Journal of Marketing and Logistics Volume 17 ; 17 >
     au < manifest ; 2006 ; 2006 ; Asia Pacific Journal of Marketing and Logistics Volume 18 ; 18 >
@@ -710,7 +710,7 @@
     comment[journal_issn] = 1757-4323
     param[journal_id] = apjba
 
-    au < manifest ; 2009 ; 2009 ; Asia-Pacific Journal of Business Administration Volume 1 ; 1 >
+    au < ready ; 2009 ; 2009 ; Asia-Pacific Journal of Business Administration Volume 1 ; 1 >
     au < doNotProcess ; 2010 ; 2010 ; Asia-Pacific Journal of Business Administration Volume 2 ; 2 >
     au < doNotProcess ; 2011 ; 2011 ; Asia-Pacific Journal of Business Administration Volume 3 ; 3 >
     au < doNotProcess ; 2012 ; 2012 ; Asia-Pacific Journal of Business Administration Volume 4 ; 4 >
@@ -770,11 +770,11 @@
 
     au < manifest ; 2000 ; 2000 ; Asian Journal on Quality Volume 1 ; 1 >
     au < manifest ; 2001 ; 2001 ; Asian Journal on Quality Volume 2 ; 2 >
-    au < manifest ; 2002 ; 2002 ; Asian Journal on Quality Volume 3 ; 3 >
+    au < ready ; 2002 ; 2002 ; Asian Journal on Quality Volume 3 ; 3 >
     au < manifest ; 2003 ; 2003 ; Asian Journal on Quality Volume 4 ; 4 >
     au < manifest ; 2004 ; 2004 ; Asian Journal on Quality Volume 5 ; 5 >
     au < manifest ; 2005 ; 2005 ; Asian Journal on Quality Volume 6 ; 6 >
-    au < manifest ; 2006 ; 2006 ; Asian Journal on Quality Volume 7 ; 7 >
+    au < ready ; 2006 ; 2006 ; Asian Journal on Quality Volume 7 ; 7 >
     au < manifest ; 2007 ; 2007 ; Asian Journal on Quality Volume 8 ; 8 >
     au < manifest ; 2008 ; 2008 ; Asian Journal on Quality Volume 9 ; 9 >
     au < manifest ; 2009 ; 2009 ; Asian Journal on Quality Volume 10 ; 10 >
@@ -825,10 +825,10 @@
     au < manifest ; 2002 ; 2002 ; Asian Review of Accounting Volume 10 ; 10 >
     au < manifest ; 2003 ; 2003 ; Asian Review of Accounting Volume 11 ; 11 >
     au < manifest ; 2004 ; 2004 ; Asian Review of Accounting Volume 12 ; 12 >
-    au < manifest ; 2005 ; 2005 ; Asian Review of Accounting Volume 13 ; 13 >
-    au < manifest ; 2006 ; 2006 ; Asian Review of Accounting Volume 14 ; 14 >
+    au < ready ; 2005 ; 2005 ; Asian Review of Accounting Volume 13 ; 13 >
+    au < ready ; 2006 ; 2006 ; Asian Review of Accounting Volume 14 ; 14 >
     au < manifest ; 2007 ; 2007 ; Asian Review of Accounting Volume 15 ; 15 >
-    au < manifest ; 2008 ; 2008 ; Asian Review of Accounting Volume 16 ; 16 >
+    au < ready ; 2008 ; 2008 ; Asian Review of Accounting Volume 16 ; 16 >
     au < manifest ; 2009 ; 2009 ; Asian Review of Accounting Volume 17 ; 17 >
     au < doNotProcess ; 2010 ; 2010 ; Asian Review of Accounting Volume 18 ; 18 >
     au < doNotProcess ; 2011 ; 2011 ; Asian Review of Accounting Volume 19 ; 19 >
@@ -916,7 +916,7 @@
     au < manifest ; 2001 ; 2001 ; Aslib Proceedings: New Information Perspectives Volume 53 ; 53 >
     au < manifest ; 2002 ; 2002 ; Aslib Proceedings: New Information Perspectives Volume 54 ; 54 >
     au < manifest ; 2003 ; 2003 ; Aslib Proceedings: New Information Perspectives Volume 55 ; 55 >
-    au < manifest ; 2004 ; 2004 ; Aslib Proceedings: New Information Perspectives Volume 56 ; 56 >
+    au < ready ; 2004 ; 2004 ; Aslib Proceedings: New Information Perspectives Volume 56 ; 56 >
     au < manifest ; 2005 ; 2005 ; Aslib Proceedings: New Information Perspectives Volume 57 ; 57 >
     au < manifest ; 2006 ; 2006 ; Aslib Proceedings: New Information Perspectives Volume 58 ; 58 >
     au < manifest ; 2007 ; 2007 ; Aslib Proceedings: New Information Perspectives Volume 59 ; 59 >
@@ -968,7 +968,7 @@
     au < manifest ; 2005 ; 2005 ; Assembly Automation Volume 25 ; 25 >
     au < doNotProcess ; 2006 ; 2006 ; Assembly Automation Volume 26 ; 26 >
     au < manifest ; 2007 ; 2007 ; Assembly Automation Volume 27 ; 27 >
-    au < manifest ; 2008 ; 2008 ; Assembly Automation Volume 28 ; 28 >
+    au < ready ; 2008 ; 2008 ; Assembly Automation Volume 28 ; 28 >
     au < manifest ; 2009 ; 2009 ; Assembly Automation Volume 29 ; 29 >
     au < doNotProcess ; 2010 ; 2010 ; Assembly Automation Volume 30 ; 30 >
     au < doNotProcess ; 2011 ; 2011 ; Assembly Automation Volume 31 ; 31 >
@@ -1018,10 +1018,10 @@
     # online from 2000
     comment[merged_into] = 1526-5943
 
-    au < manifest ; 2000 ; 2000 ; Balance Sheet Volume 8 ; 8 >
+    au < ready ; 2000 ; 2000 ; Balance Sheet Volume 8 ; 8 >
     au < manifest ; 2001 ; 2001 ; Balance Sheet Volume 9 ; 9 >
     au < manifest ; 2002 ; 2002 ; Balance Sheet Volume 10 ; 10 >
-    au < manifest ; 2003 ; 2003 ; Balance Sheet Volume 11 ; 11 >
+    au < ready ; 2003 ; 2003 ; Balance Sheet Volume 11 ; 11 >
     au < manifest ; 2004 ; 2004 ; Balance Sheet Volume 12 ; 12 >
 
   }
@@ -1038,9 +1038,9 @@
     param[journal_id] = bjm
 
     au < manifest ; 2006 ; 2006 ; Baltic Journal of Management Volume 1 ; 1 >
-    au < manifest ; 2007 ; 2007 ; Baltic Journal of Management Volume 2 ; 2 >
+    au < ready ; 2007 ; 2007 ; Baltic Journal of Management Volume 2 ; 2 >
     au < manifest ; 2008 ; 2008 ; Baltic Journal of Management Volume 3 ; 3 >
-    au < manifest ; 2009 ; 2009 ; Baltic Journal of Management Volume 4 ; 4 >
+    au < ready ; 2009 ; 2009 ; Baltic Journal of Management Volume 4 ; 4 >
     au < doNotProcess ; 2010 ; 2010 ; Baltic Journal of Management Volume 5 ; 5 >
     au < doNotProcess ; 2011 ; 2011 ; Baltic Journal of Management Volume 6 ; 6 >
     au < doNotProcess ; 2012 ; 2012 ; Baltic Journal of Management Volume 7 ; 7 >
@@ -1097,8 +1097,8 @@
     au < manifest ; 2002 ; 2002 ; Benchmarking: An International Journal Volume 9 ; 9 >
     au < manifest ; 2003 ; 2003 ; Benchmarking: An International Journal Volume 10 ; 10 >
     au < manifest ; 2004 ; 2004 ; Benchmarking: An International Journal Volume 11 ; 11 >
-    au < manifest ; 2005 ; 2005 ; Benchmarking: An International Journal Volume 12 ; 12 >
-    au < manifest ; 2006 ; 2006 ; Benchmarking: An International Journal Volume 13 ; 13 >
+    au < ready ; 2005 ; 2005 ; Benchmarking: An International Journal Volume 12 ; 12 >
+    au < ready ; 2006 ; 2006 ; Benchmarking: An International Journal Volume 13 ; 13 >
     au < manifest ; 2007 ; 2007 ; Benchmarking: An International Journal Volume 14 ; 14 >
     au < manifest ; 2008 ; 2008 ; Benchmarking: An International Journal Volume 15 ; 15 >
     au < manifest ; 2009 ; 2009 ; Benchmarking: An International Journal Volume 16 ; 16 >
@@ -1151,9 +1151,9 @@
     au < manifest ; 2004 ; 2004 ; The Bottom Line: Managing Library Finances Volume 17 ; 17 >
     au < manifest ; 2005 ; 2005 ; The Bottom Line: Managing Library Finances Volume 18 ; 18 >
     au < manifest ; 2006 ; 2006 ; The Bottom Line: Managing Library Finances Volume 19 ; 19 >
-    au < manifest ; 2007 ; 2007 ; The Bottom Line: Managing Library Finances Volume 20 ; 20 >
+    au < ready ; 2007 ; 2007 ; The Bottom Line: Managing Library Finances Volume 20 ; 20 >
     au < manifest ; 2008 ; 2008 ; The Bottom Line: Managing Library Finances Volume 21 ; 21 >
-    au < manifest ; 2009 ; 2009 ; The Bottom Line: Managing Library Finances Volume 22 ; 22 >
+    au < ready ; 2009 ; 2009 ; The Bottom Line: Managing Library Finances Volume 22 ; 22 >
     au < doNotProcess ; 2010 ; 2010 ; The Bottom Line: Managing Library Finances Volume 23 ; 23 >
     au < doNotProcess ; 2011 ; 2011 ; The Bottom Line: Managing Library Finances Volume 24 ; 24 >
     au < doNotProcess ; 2012 ; 2012 ; The Bottom Line: Managing Library Finances Volume 25 ; 25 >
@@ -1288,7 +1288,7 @@
     au < manifest ; 1999 ; 1999 ; British Food Journal Volume 101 ; 101 >
     au < doNotProcess ; 2000 ; 2000 ; British Food Journal Volume 102 ; 102 >
     au < doNotProcess ; 2001 ; 2001 ; British Food Journal Volume 103 ; 103 >
-    au < manifest ; 2002 ; 2002 ; British Food Journal Volume 104 ; 104 >
+    au < ready ; 2002 ; 2002 ; British Food Journal Volume 104 ; 104 >
     au < doNotProcess ; 2003 ; 2003 ; British Food Journal Volume 105 ; 105 >
     au < doNotProcess ; 2004 ; 2004 ; British Food Journal Volume 106 ; 106 >
     au < doNotProcess ; 2005 ; 2005 ; British Food Journal Volume 107 ; 107 >
@@ -1370,7 +1370,7 @@
     au < doNotProcess ; 2002 ; 2002 ; The British Journal of Forensic Practice Volume 4 ; 4 >
     au < doNotProcess ; 2003 ; 2003 ; The British Journal of Forensic Practice Volume 5 ; 5 >
     au < doNotProcess ; 2004 ; 2004 ; The British Journal of Forensic Practice Volume 6 ; 6 >
-    au < manifest ; 2005 ; 2005 ; The British Journal of Forensic Practice Volume 7 ; 7 >
+    au < ready ; 2005 ; 2005 ; The British Journal of Forensic Practice Volume 7 ; 7 >
     au < doNotProcess ; 2006 ; 2006 ; The British Journal of Forensic Practice Volume 8 ; 8 >
     au < doNotProcess ; 2007 ; 2007 ; The British Journal of Forensic Practice Volume 9 ; 9 >
     au < doNotProcess ; 2008 ; 2008 ; The British Journal of Forensic Practice Volume 10 ; 10 >
@@ -1575,7 +1575,7 @@
     au < doNotProcess ; 2002 ; 2002 ; Career Development International Volume 7 ; 7 >
     au < doNotProcess ; 2003 ; 2003 ; Career Development International Volume 8 ; 8 >
     au < doNotProcess ; 2004 ; 2004 ; Career Development International Volume 9 ; 9 >
-    au < manifest ; 2005 ; 2005 ; Career Development International Volume 10 ; 10 >
+    au < ready ; 2005 ; 2005 ; Career Development International Volume 10 ; 10 >
     au < doNotProcess ; 2006 ; 2006 ; Career Development International Volume 11 ; 11 >
     au < doNotProcess ; 2007 ; 2007 ; Career Development International Volume 12 ; 12 >
     au < doNotProcess ; 2008 ; 2008 ; Career Development International Volume 13 ; 13 >
@@ -1829,7 +1829,7 @@
     comment[merged_into] = 1466-4100
 
     au < manifest ; 1999 ; 1999 ; Clinical Performance and Quality Healthcare Volume 7 ; 7 >
-    au < manifest ; 2000 ; 2000 ; Clinical Performance and Quality Healthcare Volume 8 ; 8 >
+    au < ready ; 2000 ; 2000 ; Clinical Performance and Quality Healthcare Volume 8 ; 8 >
 
   }
 
@@ -1986,7 +1986,7 @@
     au < manifest ; 1997 ; 1997 ; Competitiveness Review: An International Business Journal Volume 7 ; 7 >
     au < manifest ; 1998 ; 1998 ; Competitiveness Review: An International Business Journal Volume 8 ; 8 >
     au < manifest ; 1999 ; 1999 ; Competitiveness Review: An International Business Journal Volume 9 ; 9 >
-    au < manifest ; 2000 ; 2000 ; Competitiveness Review: An International Business Journal Volume 10 ; 10 >
+    au < ready ; 2000 ; 2000 ; Competitiveness Review: An International Business Journal Volume 10 ; 10 >
     au < doNotProcess ; 2001 ; 2001 ; Competitiveness Review: An International Business Journal Volume 11 ; 11 >
     au < doNotProcess ; 2002 ; 2002 ; Competitiveness Review: An International Business Journal Volume 12 ; 12 >
     au < doNotProcess ; 2003 ; 2003 ; Competitiveness Review: An International Business Journal Volume 13 ; 13 >
@@ -2380,7 +2380,7 @@
     au < doNotProcess ; 2003 ; 2003 ; Drugs and Alcohol Today Volume 3 ; 3 >
     au < doNotProcess ; 2004 ; 2004 ; Drugs and Alcohol Today Volume 4 ; 4 >
     au < doNotProcess ; 2005 ; 2005 ; Drugs and Alcohol Today Volume 5 ; 5 >
-    au < manifest ; 2006 ; 2006 ; Drugs and Alcohol Today Volume 6 ; 6 >
+    au < ready ; 2006 ; 2006 ; Drugs and Alcohol Today Volume 6 ; 6 >
     au < doNotProcess ; 2007 ; 2007 ; Drugs and Alcohol Today Volume 7 ; 7 >
     au < doNotProcess ; 2008 ; 2008 ; Drugs and Alcohol Today Volume 8 ; 8 >
     au < doNotProcess ; 2009 ; 2009 ; Drugs and Alcohol Today Volume 9 ; 9 >
@@ -2459,7 +2459,7 @@
     au < doNotProcess ; 2004 ; 2004 ; Education + Training Volume 46 ; 46 >
     au < manifest ; 2005 ; 2005 ; Education + Training Volume 47 ; 47 >
     au < doNotProcess ; 2006 ; 2006 ; Education + Training Volume 48 ; 48 >
-    au < manifest ; 2007 ; 2007 ; Education + Training Volume 49 ; 49 >
+    au < ready ; 2007 ; 2007 ; Education + Training Volume 49 ; 49 >
     au < doNotProcess ; 2008 ; 2008 ; Education + Training Volume 50 ; 50 >
     au < doNotProcess ; 2009 ; 2009 ; Education + Training Volume 51 ; 51 >
     au < doNotProcess ; 2010 ; 2010 ; Education + Training Volume 52 ; 52 >
@@ -2745,7 +2745,7 @@
     au < doNotProcess ; 2006 ; 2006 ; Engineering, Construction and Architectural Management Volume 13 ; 13 >
     au < doNotProcess ; 2007 ; 2007 ; Engineering, Construction and Architectural Management Volume 14 ; 14 >
     au < doNotProcess ; 2008 ; 2008 ; Engineering, Construction and Architectural Management Volume 15 ; 15 >
-    au < manifest ; 2009 ; 2009 ; Engineering, Construction and Architectural Management Volume 16 ; 16 >
+    au < ready ; 2009 ; 2009 ; Engineering, Construction and Architectural Management Volume 16 ; 16 >
     au < doNotProcess ; 2010 ; 2010 ; Engineering, Construction and Architectural Management Volume 17 ; 17 >
     au < doNotProcess ; 2011 ; 2011 ; Engineering, Construction and Architectural Management Volume 18 ; 18 >
     au < doNotProcess ; 2012 ; 2012 ; Engineering, Construction and Architectural Management Volume 19 ; 19 >
@@ -3151,7 +3151,7 @@
     au < doNotProcess ; 2001 ; 2001 ; Facilities Volume 19 ; 19 >
     au < doNotProcess ; 2002 ; 2002 ; Facilities Volume 20 ; 20 >
     au < doNotProcess ; 2003 ; 2003 ; Facilities Volume 21 ; 21 >
-    au < manifest ; 2004 ; 2004 ; Facilities Volume 22 ; 22 >
+    au < ready ; 2004 ; 2004 ; Facilities Volume 22 ; 22 >
     au < doNotProcess ; 2005 ; 2005 ; Facilities Volume 23 ; 23 >
     au < manifest ; 2006 ; 2006 ; Facilities Volume 24 ; 24 >
     au < doNotProcess ; 2007 ; 2007 ; Facilities Volume 25 ; 25 >
@@ -3194,7 +3194,7 @@
     au < doNotProcess ; 2002 ; 2002 ; Foresight Volume 4 ; 4 >
     au < doNotProcess ; 2003 ; 2003 ; Foresight Volume 5 ; 5 >
     au < doNotProcess ; 2004 ; 2004 ; Foresight Volume 6 ; 6 >
-    au < manifest ; 2005 ; 2005 ; Foresight Volume 7 ; 7 >
+    au < ready ; 2005 ; 2005 ; Foresight Volume 7 ; 7 >
     au < doNotProcess ; 2006 ; 2006 ; Foresight Volume 8 ; 8 >
     au < doNotProcess ; 2007 ; 2007 ; Foresight Volume 9 ; 9 >
     au < doNotProcess ; 2008 ; 2008 ; Foresight Volume 10 ; 10 >
@@ -3972,7 +3972,7 @@
     au < doNotProcess ; 2004 ; 2004 ; info Volume 6 ; 6 >
     au < manifest ; 2005 ; 2005 ; info Volume 7 ; 7 >
     au < manifest ; 2006 ; 2006 ; info Volume 8 ; 8 >
-    au < manifest ; 2007 ; 2007 ; info Volume 9 ; 9 >
+    au < ready ; 2007 ; 2007 ; info Volume 9 ; 9 >
     au < doNotProcess ; 2008 ; 2008 ; info Volume 10 ; 10 >
     au < doNotProcess ; 2009 ; 2009 ; info Volume 11 ; 11 >
     au < doNotProcess ; 2010 ; 2010 ; info Volume 12 ; 12 >
@@ -4964,7 +4964,7 @@
     param[journal_id] = ijesm
 
     au < doNotProcess ; 2007 ; 2007 ; International Journal of Energy Sector Management Volume 1 ; 1 >
-    au < manifest ; 2008 ; 2008 ; International Journal of Energy Sector Management Volume 2 ; 2 >
+    au < ready ; 2008 ; 2008 ; International Journal of Energy Sector Management Volume 2 ; 2 >
     au < doNotProcess ; 2009 ; 2009 ; International Journal of Energy Sector Management Volume 3 ; 3 >
     au < doNotProcess ; 2010 ; 2010 ; International Journal of Energy Sector Management Volume 4 ; 4 >
     au < doNotProcess ; 2011 ; 2011 ; International Journal of Energy Sector Management Volume 5 ; 5 >
@@ -5208,7 +5208,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Intelligent Computing and Cybernetics Volume 16 ; 16 >
     au < released ; 2024 ; 2024 ; International Journal of Intelligent Computing and Cybernetics Volume 17 ; 17 >
     au < released ; 2025 ; 2025 ; International Journal of Intelligent Computing and Cybernetics Volume 18 ; 18 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Intelligent Computing and Cybernetics Volume 19 ; 19 >
+    au < ready ; 2026 ; 2026 ; International Journal of Intelligent Computing and Cybernetics Volume 19 ; 19 >
 
   }
 
@@ -5241,7 +5241,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Islamic and Middle Eastern Finance and Management Volume 16 ; 16 >
     au < doNotProcess ; 2024 ; 2024 ; International Journal of Islamic and Middle Eastern Finance and Management Volume 17 ; 17 >
     au < released ; 2025 ; 2025 ; International Journal of Islamic and Middle Eastern Finance and Management Volume 18 ; 18 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Islamic and Middle Eastern Finance and Management Volume 19 ; 19 >
+    au < ready ; 2026 ; 2026 ; International Journal of Islamic and Middle Eastern Finance and Management Volume 19 ; 19 >
 
   }
 
@@ -5471,7 +5471,7 @@
     comment[journal_issn] = 1743-9132
     param[journal_id] = ijmf
 
-    au < manifest ; 2005 ; 2005 ; International Journal of Managerial Finance Volume 1 ; 1 >
+    au < ready ; 2005 ; 2005 ; International Journal of Managerial Finance Volume 1 ; 1 >
     au < manifest ; 2006 ; 2006 ; International Journal of Managerial Finance Volume 2 ; 2 >
     au < doNotProcess ; 2007 ; 2007 ; International Journal of Managerial Finance Volume 3 ; 3 >
     au < doNotProcess ; 2008 ; 2008 ; International Journal of Managerial Finance Volume 4 ; 4 >
@@ -5745,7 +5745,7 @@
     au < doNotProcess ; 2004 ; 2004 ; International Journal of Operations & Production Management Volume 24 ; 24 >
     au < manifest ; 2005 ; 2005 ; International Journal of Operations & Production Management Volume 25 ; 25 >
     au < doNotProcess ; 2006 ; 2006 ; International Journal of Operations & Production Management Volume 26 ; 26 >
-    au < manifest ; 2007 ; 2007 ; International Journal of Operations & Production Management Volume 27 ; 27 >
+    au < ready ; 2007 ; 2007 ; International Journal of Operations & Production Management Volume 27 ; 27 >
     au < doNotProcess ; 2008 ; 2008 ; International Journal of Operations & Production Management Volume 28 ; 28 >
     au < doNotProcess ; 2009 ; 2009 ; International Journal of Operations & Production Management Volume 29 ; 29 >
     au < doNotProcess ; 2010 ; 2010 ; International Journal of Operations & Production Management Volume 30 ; 30 >
@@ -6175,12 +6175,12 @@
     au < manifest ; 1997 ; 1997 ; International Journal of Quality & Reliability Management Volume 14 ; 14 >
     au < manifest ; 1998 ; 1998 ; International Journal of Quality & Reliability Management Volume 15 ; 15 >
     au < manifest ; 1999 ; 1999 ; International Journal of Quality & Reliability Management Volume 16 ; 16 >
-    au < manifest ; 2000 ; 2000 ; International Journal of Quality & Reliability Management Volume 17 ; 17 >
+    au < ready ; 2000 ; 2000 ; International Journal of Quality & Reliability Management Volume 17 ; 17 >
     au < doNotProcess ; 2001 ; 2001 ; International Journal of Quality & Reliability Management Volume 18 ; 18 >
     au < doNotProcess ; 2002 ; 2002 ; International Journal of Quality & Reliability Management Volume 19 ; 19 >
     au < doNotProcess ; 2003 ; 2003 ; International Journal of Quality & Reliability Management Volume 20 ; 20 >
     au < doNotProcess ; 2004 ; 2004 ; International Journal of Quality & Reliability Management Volume 21 ; 21 >
-    au < manifest ; 2005 ; 2005 ; International Journal of Quality & Reliability Management Volume 22 ; 22 >
+    au < ready ; 2005 ; 2005 ; International Journal of Quality & Reliability Management Volume 22 ; 22 >
     au < doNotProcess ; 2006 ; 2006 ; International Journal of Quality & Reliability Management Volume 23 ; 23 >
     au < doNotProcess ; 2007 ; 2007 ; International Journal of Quality & Reliability Management Volume 24 ; 24 >
     au < doNotProcess ; 2008 ; 2008 ; International Journal of Quality & Reliability Management Volume 25 ; 25 >
@@ -6435,7 +6435,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Social Economics Volume 50 ; 50 >
     au < doNotProcess ; 2024 ; 2024 ; International Journal of Social Economics Volume 51 ; 51 >
     au < released ; 2025 ; 2025 ; International Journal of Social Economics Volume 52 ; 52 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Social Economics Volume 53 ; 53 >
+    au < ready ; 2026 ; 2026 ; International Journal of Social Economics Volume 53 ; 53 >
 
   }
 
@@ -6476,7 +6476,7 @@
     au < doNotProcess ; 2004 ; 2004 ; International Journal of Sociology and Social Policy Volume 24 ; 24 >
     au < doNotProcess ; 2005 ; 2005 ; International Journal of Sociology and Social Policy Volume 25 ; 25 >
     au < doNotProcess ; 2006 ; 2006 ; International Journal of Sociology and Social Policy Volume 26 ; 26 >
-    au < manifest ; 2007 ; 2007 ; International Journal of Sociology and Social Policy Volume 27 ; 27 >
+    au < ready ; 2007 ; 2007 ; International Journal of Sociology and Social Policy Volume 27 ; 27 >
     au < doNotProcess ; 2008 ; 2008 ; International Journal of Sociology and Social Policy Volume 28 ; 28 >
     au < doNotProcess ; 2009 ; 2009 ; International Journal of Sociology and Social Policy Volume 29 ; 29 >
     au < doNotProcess ; 2010 ; 2010 ; International Journal of Sociology and Social Policy Volume 30 ; 30 >
@@ -6526,7 +6526,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Structural Integrity Volume 14 ; 14 >
     au < doNotProcess ; 2024 ; 2024 ; International Journal of Structural Integrity Volume 15 ; 15 >
     au < released ; 2025 ; 2025 ; International Journal of Structural Integrity Volume 16 ; 16 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Structural Integrity Volume 17 ; 17 >
+    au < ready ; 2026 ; 2026 ; International Journal of Structural Integrity Volume 17 ; 17 >
 
   }
 
@@ -6704,7 +6704,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Workplace Health Management Volume 16 ; 16 >
     au < released ; 2024 ; 2024 ; International Journal of Workplace Health Management Volume 17 ; 17 >
     au < released ; 2025 ; 2025 ; International Journal of Workplace Health Management Volume 18 ; 18 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Workplace Health Management Volume 19 ; 19 >
+    au < ready ; 2026 ; 2026 ; International Journal of Workplace Health Management Volume 19 ; 19 >
 
   }
 
@@ -6776,7 +6776,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Marketing Review Volume 40 ; 40 >
     au < doNotProcess ; 2024 ; 2024 ; International Marketing Review Volume 41 ; 41 >
     au < released ; 2025 ; 2025 ; International Marketing Review Volume 42 ; 42 >
-    au < manifest ; 2026 ; 2026 ; International Marketing Review Volume 43 ; 43 >
+    au < ready ; 2026 ; 2026 ; International Marketing Review Volume 43 ; 43 >
 
   }
 
@@ -7245,7 +7245,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Business & Industrial Marketing Volume 38 ; 38 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Business & Industrial Marketing Volume 39 ; 39 >
     au < released ; 2025 ; 2025 ; Journal of Business & Industrial Marketing Volume 40 ; 40 >
-    au < manifest ; 2026 ; 2026 ; Journal of Business & Industrial Marketing Volume 41 ; 41 >
+    au < ready ; 2026 ; 2026 ; Journal of Business & Industrial Marketing Volume 41 ; 41 >
 
   }
 
@@ -7538,7 +7538,7 @@
     au < doNotProcess ; 2003 ; 2003 ; Journal of Corporate Real Estate Volume 5 ; 5 >
     au < doNotProcess ; 2004 ; 2004 ; Journal of Corporate Real Estate Volume 6 ; 6 >
     au < doNotProcess ; 2005 ; 2005 ; Journal of Corporate Real Estate Volume 7 ; 7 >
-    au < manifest ; 2006 ; 2006 ; Journal of Corporate Real Estate Volume 8 ; 8 >
+    au < ready ; 2006 ; 2006 ; Journal of Corporate Real Estate Volume 8 ; 8 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Corporate Real Estate Volume 9 ; 9 >
     au < doNotProcess ; 2008 ; 2008 ; Journal of Corporate Real Estate Volume 10 ; 10 >
     au < doNotProcess ; 2009 ; 2009 ; Journal of Corporate Real Estate Volume 11 ; 11 >
@@ -7711,7 +7711,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Documentation Volume 79 ; 79 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Documentation Volume 80 ; 80 >
     au < released ; 2025 ; 2025 ; Journal of Documentation Volume 81 ; 81 >
-    au < manifest ; 2026 ; 2026 ; Journal of Documentation Volume 82 ; 82 >
+    au < ready ; 2026 ; 2026 ; Journal of Documentation Volume 82 ; 82 >
 
   }
 
@@ -7893,7 +7893,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Educational Administration Volume 61 ; 61 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Educational Administration Volume 62 ; 62 >
     au < released ; 2025 ; 2025 ; Journal of Educational Administration Volume 63 ; 63 >
-    au < manifest ; 2026 ; 2026 ; Journal of Educational Administration Volume 64 ; 64 >
+    au < ready ; 2026 ; 2026 ; Journal of Educational Administration Volume 64 ; 64 >
 
   }
 
@@ -7931,7 +7931,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Engineering, Design and Technology Volume 21 ; 21 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Engineering, Design and Technology Volume 22 ; 22 >
     au < released ; 2025 ; 2025 ; Journal of Engineering, Design and Technology Volume 23 ; 23 >
-    au < manifest ; 2026 ; 2026 ; Journal of Engineering, Design and Technology Volume 24 ; 24 >
+    au < ready ; 2026 ; 2026 ; Journal of Engineering, Design and Technology Volume 24 ; 24 >
 
   }
 
@@ -8113,7 +8113,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of European Real Estate Research Volume 16 ; 16 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of European Real Estate Research Volume 17 ; 17 >
     au < released ; 2025 ; 2025 ; Journal of European Real Estate Research Volume 18 ; 18 >
-    au < manifest ; 2026 ; 2026 ; Journal of European Real Estate Research Volume 19 ; 19 >
+    au < ready ; 2026 ; 2026 ; Journal of European Real Estate Research Volume 19 ; 19 >
 
   }
 
@@ -8129,8 +8129,8 @@
     param[journal_id] = jfm
 
     au < manifest ; 2002 ; 2002 ; Journal of Facilities Management Volume 1 ; 1 >
-    au < manifest ; 2003 ; 2003 ; Journal of Facilities Management Volume 2 ; 2 >
-    au < manifest ; 2005 ; 2005 ; Journal of Facilities Management Volume 3 ; 3 >
+    au < ready ; 2003 ; 2003 ; Journal of Facilities Management Volume 2 ; 2 >
+    au < ready ; 2005 ; 2005 ; Journal of Facilities Management Volume 3 ; 3 >
     au < doNotProcess ; 2006 ; 2006 ; Journal of Facilities Management Volume 4 ; 4 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Facilities Management Volume 5 ; 5 >
     au < doNotProcess ; 2008 ; 2008 ; Journal of Facilities Management Volume 6 ; 6 >
@@ -8151,7 +8151,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Facilities Management Volume 21 ; 21 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Facilities Management Volume 22 ; 22 >
     au < released ; 2025 ; 2025 ; Journal of Facilities Management Volume 23 ; 23 >
-    au < manifest ; 2026 ; 2026 ; Journal of Facilities Management Volume 24 ; 24 >
+    au < ready ; 2026 ; 2026 ; Journal of Facilities Management Volume 24 ; 24 >
 
   }
 
@@ -8319,7 +8319,7 @@
     param[journal_id] = jfmpc
     # online from 2005
 
-    au < manifest ; 2005 ; 2005 ; Journal of Financial Management of Property and Construction Volume 10 ; 10 >
+    au < ready ; 2005 ; 2005 ; Journal of Financial Management of Property and Construction Volume 10 ; 10 >
     au < doNotProcess ; 2006 ; 2006 ; Journal of Financial Management of Property and Construction Volume 11 ; 11 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Financial Management of Property and Construction Volume 12 ; 12 >
     au < doNotProcess ; 2008 ; 2008 ; Journal of Financial Management of Property and Construction Volume 13 ; 13 >
@@ -8842,7 +8842,7 @@
     param[journal_id] = jieb
 
     au < doNotProcess ; 2008 ; 2008 ; Journal of International Education in Business Volume 1 ; 1 >
-    au < manifest ; 2009 ; 2009 ; Journal of International Education in Business Volume 2 ; 2 >
+    au < ready ; 2009 ; 2009 ; Journal of International Education in Business Volume 2 ; 2 >
     au < doNotProcess ; 2010 ; 2010 ; Journal of International Education in Business Volume 3 ; 3 >
     au < doNotProcess ; 2011 ; 2011 ; Journal of International Education in Business Volume 4 ; 4 >
     au < doNotProcess ; 2012 ; 2012 ; Journal of International Education in Business Volume 5 ; 5 >
@@ -8916,14 +8916,14 @@
     au < manifest ; 2000 ; 2000 ; Journal of Investment Compliance Volume 1 [2000] ; 1 >
     au < manifest ; 2001 ; 2001 ; Journal of Investment Compliance Volume 1 [2001] ; 1 >
     au < manifest ; 2001 ; 2001 ; Journal of Investment Compliance Volume 2 [2001] ; 2 >
-    au < manifest ; 2002 ; 2002 ; Journal of Investment Compliance Volume 2 [2002] ; 2 >
-    au < manifest ; 2002 ; 2002 ; Journal of Investment Compliance Volume 3 ; 3 >
+    au < ready ; 2002 ; 2002 ; Journal of Investment Compliance Volume 2 [2002] ; 2 >
+    au < ready ; 2002 ; 2002 ; Journal of Investment Compliance Volume 3 ; 3 >
     au < manifest ; 2003 ; 2003 ; Journal of Investment Compliance Volume 4 ; 4 >
-    au < manifest ; 2004 ; 2004 ; Journal of Investment Compliance Volume 5 ; 5 >
+    au < ready ; 2004 ; 2004 ; Journal of Investment Compliance Volume 5 ; 5 >
     au < doNotProcess ; 2005 ; 2005 ; Journal of Investment Compliance Volume 6 ; 6 >
     au < doNotProcess ; 2006 ; 2006 ; Journal of Investment Compliance Volume 7 ; 7 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Investment Compliance Volume 8 ; 8 >
-    au < manifest ; 2008 ; 2008 ; Journal of Investment Compliance Volume 9 ; 9 >
+    au < ready ; 2008 ; 2008 ; Journal of Investment Compliance Volume 9 ; 9 >
     au < doNotProcess ; 2009 ; 2009 ; Journal of Investment Compliance Volume 10 ; 10 >
     au < doNotProcess ; 2010 ; 2010 ; Journal of Investment Compliance Volume 11 ; 11 >
     au < doNotProcess ; 2011 ; 2011 ; Journal of Investment Compliance Volume 12 ; 12 >
@@ -9022,7 +9022,7 @@
     au < doNotProcess ; 2003 ; 2003 ; Journal of Knowledge Management Volume 7 ; 7 >
     au < doNotProcess ; 2004 ; 2004 ; Journal of Knowledge Management Volume 8 ; 8 >
     au < doNotProcess ; 2005 ; 2005 ; Journal of Knowledge Management Volume 9 ; 9 >
-    au < manifest ; 2006 ; 2006 ; Journal of Knowledge Management Volume 10 ; 10 >
+    au < ready ; 2006 ; 2006 ; Journal of Knowledge Management Volume 10 ; 10 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Knowledge Management Volume 11 ; 11 >
     au < doNotProcess ; 2008 ; 2008 ; Journal of Knowledge Management Volume 12 ; 12 >
     au < doNotProcess ; 2009 ; 2009 ; Journal of Knowledge Management Volume 13 ; 13 >
@@ -9119,7 +9119,7 @@
     au < doNotProcess ; 2004 ; 2004 ; Journal of Management Development Volume 23 ; 23 >
     au < doNotProcess ; 2005 ; 2005 ; Journal of Management Development Volume 24 ; 24 >
     au < doNotProcess ; 2006 ; 2006 ; Journal of Management Development Volume 25 ; 25 >
-    au < manifest ; 2007 ; 2007 ; Journal of Management Development Volume 26 ; 26 >
+    au < ready ; 2007 ; 2007 ; Journal of Management Development Volume 26 ; 26 >
     au < doNotProcess ; 2008 ; 2008 ; Journal of Management Development Volume 27 ; 27 >
     au < doNotProcess ; 2009 ; 2009 ; Journal of Management Development Volume 28 ; 28 >
     au < doNotProcess ; 2010 ; 2010 ; Journal of Management Development Volume 29 ; 29 >
@@ -9591,7 +9591,7 @@
     au < manifest ; 1999 ; 1999 ; Journal of Product & Brand Management Volume 8 ; 8 >
     au < doNotProcess ; 2000 ; 2000 ; Journal of Product & Brand Management Volume 9 ; 9 >
     au < doNotProcess ; 2001 ; 2001 ; Journal of Product & Brand Management Volume 10 ; 10 >
-    au < manifest ; 2002 ; 2002 ; Journal of Product & Brand Management Volume 11 ; 11 >
+    au < ready ; 2002 ; 2002 ; Journal of Product & Brand Management Volume 11 ; 11 >
     au < doNotProcess ; 2003 ; 2003 ; Journal of Product & Brand Management Volume 12 ; 12 >
     au < doNotProcess ; 2004 ; 2004 ; Journal of Product & Brand Management Volume 13 ; 13 >
     au < doNotProcess ; 2005 ; 2005 ; Journal of Product & Brand Management Volume 14 ; 14 >
@@ -9656,7 +9656,7 @@
     # online from 1999
 
     au < manifest ; 1999 ; 1999 ; Journal of Property Investment & Finance Volume 17 ; 17 >
-    au < manifest ; 2000 ; 2000 ; Journal of Property Investment & Finance Volume 18 ; 18 >
+    au < ready ; 2000 ; 2000 ; Journal of Property Investment & Finance Volume 18 ; 18 >
     au < doNotProcess ; 2001 ; 2001 ; Journal of Property Investment & Finance Volume 19 ; 19 >
     au < doNotProcess ; 2002 ; 2002 ; Journal of Property Investment & Finance Volume 20 ; 20 >
     au < doNotProcess ; 2003 ; 2003 ; Journal of Property Investment & Finance Volume 21 ; 21 >
@@ -9682,7 +9682,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Property Investment & Finance Volume 41 ; 41 >
     au < released ; 2024 ; 2024 ; Journal of Property Investment & Finance Volume 42 ; 42 >
     au < released ; 2025 ; 2025 ; Journal of Property Investment & Finance Volume 43 ; 43 >
-    au < manifest ; 2026 ; 2026 ; Journal of Property Investment & Finance Volume 44 ; 44 >
+    au < ready ; 2026 ; 2026 ; Journal of Property Investment & Finance Volume 44 ; 44 >
 
   }
 
@@ -9764,7 +9764,7 @@
     #continued_by = 1746-5729
 
     au < manifest ; 2003 ; 2003 ; Journal of Mental Health Promotion Volume 2 issue 4 ; 2 >
-    au < manifest ; 2004 ; 2004 ; Journal of Mental Health Promotion Volume 3 ; 3 >
+    au < ready ; 2004 ; 2004 ; Journal of Mental Health Promotion Volume 3 ; 3 >
 
   }
 
@@ -9783,7 +9783,7 @@
     au < manifest ; 2005 ; 2005 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 4 ; 4 >
     au < doNotProcess ; 2006 ; 2006 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 5 ; 5 >
     au < doNotProcess ; 2007 ; 2007 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 6 ; 6 >
-    au < manifest ; 2008 ; 2008 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 7 ; 7 >
+    au < ready ; 2008 ; 2008 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 7 ; 7 >
     au < doNotProcess ; 2009 ; 2009 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 8 ; 8 >
     au < doNotProcess ; 2010 ; 2010 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 9 ; 9 >
     au < doNotProcess ; 2011 ; 2011 ; Journal of Public Mental Health: The art, science and politics of creating a mentally healthy society Volume 10 ; 10 >
@@ -9921,7 +9921,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Research in Marketing and Entrepreneurship Volume 25 ; 25 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Research in Marketing and Entrepreneurship Volume 26 ; 26 >
     au < released ; 2025 ; 2025 ; Journal of Research in Marketing and Entrepreneurship Volume 27 ; 27 >
-    au < manifest ; 2026 ; 2026 ; Journal of Research in Marketing and Entrepreneurship Volume 28 ; 28 >
+    au < ready ; 2026 ; 2026 ; Journal of Research in Marketing and Entrepreneurship Volume 28 ; 28 >
 
   }
 
@@ -10115,7 +10115,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Small Business and Enterprise Development Volume 30 ; 30 >
     au < ready ; 2024 ; 2024 ; Journal of Small Business and Enterprise Development Volume 31 ; 31 >
     au < released ; 2025 ; 2025 ; Journal of Small Business and Enterprise Development Volume 32 ; 32 >
-    au < manifest ; 2026 ; 2026 ; Journal of Small Business and Enterprise Development Volume 33 ; 33 >
+    au < ready ; 2026 ; 2026 ; Journal of Small Business and Enterprise Development Volume 33 ; 33 >
 
   }
 
@@ -10220,7 +10220,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Systems and Information Technology Volume 25 ; 25 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Systems and Information Technology Volume 26 ; 26 >
     au < released ; 2025 ; 2025 ; Journal of Systems and Information Technology Volume 27 ; 27 >
-    au < manifest ; 2026 ; 2026 ; Journal of Systems and Information Technology Volume 28 ; 28 >
+    au < ready ; 2026 ; 2026 ; Journal of Systems and Information Technology Volume 28 ; 28 >
 
   }
 
@@ -10666,7 +10666,7 @@
     au < doNotProcess ; 2001 ; 2001 ; Library Hi Tech News Volume 18 ; 18 >
     au < doNotProcess ; 2002 ; 2002 ; Library Hi Tech News Volume 19 ; 19 >
     au < doNotProcess ; 2003 ; 2003 ; Library Hi Tech News Volume 20 ; 20 >
-    au < manifest ; 2004 ; 2004 ; Library Hi Tech News Volume 21 ; 21 >
+    au < ready ; 2004 ; 2004 ; Library Hi Tech News Volume 21 ; 21 >
     au < doNotProcess ; 2005 ; 2005 ; Library Hi Tech News Volume 22 ; 22 >
     au < doNotProcess ; 2006 ; 2006 ; Library Hi Tech News Volume 23 ; 23 >
     au < doNotProcess ; 2007 ; 2007 ; Library Hi Tech News Volume 24 ; 24 >
@@ -10813,13 +10813,13 @@
     au < manifest ; 1997 ; 1997 ; Library Review Volume 46 ; 46 >
     au < manifest ; 1998 ; 1998 ; Library Review Volume 47 ; 47 >
     au < manifest ; 1999 ; 1999 ; Library Review Volume 48 ; 48 >
-    au < manifest ; 2000 ; 2000 ; Library Review Volume 49 ; 49 >
+    au < ready ; 2000 ; 2000 ; Library Review Volume 49 ; 49 >
     au < doNotProcess ; 2001 ; 2001 ; Library Review Volume 50 ; 50 >
     au < doNotProcess ; 2002 ; 2002 ; Library Review Volume 51 ; 51 >
     au < doNotProcess ; 2003 ; 2003 ; Library Review Volume 52 ; 52 >
     au < doNotProcess ; 2004 ; 2004 ; Library Review Volume 53 ; 53 >
     au < doNotProcess ; 2005 ; 2005 ; Library Review Volume 54 ; 54 >
-    au < manifest ; 2006 ; 2006 ; Library Review Volume 55 ; 55 >
+    au < ready ; 2006 ; 2006 ; Library Review Volume 55 ; 55 >
     au < doNotProcess ; 2007 ; 2007 ; Library Review Volume 56 ; 56 >
     au < doNotProcess ; 2008 ; 2008 ; Library Review Volume 57 ; 57 >
     au < doNotProcess ; 2009 ; 2009 ; Library Review Volume 58 ; 58 >
@@ -10959,7 +10959,7 @@
     au < doNotProcess ; 2006 ; 2006 ; Management Decision Volume 44 ; 44 >
     au < doNotProcess ; 2007 ; 2007 ; Management Decision Volume 45 ; 45 >
     au < doNotProcess ; 2008 ; 2008 ; Management Decision Volume 46 ; 46 >
-    au < manifest ; 2009 ; 2009 ; Management Decision Volume 47 ; 47 >
+    au < ready ; 2009 ; 2009 ; Management Decision Volume 47 ; 47 >
     au < doNotProcess ; 2010 ; 2010 ; Management Decision Volume 48 ; 48 >
     au < doNotProcess ; 2011 ; 2011 ; Management Decision Volume 49 ; 49 >
     au < doNotProcess ; 2012 ; 2012 ; Management Decision Volume 50 ; 50 >
@@ -10976,7 +10976,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Management Decision Volume 61 ; 61 >
     au < ready ; 2024 ; 2024 ; Management Decision Volume 62 ; 62 >
     au < released ; 2025 ; 2025 ; Management Decision Volume 63 ; 63 >
-    au < manifest ; 2026 ; 2026 ; Management Decision Volume 64 ; 64 >
+    au < ready ; 2026 ; 2026 ; Management Decision Volume 64 ; 64 >
 
   }
 
@@ -11016,7 +11016,7 @@
 
     au < doNotProcess ; 2003 ; 2003 ; Management of Environmental Quality: An International Journal Volume 14 ; 14 >
     au < doNotProcess ; 2004 ; 2004 ; Management of Environmental Quality: An International Journal Volume 15 ; 15 >
-    au < manifest ; 2005 ; 2005 ; Management of Environmental Quality: An International Journal Volume 16 ; 16 >
+    au < ready ; 2005 ; 2005 ; Management of Environmental Quality: An International Journal Volume 16 ; 16 >
     au < doNotProcess ; 2006 ; 2006 ; Management of Environmental Quality: An International Journal Volume 17 ; 17 >
     au < doNotProcess ; 2007 ; 2007 ; Management of Environmental Quality: An International Journal Volume 18 ; 18 >
     au < doNotProcess ; 2008 ; 2008 ; Management of Environmental Quality: An International Journal Volume 19 ; 19 >
@@ -11256,7 +11256,7 @@
     au < doNotProcess ; 2004 ; 2004 ; Managerial Finance Volume 30 ; 30 >
     au < doNotProcess ; 2005 ; 2005 ; Managerial Finance Volume 31 ; 31 >
     au < doNotProcess ; 2006 ; 2006 ; Managerial Finance Volume 32 ; 32 >
-    au < manifest ; 2007 ; 2007 ; Managerial Finance Volume 33 ; 33 >
+    au < ready ; 2007 ; 2007 ; Managerial Finance Volume 33 ; 33 >
     au < doNotProcess ; 2008 ; 2008 ; Managerial Finance Volume 34 ; 34 >
     au < doNotProcess ; 2010 ; 2010 ; Managerial Finance Volume 35 ; 35 >
     au < doNotProcess ; 2010 ; 2010 ; Managerial Finance Volume 36 ; 36 >
@@ -11425,7 +11425,7 @@
     au < doNotProcess ; 2004 ; 2004 ; Marketing Intelligence & Planning Volume 22 ; 22 >
     au < doNotProcess ; 2005 ; 2005 ; Marketing Intelligence & Planning Volume 23 ; 23 >
     au < doNotProcess ; 2006 ; 2006 ; Marketing Intelligence & Planning Volume 24 ; 24 >
-    au < manifest ; 2007 ; 2007 ; Marketing Intelligence & Planning Volume 25 ; 25 >
+    au < ready ; 2007 ; 2007 ; Marketing Intelligence & Planning Volume 25 ; 25 >
     au < doNotProcess ; 2008 ; 2008 ; Marketing Intelligence & Planning Volume 26 ; 26 >
     au < doNotProcess ; 2009 ; 2009 ; Marketing Intelligence & Planning Volume 27 ; 27 >
     au < doNotProcess ; 2010 ; 2010 ; Marketing Intelligence & Planning Volume 28 ; 28 >
@@ -11462,7 +11462,7 @@
     au < manifest ; 1997 ; 1997 ; Measuring Business Excellence Volume 1 ; 1 >
     au < manifest ; 1998 ; 1998 ; Measuring Business Excellence Volume 2 ; 2 >
     au < manifest ; 1999 ; 1999 ; Measuring Business Excellence Volume 3 ; 3 >
-    au < manifest ; 2000 ; 2000 ; Measuring Business Excellence Volume 4 ; 4 >
+    au < ready ; 2000 ; 2000 ; Measuring Business Excellence Volume 4 ; 4 >
     au < doNotProcess ; 2001 ; 2001 ; Measuring Business Excellence Volume 5 ; 5 >
     au < doNotProcess ; 2002 ; 2002 ; Measuring Business Excellence Volume 6 ; 6 >
     au < doNotProcess ; 2003 ; 2003 ; Measuring Business Excellence Volume 7 ; 7 >
@@ -11743,7 +11743,7 @@
     au < doNotProcess ; 2005 ; 2005 ; Multidiscipline Modeling in Materials and Structures Volume 1 ; 1 >
     au < doNotProcess ; 2006 ; 2006 ; Multidiscipline Modeling in Materials and Structures Volume 2 ; 2 >
     au < doNotProcess ; 2007 ; 2007 ; Multidiscipline Modeling in Materials and Structures Volume 3 ; 3 >
-    au < manifest ; 2008 ; 2008 ; Multidiscipline Modeling in Materials and Structures Volume 4 ; 4 >
+    au < ready ; 2008 ; 2008 ; Multidiscipline Modeling in Materials and Structures Volume 4 ; 4 >
     au < doNotProcess ; 2009 ; 2009 ; Multidiscipline Modeling in Materials and Structures Volume 5 ; 5 >
     au < doNotProcess ; 2010 ; 2010 ; Multidiscipline Modeling in Materials and Structures Volume 6 ; 6 >
     au < doNotProcess ; 2011 ; 2011 ; Multidiscipline Modeling in Materials and Structures Volume 7 ; 7 >
@@ -12036,7 +12036,7 @@
     au < manifest ; 1998 ; 1998 ; Nutrition & Food Science Volume 98 ; 98 >
     au < manifest ; 1999 ; 1999 ; Nutrition & Food Science Volume 99 ; 99 >
     au < doNotProcess ; 2000 ; 2000 ; Nutrition & Food Science Volume 30 ; 30 >
-    au < manifest ; 2001 ; 2001 ; Nutrition & Food Science Volume 31 ; 31 >
+    au < ready ; 2001 ; 2001 ; Nutrition & Food Science Volume 31 ; 31 >
     au < doNotProcess ; 2002 ; 2002 ; Nutrition & Food Science Volume 32 ; 32 >
     au < doNotProcess ; 2003 ; 2003 ; Nutrition & Food Science Volume 33 ; 33 >
     au < manifest ; 2004 ; 2004 ; Nutrition & Food Science Volume 34 ; 34 >
@@ -12113,7 +12113,7 @@
     au < doNotProcess ; 2002 ; 2002 ; OCLC Systems & Services Volume 18 ; 18 >
     au < doNotProcess ; 2003 ; 2003 ; OCLC Systems & Services Volume 19 ; 19 >
     au < doNotProcess ; 2004 ; 2004 ; OCLC Systems & Services Volume 20 ; 20 >
-    au < manifest ; 2005 ; 2005 ; OCLC Systems & Services Volume 21 ; 21 >
+    au < ready ; 2005 ; 2005 ; OCLC Systems & Services Volume 21 ; 21 >
     au < doNotProcess ; 2006 ; 2006 ; OCLC Systems & Services Volume 22 ; 22 >
     au < doNotProcess ; 2007 ; 2007 ; OCLC Systems & Services Volume 23 ; 23 >
     au < doNotProcess ; 2008 ; 2008 ; OCLC Systems & Services Volume 24 ; 24 >
@@ -12449,9 +12449,9 @@
     au < doNotProcess ; 2000 ; 2000 ; Personnel Review Volume 29 ; 29 >
     au < doNotProcess ; 2001 ; 2001 ; Personnel Review Volume 30 ; 30 >
     au < doNotProcess ; 2002 ; 2002 ; Personnel Review Volume 31 ; 31 >
-    au < manifest ; 2003 ; 2003 ; Personnel Review Volume 32 ; 32 >
+    au < ready ; 2003 ; 2003 ; Personnel Review Volume 32 ; 32 >
     au < doNotProcess ; 2004 ; 2004 ; Personnel Review Volume 33 ; 33 >
-    au < manifest ; 2005 ; 2005 ; Personnel Review Volume 34 ; 34 >
+    au < ready ; 2005 ; 2005 ; Personnel Review Volume 34 ; 34 >
     au < doNotProcess ; 2006 ; 2006 ; Personnel Review Volume 35 ; 35 >
     au < manifest ; 2007 ; 2007 ; Personnel Review Volume 36 ; 36 >
     au < doNotProcess ; 2008 ; 2008 ; Personnel Review Volume 37 ; 37 >
@@ -13439,7 +13439,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Smart and Sustainable Built Environment Volume 12 ; 12 >
     au < doNotProcess ; 2024 ; 2024 ; Smart and Sustainable Built Environment Volume 13 ; 13 >
     au < released ; 2025 ; 2025 ; Smart and Sustainable Built Environment Volume 14 ; 14 >
-    au < manifest ; 2026 ; 2026 ; Smart and Sustainable Built Environment Volume 15 ; 15 >
+    au < ready ; 2026 ; 2026 ; Smart and Sustainable Built Environment Volume 15 ; 15 >
 
 
   }
@@ -13618,7 +13618,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Soldering & Surface Mount Technology Volume 35 ; 35 >
     au < doNotProcess ; 2024 ; 2024 ; Soldering & Surface Mount Technology Volume 36 ; 36 >
     au < released ; 2025 ; 2025 ; Soldering & Surface Mount Technology Volume 37 ; 37 >
-    au < manifest ; 2026 ; 2026 ; Soldering & Surface Mount Technology Volume 38 ; 38 >
+    au < ready ; 2026 ; 2026 ; Soldering & Surface Mount Technology Volume 38 ; 38 >
 
   }
 
@@ -15108,7 +15108,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Comparative Education and Development Volume 25 ; 25 >
     au < doNotProcess ; 2024 ; 2024 ; International Journal of Comparative Education and Development Volume 26 ; 26 >
     au < released ; 2025 ; 2025 ; International Journal of Comparative Education and Development Volume 27 ; 27 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Comparative Education and Development Volume 28 ; 28 >
+    au < ready ; 2026 ; 2026 ; International Journal of Comparative Education and Development Volume 28 ; 28 >
 
   }
 
@@ -15327,7 +15327,7 @@
     au < doNotProcess ; 2023 ; 2023 ; International Journal of Sports Marketing and Sponsorship Volume 24 ; 24 >
     au < doNotProcess ; 2024 ; 2024 ; International Journal of Sports Marketing and Sponsorship Volume 25 ; 25 >
     au < released ; 2025 ; 2025 ; International Journal of Sports Marketing and Sponsorship Volume 26 ; 26 >
-    au < manifest ; 2026 ; 2026 ; International Journal of Sports Marketing and Sponsorship Volume 27 ; 27 >
+    au < ready ; 2026 ; 2026 ; International Journal of Sports Marketing and Sponsorship Volume 27 ; 27 >
 
   }
 
@@ -15431,7 +15431,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Criminological Research, Policy and Practice Volume 9 ; 9 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Criminological Research, Policy and Practice Volume 10 ; 10 >
     au < released ; 2025 ; 2025 ; Journal of Criminological Research, Policy and Practice Volume 11 ; 11 >
-    au < manifest ; 2026 ; 2026 ; Journal of Criminological Research, Policy and Practice Volume 12 ; 12 >
+    au < ready ; 2026 ; 2026 ; Journal of Criminological Research, Policy and Practice Volume 12 ; 12 >
 
   }
 
@@ -15835,7 +15835,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Open House International Volume 48 ; 48 >
     au < doNotProcess ; 2024 ; 2024 ; Open House International Volume 49 ; 49 >
     au < released ; 2025 ; 2025 ; Open House International Volume 50 ; 50 >
-    au < manifest ; 2026 ; 2026 ; Open House International Volume 51 ; 51 >
+    au < ready ; 2026 ; 2026 ; Open House International Volume 51 ; 51 >
 
   }
 
@@ -15998,7 +15998,7 @@
     au < doNotProcess ; 2023 ; 2023 ; VINE Journal of Information and Knowledge Management Systems Volume 53 ; 53 >
     au < doNotProcess ; 2024 ; 2024 ; VINE Journal of Information and Knowledge Management Systems Volume 54 ; 54 >
     au < released ; 2025 ; 2025 ; VINE Journal of Information and Knowledge Management Systems Volume 55 ; 55 >
-    au < manifest ; 2026 ; 2026 ; VINE Journal of Information and Knowledge Management Systems Volume 56 ; 56 >
+    au < ready ; 2026 ; 2026 ; VINE Journal of Information and Knowledge Management Systems Volume 56 ; 56 >
 
   }
 
@@ -16161,7 +16161,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Asian Journal of Economics and Banking Volume 7 ; 7 >
     au < doNotProcess ; 2024 ; 2024 ; Asian Journal of Economics and Banking Volume 8 ; 8 >
     au < released ; 2025 ; 2025 ; Asian Journal of Economics and Banking Volume 9 ; 9 >
-    au < manifest ; 2026 ; 2026 ; Asian Journal of Economics and Banking Volume 10 ; 10 >
+    au < ready ; 2026 ; 2026 ; Asian Journal of Economics and Banking Volume 10 ; 10 >
 
   }
 
@@ -16227,7 +16227,7 @@
     au < doNotProcess ; 2023 ; 2023 ; European Journal of Management & Business Economics Volume 32 ; 32 >
     au < released ; 2024 ; 2024 ; European Journal of Management & Business Economics Volume 33 ; 33 >
     au < released ; 2025 ; 2025 ; European Journal of Management & Business Economics Volume 34 ; 34 >
-    au < manifest ; 2026 ; 2026 ; European Journal of Management & Business Economics Volume 35 ; 35 >
+    au < ready ; 2026 ; 2026 ; European Journal of Management & Business Economics Volume 35 ; 35 >
 
   }
 
@@ -16249,7 +16249,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Forest Economic Review Volume 5 ; 5 >
     au < doNotProcess ; 2024 ; 2024 ; Forest Economic Review Volume 6 ; 6 >
     au < released ; 2025 ; 2025 ; Forest Economic Review Volume 7 ; 7 >
-    au < manifest ; 2026 ; 2026 ; Forest Economic Review Volume 8 ; 8 >
+    au < ready ; 2026 ; 2026 ; Forest Economic Review Volume 8 ; 8 >
 
   }
 
@@ -16420,7 +16420,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Irish Journal of Occupational Therapy Volume 51 ; 51 >
     au < doNotProcess ; 2024 ; 2024 ; Irish Journal of Occupational Therapy Volume 52 ; 52 >
     au < released ; 2025 ; 2025 ; Irish Journal of Occupational Therapy Volume 53 ; 53 >
-    au < manifest ; 2026 ; 2026 ; Irish Journal of Occupational Therapy Volume 54 ; 54 >
+    au < ready ; 2026 ; 2026 ; Irish Journal of Occupational Therapy Volume 54 ; 54 >
 
   }
 
@@ -16506,7 +16506,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Business and Socio-economic Development Volume 3 ; 3 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Business and Socio-economic Development Volume 4 ; 4 >
     au < released ; 2025 ; 2025 ; Journal of Business and Socio-economic Development Volume 5 ; 5 >
-    au < manifest ; 2026 ; 2026 ; Journal of Business and Socio-economic Development Volume 6 ; 6 >
+    au < ready ; 2026 ; 2026 ; Journal of Business and Socio-economic Development Volume 6 ; 6 >
 
   }
 
@@ -16573,7 +16573,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Journal of Defense Analytics & Logistics Volume 7 ; 7 >
     au < doNotProcess ; 2024 ; 2024 ; Journal of Defense Analytics & Logistics Volume 8 ; 8 >
     au < released ; 2025 ; 2025 ; Journal of Defense Analytics & Logistics Volume 9 ; 9 >
-    au < manifest ; 2026 ; 2026 ; Journal of Defense Analytics & Logistics Volume 10 ; 10 >
+    au < ready ; 2026 ; 2026 ; Journal of Defense Analytics & Logistics Volume 10 ; 10 >
 
   }
 
@@ -17023,7 +17023,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Organization Management Journal Volume 20 ; 20 >
     au < doNotProcess ; 2024 ; 2024 ; Organization Management Journal Volume 21 ; 21 >
     au < released ; 2025 ; 2025 ; Organization Management Journal Volume 22 ; 22 >
-    au < manifest ; 2026 ; 2026 ; Organization Management Journal Volume 23 ; 23 >
+    au < ready ; 2026 ; 2026 ; Organization Management Journal Volume 23 ; 23 >
 
   }
 
@@ -17070,7 +17070,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Public Administration and Policy Volume 26 ; 26 >
     au < released ; 2024 ; 2024 ; Public Administration and Policy Volume 27 ; 27 >
     au < released ; 2025 ; 2025 ; Public Administration and Policy Volume 28 ; 28 >
-    au < manifest ; 2026 ; 2026 ; Public Administration and Policy Volume 29 ; 29 >
+    au < ready ; 2026 ; 2026 ; Public Administration and Policy Volume 29 ; 29 >
 
   }
 
@@ -17330,7 +17330,7 @@
     au < doNotProcess ; 2023 ; 2023 ; Arab Journal of Mathematical Sciences Volume 29 ; 29 >
     au < doNotProcess ; 2024 ; 2024 ; Arab Journal of Mathematical Sciences Volume 30 ; 30 >
     au < released ; 2025 ; 2025 ; Arab Journal of Mathematical Sciences Volume 31 ; 31 >
-    au < manifest ; 2026 ; 2026 ; Arab Journal of Mathematical Sciences Volume 32 ; 32 >
+    au < ready ; 2026 ; 2026 ; Arab Journal of Mathematical Sciences Volume 32 ; 32 >
 
   }
 
@@ -17499,7 +17499,7 @@
       au < ready ; 2023 ; 2023 ; Central European Management Journal Volume 31 ; 31 >
       au < released ; 2024 ; 2024 ; Central European Management Journal Volume 32 ; 32 >
       au < released ; 2025 ; 2025 ; Central European Management Journal Volume 33 ; 33 >
-      au < manifest ; 2026 ; 2026 ; Central European Management Journal Volume 34 ; 34 >
+      au < ready ; 2026 ; 2026 ; Central European Management Journal Volume 34 ; 34 >
 
   }
 
@@ -17533,7 +17533,7 @@
       au < released ; 2023 ; 2023 ; Digital Transformation and Society Volume 2 ; 2 >
       au < ready ; 2024 ; 2024 ; Digital Transformation and Society Volume 3 ; 3 >
       au < ready ; 2025 ; 2025 ; Digital Transformation and Society Volume 4 ; 4 >
-      au < manifest ; 2026 ; 2026 ; Digital Transformation and Society Volume 5 ; 5 >
+      au < ready ; 2026 ; 2026 ; Digital Transformation and Society Volume 5 ; 5 >
 
   }
 
@@ -17776,7 +17776,7 @@
       au < released ; 2023 ; 2023 ; Journal of Accounting Literature Volume 45 ; 45 >
       au < ready ; 2024 ; 2024 ; Journal of Accounting Literature Volume 46 ; 46 >
       au < ready ; 2025 ; 2025 ; Journal of Accounting Literature Volume 47 ; 47 >
-      au < manifest ; 2026 ; 2026 ; Journal of Accounting Literature Volume 48 ; 48 >
+      au < ready ; 2026 ; 2026 ; Journal of Accounting Literature Volume 48 ; 48 >
 
   }
 
@@ -17881,7 +17881,7 @@
 
       au < released ; 2024 ; 2024 ; Journal of Innovative Digital Transformation Volume 1 ; 1 >
       au < released ; 2025 ; 2025 ; Journal of Innovative Digital Transformation Volume 2 ; 2 >
-      au < manifest ; 2026 ; 2026 ; Journal of Innovative Digital Transformation Volume 3 ; 3 >
+      au < ready ; 2026 ; 2026 ; Journal of Innovative Digital Transformation Volume 3 ; 3 >
 
   }
 
@@ -17928,9 +17928,9 @@
       au < manifest ; 2004 ; 2004 ; Journal of International Logistics and Trade Volume 2 ; 2 >
       au < manifest ; 2005 ; 2005 ; Journal of International Logistics and Trade Volume 3 ; 3 >
       au < manifest ; 2006 ; 2006 ; Journal of International Logistics and Trade Volume 4 ; 4 >
-      au < manifest ; 2007 ; 2007 ; Journal of International Logistics and Trade Volume 5 ; 5 >
+      au < ready ; 2007 ; 2007 ; Journal of International Logistics and Trade Volume 5 ; 5 >
       au < manifest ; 2008 ; 2008 ; Journal of International Logistics and Trade Volume 6 ; 6 >
-      au < manifest ; 2009 ; 2009 ; Journal of International Logistics and Trade Volume 7 ; 7 >
+      au < ready ; 2009 ; 2009 ; Journal of International Logistics and Trade Volume 7 ; 7 >
       au < ready ; 2010 ; 2010 ; Journal of International Logistics and Trade Volume 8 ; 8 >
       au < ready ; 2011 ; 2011 ; Journal of International Logistics and Trade Volume 9 ; 9 >
       au < ready ; 2012 ; 2012 ; Journal of International Logistics and Trade Volume 10 ; 10 >
@@ -17997,9 +17997,9 @@
       au < manifest ; 2004 ; 2004 ; Journal of Leadership Education Volume 3 ; 3 >
       au < manifest ; 2005 ; 2005 ; Journal of Leadership Education Volume 4 ; 4 >
       au < manifest ; 2006 ; 2006 ; Journal of Leadership Education Volume 5 ; 5 >
-      au < manifest ; 2007 ; 2007 ; Journal of Leadership Education Volume 6 ; 6 >
+      au < ready ; 2007 ; 2007 ; Journal of Leadership Education Volume 6 ; 6 >
       au < manifest ; 2008 ; 2008 ; Journal of Leadership Education Volume 7 ; 7 >
-      au < manifest ; 2009 ; 2009 ; Journal of Leadership Education Volume 8 ; 8 >
+      au < ready ; 2009 ; 2009 ; Journal of Leadership Education Volume 8 ; 8 >
       au < ready ; 2010 ; 2010 ; Journal of Leadership Education Volume 9 ; 9 >
       au < ready ; 2011 ; 2011 ; Journal of Leadership Education Volume 10 ; 10 >
       au < ready ; 2012 ; 2012 ; Journal of Leadership Education Volume 11 ; 11 >
@@ -18016,7 +18016,7 @@
       au < released ; 2023 ; 2023 ; Journal of Leadership Education Volume 22 ; 22 >
       au < ready ; 2024 ; 2024 ; Journal of Leadership Education Volume 23 ; 23 >
       au < ready ; 2025 ; 2025 ; Journal of Leadership Education Volume 24 ; 24 >
-      au < manifest ; 2026 ; 2026 ; Journal of Leadership Education Volume 25 ; 25 >
+      au < ready ; 2026 ; 2026 ; Journal of Leadership Education Volume 25 ; 25 >
 
   }
 
@@ -18242,8 +18242,8 @@
       >
       param[journal_id] = mgrj
 
-      au < manifest ; 2006 ; 2006 ; Middle Grades Research Journal Volume 1 ; 1 >
-      au < manifest ; 2007 ; 2007 ; Middle Grades Research Journal Volume 2 ; 2 >
+      au < ready ; 2006 ; 2006 ; Middle Grades Research Journal Volume 1 ; 1 >
+      au < ready ; 2007 ; 2007 ; Middle Grades Research Journal Volume 2 ; 2 >
       au < manifest ; 2008 ; 2008 ; Middle Grades Research Journal Volume 3 ; 3 >
       au < manifest ; 2009 ; 2009 ; Middle Grades Research Journal Volume 4 ; 4 >
       au < ready ; 2010 ; 2010 ; Middle Grades Research Journal Volume 5 ; 5 >
@@ -18319,10 +18319,10 @@
       >
       param[journal_id] = qrde
 
-      au < manifest ; 2000 ; 2000 ; Quarterly Review of Education Volume 1 ; 1 >
-      au < manifest ; 2001 ; 2001 ; Quarterly Review of Education Volume 2 ; 2 >
+      au < ready ; 2000 ; 2000 ; Quarterly Review of Education Volume 1 ; 1 >
+      au < ready ; 2001 ; 2001 ; Quarterly Review of Education Volume 2 ; 2 >
       au < manifest ; 2002 ; 2002 ; Quarterly Review of Education Volume 3 ; 3 >
-      au < manifest ; 2003 ; 2003 ; Quarterly Review of Education Volume 4 ; 4 >
+      au < ready ; 2003 ; 2003 ; Quarterly Review of Education Volume 4 ; 4 >
       au < manifest ; 2004 ; 2004 ; Quarterly Review of Education Volume 5 ; 5 >
       au < manifest ; 2005 ; 2005 ; Quarterly Review of Education Volume 6 ; 6 >
       au < manifest ; 2006 ; 2006 ; Quarterly Review of Education Volume 7 ; 7 >
@@ -18354,7 +18354,7 @@
       au < ready ; 2024 ; 2024 ; Quarterly Review of Education Volume 24 [2024] ; 24 >
       au < ready ; 2024 ; 2024 ; Quarterly Review of Education Volume 25 [2024] ; 25 >
       au < ready ; 2025 ; 2025 ; Quarterly Review of Education Volume 26 ; 26 >
-      au < manifest ; 2026 ; 2026 ; Quarterly Review of Education Volume 27 ; 27 >
+      au < ready ; 2026 ; 2026 ; Quarterly Review of Education Volume 27 ; 27 >
 
   }
 
@@ -18371,7 +18371,7 @@
       au < released ; 2023 ; 2023 ; Railway Sciences Volume 2 ; 2 >
       au < released ; 2024 ; 2024 ; Railway Sciences Volume 3 ; 3 >
       au < released ; 2025 ; 2025 ; Railway Sciences Volume 4 ; 4 >
-      au < manifest ; 2026 ; 2026 ; Railway Sciences Volume 5 ; 5 >
+      au < ready ; 2026 ; 2026 ; Railway Sciences Volume 5 ; 5 >
 
   }
 
@@ -18464,7 +18464,7 @@
 
       au < manifest ; 2004 ; 2004 ; The CASE Journal Volume 1 ; 1 >
       au < manifest ; 2005 ; 2005 ; The CASE Journal Volume 1 [2005] ; 1 >
-      au < manifest ; 2005 ; 2005 ; The CASE Journal Volume 2 [2005] ; 2 >
+      au < ready ; 2005 ; 2005 ; The CASE Journal Volume 2 [2005] ; 2 >
       au < manifest ; 2006 ; 2006 ; The CASE Journal Volume 2 [2006] ; 2 >
       au < manifest ; 2006 ; 2006 ; The CASE Journal Volume 3 [2006] ; 3 >
       au < manifest ; 2007 ; 2007 ; The CASE Journal Volume 3 [2007] ; 3 >
@@ -18473,11 +18473,11 @@
       au < manifest ; 2008 ; 2008 ; The CASE Journal Volume 5 [2008] ; 5 >
       au < manifest ; 2009 ; 2009 ; The CASE Journal Volume 5 [2009] ; 5 >
       au < manifest ; 2009 ; 2009 ; The CASE Journal Volume 6 [2009] ; 6 >
-      au < manifest ; 2010 ; 2010 ; The CASE Journal Volume 6 [2010] ; 6 >
+      au < ready ; 2010 ; 2010 ; The CASE Journal Volume 6 [2010] ; 6 >
       au < ready ; 2010 ; 2010 ; The CASE Journal Volume 7 [2010] ; 7 >
-      au < manifest ; 2011 ; 2011 ; The CASE Journal Volume 7 [2011] ; 7 >
+      au < ready ; 2011 ; 2011 ; The CASE Journal Volume 7 [2011] ; 7 >
       au < ready ; 2011 ; 2011 ; The CASE Journal Volume 8 [2011] ; 8 >
-      au < manifest ; 2012 ; 2012 ; The CASE Journal Volume 8 [2012] ; 8 >
+      au < ready ; 2012 ; 2012 ; The CASE Journal Volume 8 [2012] ; 8 >
       au < ready ; 2012 ; 2012 ; The CASE Journal Volume 9 [2012] ; 9 >
       au < ready ; 2013 ; 2013 ; The CASE Journal Volume 9 [2013] ; 9 >
       au < ready ; 2014 ; 2014 ; The CASE Journal Volume 10 ; 10 >
@@ -18492,7 +18492,7 @@
       au < released ; 2023 ; 2023 ; The CASE Journal Volume 19 ; 19 >
       au < ready ; 2024 ; 2024 ; The CASE Journal Volume 20 ; 20 >
       au < released ; 2025 ; 2025 ; The CASE Journal Volume 21 ; 21 >
-      au < manifest ; 2026 ; 2026 ; The CASE Journal Volume 22 ; 22 >
+      au < ready ; 2026 ; 2026 ; The CASE Journal Volume 22 ; 22 >
 
   }
 
