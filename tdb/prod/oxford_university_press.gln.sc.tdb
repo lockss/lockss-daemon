@@ -7951,8 +7951,8 @@
     au < released ; 2022 ; 2022 ; Gastroenterology Report Volume 10 ; 10 >
     au < released ; 2023 ; 2023 ; Gastroenterology Report Volume 11 ; 11 >
     au < doesNotExist ; 2024 ; 2024 ; Gastroenterology Report Volume 12 ; 12 > #no content. See https://academic.oup.com/gastro/issue
-    au < manifest ; 2025 ; 2025 ; Gastroenterology Report Volume 13 ; 13 > #URLs for issues changed to <base_url>/<journal_id>/issue/volume/<volume>
-    au < manifest ; 2026 ; 2026 ; Gastroenterology Report Volume 14 ; 14 > #
+    au < ready ; 2025 ; 2025 ; Gastroenterology Report Volume 13 ; 13 > #URLs for issues changed to <base_url>/<journal_id>/issue/volume/<volume>
+    au < ready ; 2026 ; 2026 ; Gastroenterology Report Volume 14 ; 14 > #
 
   }
 
