@@ -1751,7 +1751,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; Circuit World Volume 49 ; 49 ; >
     au < doNotProcess ; doNotProcess ; 2024 ; 2024 ; Circuit World Volume 50 ; 50 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Circuit World Volume 51 ; 51 ; >
-    au < ready ; exists ; 2026 ; 2026 ; Circuit World Volume 52 ; 52 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; Circuit World Volume 52 ; 52 ; >
 
   }
 
@@ -2918,7 +2918,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; EuroMed Journal of Business Volume 18 ; 18 ; >
     au < doNotProcess ; doNotProcess ; 2024 ; 2024 ; EuroMed Journal of Business Volume 19 ; 19 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; EuroMed Journal of Business Volume 20 ; 20 ; >
-    au < ready ; exists ; 2026 ; 2026 ; EuroMed Journal of Business Volume 21 ; 21 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; EuroMed Journal of Business Volume 21 ; 21 ; >
 
   }
 
@@ -9273,7 +9273,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; Journal of Managerial Psychology Volume 38 ; 38 ; >
     au < doNotProcess ; doNotProcess ; 2024 ; 2024 ; Journal of Managerial Psychology Volume 39 ; 39 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Journal of Managerial Psychology Volume 40 ; 40 ; >
-    au < ready ; exists ; 2026 ; 2026 ; Journal of Managerial Psychology Volume 41 ; 41 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; Journal of Managerial Psychology Volume 41 ; 41 ; >
 
   }
 
@@ -9673,7 +9673,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; Journal of Property Investment & Finance Volume 41 ; 41 ; >
     au < frozen ; exists ; 2024 ; 2024 ; Journal of Property Investment & Finance Volume 42 ; 42 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Journal of Property Investment & Finance Volume 43 ; 43 ; >
-    au < ready ; exists ; 2026 ; 2026 ; Journal of Property Investment & Finance Volume 44 ; 44 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; Journal of Property Investment & Finance Volume 44 ; 44 ; >
 
   }
 
@@ -14191,7 +14191,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; Tizard Learning Disability Review: Practice, management, research and innovation Volume 28 ; 28 ; >
     au < doNotProcess ; doNotProcess ; 2024 ; 2024 ; Tizard Learning Disability Review: Practice, management, research and innovation Volume 29 ; 29 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Tizard Learning Disability Review: Practice, management, research and innovation Volume 30 ; 30 ; >
-    au < ready ; exists ; 2026 ; 2026 ; Tizard Learning Disability Review: Practice, management, research and innovation Volume 31 ; 31 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; Tizard Learning Disability Review: Practice, management, research and innovation Volume 31 ; 31 ; >
 
   }
 
@@ -16100,7 +16100,7 @@
     au < doNotProcess ; doNotProcess ; 2023 ; 2023 ; Asian Association of Open Universities Journal Volume 18 ; 18 ; >
     au < doNotProcess ; doNotProcess ; 2024 ; 2024 ; Asian Association of Open Universities Journal Volume 19 ; 19 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Asian Association of Open Universities Journal Volume 20 ; 20 ; >
-    au < ready ; exists ; 2026 ; 2026 ; Asian Association of Open Universities Journal Volume 21 ; 21 ; >
+    au < crawling ; exists ; 2026 ; 2026 ; Asian Association of Open Universities Journal Volume 21 ; 21 ; >
 
   }
 
@@ -17666,7 +17666,7 @@
 
       au < manifest ; exists ; 2024 ; 2024 ; IIMT Journal of Management Volume 1 ; 1 ; >
       au < ready ; exists ; 2025 ; 2025 ; IIMT Journal of Management Volume 2 ; 2 ; >
-      au < ready ; exists ; 2026 ; 2026 ; IIMT Journal of Management Volume 3 ; 3 ; >
+      au < crawling ; exists ; 2026 ; 2026 ; IIMT Journal of Management Volume 3 ; 3 ; >
 
   }
 
@@ -17870,7 +17870,7 @@
 
       au < ready ; exists ; 2024 ; 2024 ; Journal of Innovative Digital Transformation Volume 1 ; 1 ; >
       au < ready ; exists ; 2025 ; 2025 ; Journal of Innovative Digital Transformation Volume 2 ; 2 ; >
-      au < ready ; exists ; 2026 ; 2026 ; Journal of Innovative Digital Transformation Volume 3 ; 3 ; >
+      au < crawling ; exists ; 2026 ; 2026 ; Journal of Innovative Digital Transformation Volume 3 ; 3 ; >
 
   }
 
@@ -18062,7 +18062,7 @@
       param[journal_id] = jsibr
 
       au < manifest ; exists ; 2025 ; 2025 ; Journal of Social Impact in Business Research Volume 1 ; 1 ; >
-      au < ready ; exists ; 2026 ; 2026 ; Journal of Social Impact in Business Research Volume 2 ; 2 ; >
+      au < crawling ; exists ; 2026 ; 2026 ; Journal of Social Impact in Business Research Volume 2 ; 2 ; >
 
   }
 
