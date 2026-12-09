@@ -1,7 +1,6 @@
 <!--
 
-Copyright (c) 2000-2021, Board of Trustees of Leland Stanford Jr. University
-All rights reserved.
+Copyright (c) 2000-2026, Board of Trustees of Leland Stanford Jr. University
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -45,7 +44,7 @@ POSSIBILITY OF SUCH DAMAGE.
   </entry>
   <entry>
     <string>plugin_version</string>
-    <string>6</string>
+    <string>7</string>
   </entry>
   <entry>
     <string>plugin_feature_version_map</string>
@@ -108,10 +107,11 @@ POSSIBILITY OF SUCH DAMAGE.
     <string>au_crawlrules</string>
     <list>
       <string>1,"^https?://(www\.)?%s%s([a-z]+/)?books/[a-z]/%s$", del_www_and_scheme(base_url), base_url_path, book_doi</string>
-      <string>1,"^https?://(www\.)?%s%s.*\.(bmp|css|eot|gif|ico|jpe?g|js|png|svg|tif?f|ttc|ttf|woff.?|dfont|otf|properties|pdf|mrc)", del_www_and_scheme(base_url), base_url_path</string>
+      <string>1,"^https?://(www\.)?%s%ssite/books/%s$", del_www_and_scheme(base_url), base_url_path, book_doi</string>
+      <string>1,"^https?://(www\.)?%s%s.*\.(bmp|css|eot|gif|ico|jpe?g|js|png|svg|tif?f|ttc|ttf|woff.?|dfont|otf|properties|pdf|mrc|mjs)", del_www_and_scheme(base_url), base_url_path</string>
       <string>1,"^https?://(www\.)?%s%sapi/theme$",del_www_and_scheme(base_url), base_url_path</string>
       <string>1,"^https?://(maxcdn\.bootstrapcdn\.com|cdnjs\.cloudflare\.com|.+\.cloudfront\.net|cdn\.mathjax\.org|(fonts|ajax|storage)\.(gstatic|googleapis)\.com)/."</string>
-      <string>1,"^https?://(www\.)?%s%s(site/)?(en/)?books/.*\.(epub|mobi|pdf)$", del_www_and_scheme(base_url), base_url_path</string>
+      <string>1,"^https?://(www\.)?%s%s(site/)?(en/)?books/.*\.(epub|mobi|pdf)", del_www_and_scheme(base_url), base_url_path</string>
       <string>1,"^https?://(www\.)?%s%s(en/)?reader/books/(epub|pdf)/[0-9\.]+/[a-z0-9\.]+$", del_www_and_scheme(base_url), base_url_path</string>
       <string>1,"^https?://(www\.)?%s/api/[0-9\.]+/spritesheet", del_www_and_scheme(base_url)</string>
       <!--
