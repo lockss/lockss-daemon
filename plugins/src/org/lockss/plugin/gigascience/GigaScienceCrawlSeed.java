@@ -59,13 +59,6 @@ public class GigaScienceCrawlSeed extends BaseCrawlSeed {
     public static final String KEY_FROM_DATE = "start_date=";
     public static final String KEY_UNTIL_DATE = "end_date=";
 
-    //GigaDB returns only a maximum of 50 random files and 50 samples so we are
-    //appending the following to return ALL the samples, files and datasets for 
-    //comparison purposes. 
-    public static final String DATASET = "&result=dataset";
-    public static final String SAMPLE = "&result=sample";
-    public static final String FILE = "&result=file";
-
     protected Crawler.CrawlerFacade facade;
 
     protected List<String> urlList;
@@ -131,7 +124,7 @@ public class GigaScienceCrawlSeed extends BaseCrawlSeed {
 
         log.debug2("apiStartUrl: " + apiStartUrl);
 
-        GigaScienceDoiLinkExtractor ple = new GigaScienceDoiLinkExtractor();
+        GigaScienceJsonLinkExtractor ple = new GigaScienceJsonLinkExtractor();
 
         UrlFetcher uf = makeApiUrlFetcher(ple, apiStartUrl, this.apiSingleDoiAPIUrl);
         log.debug2("Request URL: " + apiStartUrl);
@@ -192,7 +185,7 @@ public class GigaScienceCrawlSeed extends BaseCrawlSeed {
      * @return A URL fetcher for the given query URL.
      * @since 1.67.5
      */
-    protected UrlFetcher makeApiUrlFetcher( final GigaScienceDoiLinkExtractor ple,
+    protected UrlFetcher makeApiUrlFetcher( final GigaScienceJsonLinkExtractor ple,
                                             final String url,
                                             final String apiSingleDoiAPIUrl) {
         // Make a URL fetcher
@@ -202,7 +195,10 @@ public class GigaScienceCrawlSeed extends BaseCrawlSeed {
         BitSet permFetchFlags = uf.getFetchFlags();
         permFetchFlags.set(UrlCacher.REFETCH_FLAG);
         uf.setFetchFlags(permFetchFlags);
-
+        uf.setRequestProperty(
+        "Accept",
+        "application/json"
+        );
         // Set custom URL consumer factory
         uf.setUrlConsumerFactory(new UrlConsumerFactory() {
             @Override
@@ -226,19 +222,13 @@ public class GigaScienceCrawlSeed extends BaseCrawlSeed {
                                     url,
                                     new LinkExtractor.Callback() {
                                         @Override
-                                        public void foundLink(String doiUrl) {
-                                            log.debug3("doiUrl is added = " + doiUrl);
-                                            //partial.add(apiSingleDoiAPIUrl + doiUrl);
-                                            //log.debug3("URL is" + apiSingleDoiAPIUrl + doiUrl + DATASET);
-                                            //log.debug3("URL is" + apiSingleDoiAPIUrl + doiUrl + SAMPLE);
-                                            //log.debug3("URL is" + apiSingleDoiAPIUrl + doiUrl + FILE);
-                                            partial.add(apiSingleDoiAPIUrl + doiUrl + DATASET);
-                                            partial.add(apiSingleDoiAPIUrl + doiUrl + SAMPLE);
-                                            partial.add(apiSingleDoiAPIUrl + doiUrl + FILE);
+                                        public void foundLink(String doi) {
+                                            log.debug3("doi is added = " + doi);
+                                            partial.add(apiSingleDoiAPIUrl + doi);
                                         }
                                     });
                         }
-                        catch (IOException ioe) {
+                        catch (IOException | PluginException ioe) {
                             log.debug2("Link extractor threw", ioe);
                             throw new IOException("Error while parsing PAM response for " + url, ioe);
                         }
