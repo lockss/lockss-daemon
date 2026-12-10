@@ -431,11 +431,11 @@
         au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_75 ; 2026_75 >
         au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_76 ; 2026_76 >
         au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_77 ; 2026_77 >
-        au < manifest ; exists ; 2026 ; Elsevier Source Content 2026_78 ; 2026_78 >
-        au < manifest ; exists ; 2026 ; Elsevier Source Content 2026_79 ; 2026_79 >
-        au < manifest ; exists ; 2026 ; Elsevier Source Content 2026_80 ; 2026_80 >
-        au < manifest ; exists ; 2026 ; Elsevier Source Content 2026_81 ; 2026_81 >
-        au < manifest ; exists ; 2026 ; Elsevier Source Content 2026_82 ; 2026_82 >
+        au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_78 ; 2026_78 >
+        au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_79 ; 2026_79 >
+        au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_80 ; 2026_80 >
+        au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_81 ; 2026_81 >
+        au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_82 ; 2026_82 >
         au < expected ; exists ; 2026 ; Elsevier Source Content 2026_83 ; 2026_83 >
         au < expected ; exists ; 2026 ; Elsevier Source Content 2026_84 ; 2026_84 >
         au < expected ; exists ; 2026 ; Elsevier Source Content 2026_85 ; 2026_85 >
