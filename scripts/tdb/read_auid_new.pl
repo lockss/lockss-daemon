@@ -3817,6 +3817,7 @@ while (my $line = <>) {
   } elsif ($plugin eq "ClockssResilienceAlliancePlugin") {
          $url = sprintf("%sissue/",
          $param{base_url});
+         #There is also a permission page like: https://ecologyandsociety.org/clockss.txt
          $man_url = uri_unescape($url);
          my $req = HTTP::Request->new(GET, $man_url);
          my $resp = $ua->request($req);
@@ -3824,7 +3825,8 @@ while (my $line = <>) {
              my $man_contents = $resp->content;
              # There is a single manifest page which lists all volumes and has the permission statement: {base_url}issues/
              if ($req->url ne $resp->request->uri) {
-               $vol_title = "Resilience Alliance All Issues";
+               $vol_title = $resp->request->uri;
+               $vol_title = "Resilience Alliance All Issues " . $resp->request->uri;
                $result = "Redirected";
              } elsif (defined($man_contents) && ($man_contents =~ m/$clockss_tag/) && ($man_contents =~ m/\/vol$param{volume_name}\//)) {
                  # <td style="text-align: center; vertical-align: middle" rowspan="2">14</td> - volume "14"
