@@ -25,8 +25,8 @@
    #Single book landing page at, for example: https://pubs.geoscienceworld.org/segeab/SEGEAB.44/conference/1
    #param[series_id] = segeab
 
-   au < testing ; exists ; 2025 ; 10.1190/SEGEAB.44 ; SEGEAB.44 ; Fifth International Meeting for Applied Geoscience & Energy 2025 ; >
-   au < expected ; exists ; 2026 ; 10.1190/SEGEAB.45 ; SEGEAB.45 ; Sixth International Meeting for Applied Geoscience & Energy 2026 ; >
+   au < testing ; exists ; 2025 ; 10.1190/SEGEAB.44 ; segeab/SEGEAB.44/conference/1 ; Fifth International Meeting for Applied Geoscience & Energy 2025 ; >
+   au < expected ; exists ; 2026 ; 10.1190/SEGEAB.45 ; segeab/SEGEAB.45/conference/1 ; Sixth International Meeting for Applied Geoscience & Energy 2026 ; >
 
   }
  
@@ -58,22 +58,22 @@
    #Unconventional Resources Technology Conference https://pubs.geoscienceworld.org/gmalch/pages/archive
    #param[series_id] = urtec
 
-   au < testing ; exists ; 2024 ; 10.15530/urtecla2024 ; urtecla2024 ; Unconventional Resources Technology Conference 2024 ; >
-   au < testing ; exists ; 2025 ; 10.15530/urtecla2025 ; urtecla2025 ; Unconventional Resources Technology Conference 2025 ; >
+   au < testing ; exists ; 2024 ; 10.15530/urtecla2024 ; urtec/urtec2024/conference/1 ; Unconventional Resources Technology Conference 2024 ; >
+   au < testing ; exists ; 2025 ; 10.15530/urtecla2025 ; urtec/urtec2025/conference/1 ; Unconventional Resources Technology Conference 2025 ; >
    }
    {
    #ICE https://pubs.geoscienceworld.org/gmalch/pages/archive
    #param[series_id] = ice
 
-   au < testing ; exists ; 2015 ; 10.1190/icemelbourne2015 ; icemelbourne2015 ; International Conference and Exhibition 2015 ; > #no pdf files https://library.seg.org/doi/book/10.1190/ICEMelbourne2015
-   au < testing ; exists ; 2016 ; 10.1190/icebarcelona2016 ; icebarcelona2016 ; International Conference and Exhibition 2016 ; > #no substance
+   au < testing ; exists ; 2015 ; 10.1190/icemelbourne2015 ; iceg/iceg2015/conference/1 ; International Conference and Exhibition 2015 ; > #no pdf files https://library.seg.org/doi/book/10.1190/ICEMelbourne2015
+   au < testing ; exists ; 2016 ; 10.1190/icebarcelona2016 ; ice/icebarcelona2016/conference/1 ; International Conference and Exhibition 2016 ; > #no substance
    }
    {
    #Workshops and Forums: https://pubs.geoscienceworld.org/gmalch/pages/archive
    #param[series_id] = workfor
 
-   au < testing ; exists ; 2025 ; 10.15530/nsgp-2025 ; nsgp-2025 ; SEG Near-Surface Geophysical Exploration and Geo-Disaster Prevention Technology Workshop 2025 ; >
-   au < testing ; exists ; 2025 ; 10.15530/bhgp-2025 ; bhgp-2025 ; Third SEG Borehole Geophysics Technologies Workshop 2025 ; >
+   au < testing ; exists ; 2025 ; 10.15530/nsgp-2025 ; workfor/nsgp2025/conference/1 ; SEG Near-Surface Geophysical Exploration and Geo-Disaster Prevention Technology Workshop 2025 ; >
+   au < testing ; exists ; 2025 ; 10.15530/bhgp-2025 ; workfor/bhgp2025/conference/1 ; Third SEG Borehole Geophysics Technologies Workshop 2025 ; >
    }
   }
 
