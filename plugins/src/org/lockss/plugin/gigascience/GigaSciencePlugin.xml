@@ -151,13 +151,19 @@ POSSIBILITY OF SUCH DAMAGE.
         <string>org.lockss.plugin.gigascience.GigaScienceArticleIteratorFactory</string>
     </entry>
     <entry>
-        <string>text/xml_metadata_extractor_factory_map</string>
+        <string>application/json_metadata_extractor_factory_map</string>
         <map>
             <entry>
                 <string>*</string>
-                <string>org.lockss.plugin.gigascience.GigaScienceAPIXmlMetadataExtractorFactory</string>
+                <string>org.lockss.plugin.gigascience.GigaScienceJsonMetadataExtractorFactory</string>
             </entry>
         </map>
+    </entry>
+    <entry>
+        <string>au_url_mime_type_map</string>
+        <list>
+            <string>.*\.json$,application/json</string>
+        </list>
     </entry>
     <!--  added for https conversion -->
     <entry>
