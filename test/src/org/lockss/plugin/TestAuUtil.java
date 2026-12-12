@@ -670,6 +670,32 @@ public class TestAuUtil extends LockssTestCase {
     assertEquals(urls, AuUtil.getRedirectChain(mau.makeCachedUrl(url1)));
   }
 
+  // "foo" and "foo/" are the same node, whose redirected-to is "foo/"
+  public void testGetRedirectChainDirectory() {
+    for (String url : new String[] {"http://foo/dir", "http://foo/dir?a=b"}) {
+      String slash = url + "/";
+      MockArchivalUnit mau = new MockArchivalUnit();
+      for (String u : new String[] {url, slash}) {
+        MockCachedUrl mcu = mau.addUrl(u, "content");
+        mcu.setProperty(CachedUrl.PROPERTY_REDIRECTED_TO, slash);
+      }
+      assertEquals(ListUtil.list(url, slash),
+                   AuUtil.getRedirectChain(mau.makeCachedUrl(url)));
+      assertEquals(ListUtil.list(slash),
+                   AuUtil.getRedirectChain(mau.makeCachedUrl(slash)));
+    }
+  }
+
+  public void testGetRedirectChainLoop() {
+    String url1 = "http://foo1/";
+    String url2 = "http://foo2/";
+    MockArchivalUnit mau = new MockArchivalUnit();
+    mau.addUrl(url1, "c").setProperty(CachedUrl.PROPERTY_REDIRECTED_TO, url2);
+    mau.addUrl(url2, "c").setProperty(CachedUrl.PROPERTY_REDIRECTED_TO, url1);
+    assertEquals(ListUtil.list(url1, url2),
+                 AuUtil.getRedirectChain(mau.makeCachedUrl(url1)));
+  }
+
   void setupRedirects(MockArchivalUnit mau, List<String> urls) {
     List<String> remUrls = new ArrayList(urls);
     String first = remUrls.remove(0);

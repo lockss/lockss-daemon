@@ -90,6 +90,9 @@ public class PluginUtil {
 	if (nodeUrl != null && !nodeUrl.equals(url)) {
 	  log.debug2("getBaseUrl(" + url + "), nodeUrl: " + nodeUrl);
 	  if (dirNodeCheckSlash) {
+	    if (UrlUtil.isDirectoryRedirection(url, nodeUrl)) {
+	      return nodeUrl;
+	    }
 	    URI uri = new URI(url);
 	    if (!uri.getPath().endsWith("/")) {
 	      URI nodeUri = new URI(nodeUrl);

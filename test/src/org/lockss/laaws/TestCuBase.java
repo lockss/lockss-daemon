@@ -61,6 +61,7 @@ public class TestCuBase extends LockssTestCase {
     plugin.initPlugin(theDaemon);
     mau.setPlugin(plugin);
     repo = theDaemon.getLockssRepository(mau);
+    repo.startService();
     theDaemon.getNodeManager(mau).startService();
     mover = new V2AuMover();
   }
@@ -174,6 +175,131 @@ public class TestCuBase extends LockssTestCase {
     CuBase cb = buildCompatMap();
     assertEquals(ListUtil.list(2, 1), mappedVersions(cb));
     assertEmpty(errors(cb));
+  }
+
+  static final String QURL = "http://www.example.com/testDir/foo?a=b";
+  static final String QURL_SLASH = QURL + "/";
+  static final String PATH_SLASH_QURL =
+    "http://www.example.com/testDir/foo/?a=b";
+
+  // Store as the crawler does after fetching url, if it was redirected to
+  // fetchUrl (or null).  redirectUrls are the names, other than url, under
+  // which to store, null if none.
+  void crawl(String url, String fetchUrl, List<String> redirectUrls,
+             String content) throws Exception {
+    CIProperties props = new CIProperties();
+    if (fetchUrl != null) {
+      props.setProperty(CachedUrl.PROPERTY_REDIRECTED_TO, fetchUrl);
+      props.setProperty(CachedUrl.PROPERTY_CONTENT_URL, fetchUrl);
+      if (redirectUrls != null) {
+        props.setProperty(CachedUrl.PROPERTY_ORIG_URL, url);
+      }
+    }
+    DefaultUrlCacher uc =
+      new DefaultUrlCacher(mau, new UrlData(new StringInputStream(content),
+                                            props, url));
+    if (fetchUrl != null) {
+      uc.setFetchUrl(fetchUrl);
+    }
+    if (redirectUrls != null) {
+      uc.setRedirectUrls(redirectUrls);
+    }
+    uc.storeContent();
+  }
+
+  // Return {v2 name -> versions} for the node
+  Map<String,List<Integer>> mappedNames(String url) {
+    CachedUrl cu = mau.makeCachedUrl(url);
+    MigrationTask task = MigrationTask.copyCuVersions(mover, mau, cu)
+      .setAuStatus(new AuStatus(mover, mau));
+    CuBase cb = new CuBase(mover, task);
+    cb.buildCompatMap(cu);
+    assertEmpty(errors(cb));
+    Map<String,List<Integer>> res = new HashMap<String,List<Integer>>();
+    for (String v2Url : cb.mappedCus.keySet()) {
+      List<Integer> vers = new ArrayList<Integer>();
+      for (CachedUrl ver : cb.mappedCus.get(v2Url)) {
+        assertEquals(v2Url, ver.getUrl());
+        vers.add(ver.getVersion());
+        AuUtil.safeRelease(ver);
+      }
+      res.put(v2Url, vers);
+    }
+    return res;
+  }
+
+  public void testNoSlash() throws Exception {
+    crawl(QURL, null, null, "c1");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
+  }
+
+  public void testSlashOnly() throws Exception {
+    for (String url : new String[] {URL, QURL}) {
+      crawl(url + "/", null, null, "c1");
+      crawl(url + "/", null, null, "c2");
+      assertEquals(MapUtil.map(url + "/", ListUtil.list(2, 1)),
+                   mappedNames(url));
+    }
+  }
+
+  public void testRedirectToSlash() throws Exception {
+    for (String url : new String[] {URL, QURL}) {
+      crawl(url, url + "/", null, "c1");
+      assertEquals(MapUtil.map(url, ListUtil.list(1),
+                               url + "/", ListUtil.list(1)),
+                   mappedNames(url));
+    }
+  }
+
+  // The crawler used to store both names of a "foo?a=b" -> "foo?a=b/"
+  // redirect, in the same node, leaving no redirected-to property
+  public void testOldCrawlRedirectToQuerySlash() throws Exception {
+    crawl(QURL, QURL_SLASH, ListUtil.list(QURL_SLASH), "c1");
+    CachedUrl cu = mau.makeCachedUrl(QURL);
+    CIProperties props = cu.getProperties();
+    assertEquals(QURL_SLASH, props.getProperty(CachedUrl.PROPERTY_NODE_URL));
+    assertNull(props.getProperty(CachedUrl.PROPERTY_REDIRECTED_TO));
+    AuUtil.safeRelease(cu);
+
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1),
+                             QURL_SLASH, ListUtil.list(1)),
+                 mappedNames(QURL));
+    // then collected directly as foo?a=b/
+    crawl(QURL_SLASH, null, null, "c2");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1),
+                             QURL_SLASH, ListUtil.list(2, 1)),
+                 mappedNames(QURL));
+  }
+
+  // The crawler used not to store the target of a "foo?a=b" -> "foo/?a=b"
+  // redirect, though it's a different node
+  public void testOldCrawlRedirectToPathSlash() throws Exception {
+    crawl(QURL, PATH_SLASH_QURL, null, "c1");
+    assertNull(repo.getNode(PATH_SLASH_QURL));
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1),
+                             PATH_SLASH_QURL, ListUtil.list(1)),
+                 mappedNames(QURL));
+    // If the target was also collected, it's copied only from its own node
+    crawl(PATH_SLASH_QURL, null, null, "c2");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
+    assertEquals(MapUtil.map(PATH_SLASH_QURL, ListUtil.list(1)),
+                 mappedNames(PATH_SLASH_QURL));
+  }
+
+  // Nothing is in this AU's crawl rules, so this also tests that a target
+  // that's no longer in the crawl rules isn't copied twice
+  public void testRedirectToPathSlash() throws Exception {
+    assertFalse(mau.shouldBeCached(PATH_SLASH_QURL));
+    crawl(QURL, PATH_SLASH_QURL, ListUtil.list(PATH_SLASH_QURL), "c1");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
+    assertEquals(MapUtil.map(PATH_SLASH_QURL, ListUtil.list(1)),
+                 mappedNames(PATH_SLASH_QURL));
+  }
+
+  public void testUnrelatedRedirect() throws Exception {
+    String other = "http://www.example.com/testDir/foo/?a=c";
+    crawl(QURL, other, null, "c1");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
   }
 
   static class MyMockArchivalUnit extends MockArchivalUnit {

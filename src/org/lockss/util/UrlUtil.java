@@ -1047,8 +1047,11 @@ public class UrlUtil {
   }
 
   /** Return true if <code>to</code> looks like a directory redirection
-   * from <code>from</code>; <i>ie</i>, that path has had a slash appended
-   * to it. */
+   * from <code>from</code>; <i>ie</i>, it's the same URL with a slash
+   * appended to the end.  These are the pairs of URLs that the V1
+   * repository stores in the same node.  If there's a query the slash must
+   * be at the end of the query: "foo?a=b" and "foo?a=b/" are the same node,
+   * "foo?a=b" and "foo/?a=b" aren't. */
   // XXX does this need to be insensitive to differently encoded URLs?
   public static boolean isDirectoryRedirection(String from, String to) {
     if (from == null || to == null) return false;
@@ -1056,19 +1059,12 @@ public class UrlUtil {
     try {
       URL ufrom = new URL(from);
       URL uto = new URL(to);
-      String toPath = uto.getPath();
-      String fromPath = ufrom.getPath();
-      int len = fromPath.length();
+      // getFile() is the path plus the query, if any
       return (
-          toPath.length() == (len + 1) &&
-          toPath.charAt(len) == '/' &&
-          toPath.startsWith(fromPath) &&
+          uto.getFile().equals(ufrom.getFile() + URL_PATH_SEPARATOR) &&
           ufrom.getHost().equalsIgnoreCase(uto.getHost()) &&
           ufrom.getProtocol().equalsIgnoreCase(uto.getProtocol()) &&
-          ufrom.getPort() == uto.getPort() &&
-          StringUtil.equalStringsIgnoreCase(ufrom.getQuery(),
-              uto.getQuery())
-
+          ufrom.getPort() == uto.getPort()
       );
     } catch (MalformedURLException e) {
       return false;

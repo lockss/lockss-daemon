@@ -358,12 +358,22 @@ public class BlockHasher extends GenericHasher {
             if (ignoreFilesOutsideCrawlSpec && !au.shouldBeCached(nodeUrl)) {
               continue;
             }
-            log.debug2("doslashonly: " + nodeUrl);
-            // This was collected as "foo/", not the result of a
-            // redirect.  Defer it and process only as "foo/"
-            enqueueSlashCU(curVer, nodeUrl);
-            continue;
-          } else if (UrlUtil.isDirectoryRedirection(url, redirTo)) {
+            if (url.equals(verProps.getProperty(CachedUrl.PROPERTY_ORIG_URL)) &&
+                (!ignoreFilesOutsideCrawlSpec || au.shouldBeCached(url))) {
+              // This was redirected from "foo", but then stored again
+              // as "foo/", replacing the redirected-to property.  (The
+              // crawler used to do this with "foo?a=b" -> "foo?a=b/".)
+              // Process as both, below.  CuBase must do the same.
+              redirTo = nodeUrl;
+            } else {
+              log.debug2("doslashonly: " + nodeUrl);
+              // This was collected as "foo/", not the result of a
+              // redirect.  Defer it and process only as "foo/"
+              enqueueSlashCU(curVer, nodeUrl);
+              continue;
+            }
+          }
+          if (UrlUtil.isDirectoryRedirection(url, redirTo)) {
             // This was redirected from "foo" to "foo/".  Process
             // as "foo" and again as "foo/" to match what V2 would
             // have done.  The content is local-hashed only as "foo".

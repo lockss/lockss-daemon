@@ -93,6 +93,11 @@ public class TestPluginUtil extends LockssTestCase {
     assertEquals(bad, PluginUtil.getBaseUrl(mcu));
     mcu.setProperty(CachedUrl.PROPERTY_NODE_URL, badslash); 
     assertEquals(bad, PluginUtil.getBaseUrl(mcu));
+
+    // the slash is at the end of the query, if there is one
+    mcu = new MockCachedUrl(bad);
+    mcu.setProperty(CachedUrl.PROPERTY_NODE_URL, bad + "/");
+    assertEquals(bad + "/", PluginUtil.getBaseUrl(mcu));
   }
 
   public void testGetBaseUrlNoRedirect() {

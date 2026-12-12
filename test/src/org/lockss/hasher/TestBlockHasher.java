@@ -1692,6 +1692,77 @@ public class TestBlockHasher extends LockssTestCase {
     assertEvent(base+"1", len+2, str+"xx", events.get(2), false);
   }
 
+  // Hash dirAu in V2 compat mode, check that the blocks are in the order
+  // required in a vote, return the URLs
+  private List<String> hashV2CompatUrls() throws Exception {
+    MessageDigest[] digs = { dig };
+    byte[][] inits = {null};
+    RecordingEventHandler handRec = new RecordingEventHandler();
+    BlockHasher hasher = new MyBlockHasher(dirAu.getAuCachedUrlSet(),
+                                           digs, inits, handRec);
+    hasher.setFiltered(false);
+    hashToEnd(hasher, 100);
+    assertTrue(hasher.finished());
+    List<String> res = new ArrayList<String>();
+    for (Event event : handRec.getEvents()) {
+      String url = event.hblock.getUrl();
+      if (!res.isEmpty()) {
+        String prev = res.get(res.size() - 1);
+        assertTrue("Misordered: " + prev + ", " + url,
+                   StringUtil.preOrderCompareTo(prev, url) < 0);
+      }
+      res.add(url);
+    }
+    return res;
+  }
+
+  private static final String Q_URL = DIR_BASE + "?a=b";
+
+  public void testQuerySlashOnlyV2Compat() throws Exception {
+    ConfigurationUtil.addFromArgs(BlockHasher.PARAM_V2_COMPAT, "true");
+    setUpRedirTest();
+    storeCu(dirAu, Q_URL + "/", "c1");
+    storeCu(dirAu, Q_URL + "/c", "c2");
+    storeCu(dirAu, Q_URL + "&c=d", "c3");
+    assertEquals(ListUtil.list(Q_URL + "/", Q_URL + "/c", Q_URL + "&c=d"),
+                 hashV2CompatUrls());
+  }
+
+  public void testQuerySlashRedirV2Compat() throws Exception {
+    ConfigurationUtil.addFromArgs(BlockHasher.PARAM_V2_COMPAT, "true");
+    setUpRedirTest();
+    storeCu(dirAu, Q_URL, "c1", redirProps(Q_URL, Q_URL + "/"));
+    storeCu(dirAu, Q_URL + "/c", "c2");
+    storeCu(dirAu, Q_URL + "&c=d", "c3");
+    assertEquals(ListUtil.list(Q_URL, Q_URL + "/", Q_URL + "/c",
+                               Q_URL + "&c=d"),
+                 hashV2CompatUrls());
+  }
+
+  // The crawler used to store both names of a "foo?a=b" -> "foo?a=b/"
+  // redirect, in the same node, leaving no redirected-to property
+  public void testOldCrawlQuerySlashRedirV2Compat() throws Exception {
+    ConfigurationUtil.addFromArgs(BlockHasher.PARAM_V2_COMPAT, "true");
+    enableLocalHash("SHA-1", "SHA-1");
+    setUpRedirTest();
+    storeCu(dirAu, Q_URL + "/", "c1",
+            PropUtil.fromArgs(CachedUrl.PROPERTY_ORIG_URL, Q_URL));
+    assertEquals(ListUtil.list(Q_URL, Q_URL + "/"), hashV2CompatUrls());
+    assertTrue(AuUtil.getSuspectUrlVersions(dirAu).isEmpty());
+  }
+
+  // "foo?a=b" and "foo/?a=b" are different nodes.  Hashing the redirect
+  // under both names would produce misordered blocks.
+  public void testPathSlashRedirWithQueryV2Compat() throws Exception {
+    ConfigurationUtil.addFromArgs(BlockHasher.PARAM_V2_COMPAT, "true");
+    setUpRedirTest();
+    String pathSlash = DIR_BASE + "/?a=b";
+    storeCu(dirAu, Q_URL, "c1", redirProps(Q_URL, pathSlash));
+    assertEquals(ListUtil.list(Q_URL), hashV2CompatUrls());
+    storeCu(dirAu, pathSlash, "c1");
+    assertEquals(ListUtil.list(pathSlash, Q_URL), hashV2CompatUrls());
+  }
+
   // A "foo" -> "foo/" redirect is hashed under both URLs in V2 compat
   // mode, also when the version has a stored checksum.  Its content is
   // local-hashed only once.

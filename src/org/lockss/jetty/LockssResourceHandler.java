@@ -405,6 +405,11 @@ public class LockssResourceHandler extends AbstractHttpHandler {
     String nodeUrl = cur.getProperty(CachedUrl.PROPERTY_NODE_URL);
     String rTo = cur.getProperty(CachedUrl.PROPERTY_REDIRECTED_TO);
     String reqUrl = request.getRequestURL().toString();
+    // getRequestURL() doesn't include the query
+    String query = request.getQuery();
+    if (query != null) {
+      reqUrl = reqUrl + "?" + query;
+    }
     // follow any redirect property, unless it points at current URL.  (Can
     // happen on "directory" nodes, which have two names, with and without
     // slash.)
@@ -421,8 +426,13 @@ public class LockssResourceHandler extends AbstractHttpHandler {
       // bacause it might have been with a final slash, hence no redirect.
       // If request path doesn't end with slash but node's path does,
       // then this is a request for a node that's actually a "directory",
-      // so issue the redirect.
-      if (!pathInContext.endsWith("/")) {
+      // so issue the redirect.  If there's a query, the slash that
+      // distinguishes the two names is at the end of the query.
+      if (UrlUtil.isDirectoryRedirection(reqUrl, nodeUrl)) {
+	sendLockssRedirect(request, response, pathInContext,
+			   pathParams, resource, nodeUrl);
+	return true;
+      } else if (!pathInContext.endsWith("/")) {
 	URI nodeUri = new URI(nodeUrl);
 	if (nodeUri.getPath().endsWith("/")) {
 	  sendLockssRedirect(request, response, pathInContext,

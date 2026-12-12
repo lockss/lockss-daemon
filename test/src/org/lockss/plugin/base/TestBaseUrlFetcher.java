@@ -797,6 +797,49 @@ public class TestBaseUrlFetcher extends LockssTestCase {
     assertEquals(TEST_URL, muf.getUrl());
   }
 
+  MockConnectionBaseUrlFetcher fetchRedirect(String from, String to)
+      throws Exception {
+    MockPermissionMap map = new MockPermissionMap();
+    map.putStatus(from, PermissionStatus.PERMISSION_OK);
+    map.putStatus(to, PermissionStatus.PERMISSION_OK);
+    mcf.setPermissionMap(map);
+    MockConnectionBaseUrlFetcher muf =
+      new MockConnectionBaseUrlFetcher(mcf, from);
+    muf.addConnection(makeConn(301, "Moved", to));
+    muf.addConnection(makeConn(200, "Ok", null, "bar"));
+    muf.setRedirectScheme(UrlFetcher.REDIRECT_SCHEME_STORE_ALL_IN_SPEC);
+    mau.addUrlToBeCached(to);
+    assertReaderMatchesString("bar",
+                              new InputStreamReader(muf.getUncachedInputStream()));
+    return muf;
+  }
+
+  // A redirect to the same URL with a slash appended is to the same V1
+  // node, so isn't put on the list of redirected-to names to store.
+  public void testDirectoryRedirectNotStoredSeparately() throws Exception {
+    for (String from : new String[] {TEST_URL, TEST_URL + "?a=b"}) {
+      String to = from + "/";
+      MockConnectionBaseUrlFetcher muf = fetchRedirect(from, to);
+      assertNull(muf.redirectUrls);
+      CIProperties p = muf.getUncachedProperties();
+      assertEquals(to, p.getProperty(CachedUrl.PROPERTY_REDIRECTED_TO));
+      assertEquals(to, p.getProperty(CachedUrl.PROPERTY_CONTENT_URL));
+      assertNull(p.getProperty(CachedUrl.PROPERTY_ORIG_URL));
+    }
+  }
+
+  // If there's a query, a slash appended to the path is a different node
+  public void testPathSlashRedirectWithQueryStoredSeparately()
+      throws Exception {
+    String from = TEST_URL + "?a=b";
+    String to = TEST_URL + "/?a=b";
+    MockConnectionBaseUrlFetcher muf = fetchRedirect(from, to);
+    assertEquals(ListUtil.list(to), muf.redirectUrls);
+    CIProperties p = muf.getUncachedProperties();
+    assertEquals(to, p.getProperty(CachedUrl.PROPERTY_REDIRECTED_TO));
+    assertEquals(from, p.getProperty(CachedUrl.PROPERTY_ORIG_URL));
+  }
+
   // Should not follow redirection to URL not in crawl spec
   public void testRedirectNotInSpec() throws Exception {
     String redTo = "http://somewhere.else/foo";

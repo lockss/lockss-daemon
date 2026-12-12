@@ -946,11 +946,28 @@ public class TestUrlUtil extends LockssTestCase {
     assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo",
 					       "http://zz.com/foo/"));
 
+    assertTrue(UrlUtil.isDirectoryRedirection("http://xx.com",
+					      "http://xx.com/"));
+    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo",
+					       "https://xx.com/foo/"));
+    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo",
+					       "http://xx.com:81/foo/"));
+
+    // If there's a query, the slash must be at the end of the query
     assertTrue(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b",
-					      "http://xx.com/foo/?a=b"));
-    // slash appended to query string isn't
-    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b",
 					      "http://xx.com/foo?a=b/"));
+    assertTrue(UrlUtil.isDirectoryRedirection("http://xx.com/foo?u=http://h/x",
+					      "Http://Xx.com/foo?u=http://h/x/"));
+    assertTrue(UrlUtil.isDirectoryRedirection("http://xx.com/foo/?a=b",
+					      "http://xx.com/foo/?a=b/"));
+    // slash at the end of the path makes it a different node
+    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b",
+					       "http://xx.com/foo/?a=b"));
+    // queries are case-sensitive
+    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b",
+					       "http://xx.com/foo?a=B/"));
+    assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b/",
+					       "http://xx.com/foo?a=b"));
     // ensure doesn't totally ignore query
     assertFalse(UrlUtil.isDirectoryRedirection("http://xx.com/foo?a=b",
 					      "http://xx.com/foo/"));

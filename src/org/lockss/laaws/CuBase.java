@@ -125,11 +125,19 @@ public class CuBase extends Worker {
           String nodeUrl = verProps.getProperty(CachedUrl.PROPERTY_NODE_URL);
           String redirTo = verProps.getProperty(CachedUrl.PROPERTY_REDIRECTED_TO);
           if (UrlUtil.isDirectoryRedirection(v1Url, nodeUrl)) {
-            // This was collected as "foo/", not the result of a redirect.
-            // Copy it only as "foo/"
+            // This was collected as "foo/".  Normally that's not the
+            // result of a redirect, so copy it only as "foo/"
             V2CompatCachedUrl v2cuVer = new V2CompatCachedUrl(cuVer, nodeUrl);
+            if (v1Url.equals(verProps.getProperty(CachedUrl.PROPERTY_ORIG_URL))) {
+              // It was redirected from "foo", but then stored again as
+              // "foo/", replacing the redirected-to property.  (The
+              // crawler used to do this with "foo?a=b" -> "foo?a=b/".)
+              // Copy as both.  BlockHasher must do the same.
+              addUpToMax(v1Url, cuVer);
+            }
             addUpToMax(nodeUrl, v2cuVer);
-          } else if (UrlUtil.isDirectoryRedirection(v1Url, redirTo)) {
+          } else if (UrlUtil.isDirectoryRedirection(v1Url, redirTo) ||
+                     isUnstoredRedirect(v1Url, redirTo)) {
             // This was redirected from "foo" to "foo/".  Copy as both
             // "foo" and "foo/" to match what V2 would have collected
             V2CompatCachedUrl v2cuVer = new V2CompatCachedUrl(cuVer, redirTo);
@@ -155,6 +163,28 @@ public class CuBase extends Worker {
         AuUtil.safeRelease(relCu);
       }
     }
+  }
+
+  /** Return true if the redirect is one that the crawler used to follow
+   * without storing the content under the redirected-to name.  It did that
+   * if a slash was added to the end of the path, even if there was a query:
+   * "foo?a=b" -> "foo/?a=b".  Those are different nodes, so "foo/?a=b" may
+   * also have been collected separately, in which case it will be copied
+   * from its own node. */
+  private boolean isUnstoredRedirect(String from, String redirTo) {
+    if (redirTo == null) return false;
+    int fromIx = from.indexOf('?');
+    int toIx = redirTo.indexOf('?');
+    if (fromIx < 0 || toIx < 0 ||
+        !from.substring(fromIx).equals(redirTo.substring(toIx)) ||
+        !UrlUtil.isDirectoryRedirection(from.substring(0, fromIx),
+                                        redirTo.substring(0, toIx))) {
+      return false;
+    }
+    CachedUrl redirCu = cu0.getArchivalUnit().makeCachedUrl(redirTo);
+    // Content that's no longer in the crawl rules is also migrated
+    redirCu.setOption(CachedUrl.OPTION_INCLUDED_ONLY, "false");
+    return !redirCu.hasContent();
   }
 
   private boolean maxLogged = false;
