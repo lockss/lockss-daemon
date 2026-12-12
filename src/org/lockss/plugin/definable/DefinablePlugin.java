@@ -65,9 +65,8 @@ public class DefinablePlugin extends BasePlugin {
 
   enum ParentVersionMismatchAction {Ignore, Warning, Error}
 
-  /** If true, crawl rules in definable plugins are case-independent by
-   * default.  Can override per-plugin with
-   * <code>au_crawlrules_ignore_case</code> */
+  /** Determines the action taken when a plugin's parent version isn't
+   * what's the plugin specifies.  One of {Ignore, Warning, Error} */
   static final String PARAM_PARENT_VERSION_MISMATCH_ACTION =
     Configuration.PREFIX + "plugin.parentVersionMismatchAction";
   static final ParentVersionMismatchAction
