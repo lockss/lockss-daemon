@@ -32,6 +32,7 @@ package org.lockss.laaws;
 
 import java.io.*;
 import java.util.*;
+import org.lockss.config.*;
 import org.lockss.daemon.*;
 import org.lockss.plugin.*;
 import org.lockss.plugin.base.*;
@@ -299,6 +300,58 @@ public class TestCuBase extends LockssTestCase {
   public void testUnrelatedRedirect() throws Exception {
     String other = "http://www.example.com/testDir/foo/?a=c";
     crawl(QURL, other, null, "c1");
+    assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
+  }
+
+  void setIncludedOnly(boolean val) {
+    ConfigurationUtil.addFromArgs(V2AuMover.V2_PARAM_INCLUDED_ONLY, "" + val);
+    Configuration config = ConfigManager.getCurrentConfig();
+    mover.setConfig(config, ConfigManager.EMPTY_CONFIGURATION,
+                    config.differences(null));
+    assertEquals(val, mover.isIncludedOnly());
+  }
+
+  // With includedOnly, a redirect target is copied from the redirecting
+  // node only if the target is itself in the crawl rules
+  public void testIncludedOnlyRedirect() throws Exception {
+    String[][] redirs = {
+      {URL, URL + "/"},
+      {QURL, QURL_SLASH},
+      {QURL + "c", PATH_SLASH_QURL + "c"},
+    };
+    for (String[] redir : redirs) {
+      String from = redir[0];
+      String to = redir[1];
+      crawl(from, to, null, "c1");
+      mau.addUrlToBeCached(from);
+      Map both = MapUtil.map(from, ListUtil.list(1), to, ListUtil.list(1));
+
+      setIncludedOnly(false);
+      assertEquals(both, mappedNames(from));
+      setIncludedOnly(true);
+      assertEquals(MapUtil.map(from, ListUtil.list(1)), mappedNames(from));
+      mau.addUrlToBeCached(to);
+      assertEquals(both, mappedNames(from));
+    }
+  }
+
+  public void testIncludedOnlySlashOnly() throws Exception {
+    setIncludedOnly(true);
+    crawl(QURL_SLASH, null, null, "c1");
+    mau.addUrlToBeCached(QURL);
+    assertEquals(MapUtil.map(), mappedNames(QURL));
+    mau.addUrlToBeCached(QURL_SLASH);
+    assertEquals(MapUtil.map(QURL_SLASH, ListUtil.list(1)),
+                 mappedNames(QURL));
+  }
+
+  // A target with its own, excluded, content mustn't be copied from the
+  // redirecting node
+  public void testIncludedOnlyExcludedTargetWithContent() throws Exception {
+    setIncludedOnly(true);
+    crawl(QURL, PATH_SLASH_QURL, null, "c1");
+    crawl(PATH_SLASH_QURL, null, null, "c2");
+    mau.addUrlToBeCached(QURL);
     assertEquals(MapUtil.map(QURL, ListUtil.list(1)), mappedNames(QURL));
   }
 

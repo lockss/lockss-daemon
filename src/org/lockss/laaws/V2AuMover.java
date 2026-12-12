@@ -2577,6 +2577,12 @@ public class V2AuMover {
     return maxVersionsAuidMap.getMatch(auidPat, Integer.MAX_VALUE);
   }
 
+  /** Return true if only URLs included by the crawl rules should be
+   * migrated */
+  public boolean isIncludedOnly() {
+    return includedOnly;
+  }
+
   public boolean isCompareBytes() {
     return isCompareBytes;
   }

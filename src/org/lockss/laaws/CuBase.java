@@ -182,7 +182,10 @@ public class CuBase extends Worker {
       return false;
     }
     CachedUrl redirCu = cu0.getArchivalUnit().makeCachedUrl(redirTo);
-    // Content that's no longer in the crawl rules is also migrated
+    // Find its content even if it's not in the crawl rules.  Whether such
+    // content is migrated from its own node depends on
+    // V2AuMover.isIncludedOnly(), but in neither case should it be copied
+    // from this one.
     redirCu.setOption(CachedUrl.OPTION_INCLUDED_ONLY, "false");
     return !redirCu.hasContent();
   }
@@ -190,8 +193,16 @@ public class CuBase extends Worker {
   private boolean maxLogged = false;
 
   /** Add cuVer to the mappedCus map iff the list associated with
-   * v2Url is shorter than maxVersions, otherwise add to toRelease. */
+   * v2Url is shorter than maxVersions, otherwise add to toRelease.  If
+   * migrating only URLs included by the crawl rules, v2Url must also be
+   * included; the CuIterator has checked only the V1 URL. */
   void addUpToMax(String v2Url, CachedUrl cuVer) {
+    if (auMover.isIncludedOnly() &&
+        !cu0.getArchivalUnit().shouldBeCached(v2Url)) {
+      log.debug2("Not copying " + v2Url + ", excluded by crawl rules");
+      toRelease.add(cuVer);
+      return;
+    }
     List<CachedUrl> lst = mappedCus.get(v2Url);
     if (lst == null || lst.size() < maxVersions) {
       mappedCus.put(v2Url, cuVer);
