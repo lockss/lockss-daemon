@@ -127,7 +127,7 @@ POSSIBILITY OF SUCH DAMAGE.
     <entry>
         <string>au_substance_url_pattern</string>
         <list>
-            <string>"^https?://%s/api/dataset\?doi=", base_url_host</string>
+            <string>"^https?://%s/api/dataset/?\?doi=", base_url_host</string>
         </list>
     </entry>
     <entry>
