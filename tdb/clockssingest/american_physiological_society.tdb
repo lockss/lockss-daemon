@@ -263,8 +263,8 @@
     au < finished ; manifest ; 1963 ; American Journal of Physiology Volume 204 ; 204 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 1963 ; American Journal of Physiology Volume 205 ; 205 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 1964 ; American Journal of Physiology Volume 206 ; 206 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 1964 ; American Journal of Physiology Volume 207 ; 207 ; https://journals.physiology.org/ ; >
-    au < frozen ; exists ; 1965 ; American Journal of Physiology Volume 208 ; 208 ; https://journals.physiology.org/ ; >
+    au < finished ; manifest ; 1964 ; American Journal of Physiology Volume 207 ; 207 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+    au < finished ; manifest ; 1965 ; American Journal of Physiology Volume 208 ; 208 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 1965 ; American Journal of Physiology Volume 209 ; 209 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 1966 ; American Journal of Physiology Volume 210 ; 210 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 1966 ; American Journal of Physiology Volume 211 ; 211 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
@@ -424,10 +424,10 @@
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Endocrinology and Metabolism Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Endocrinology and Metabolism Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Endocrinology and Metabolism Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
-      au < frozen ; exists ; 2022 ; American Journal of Physiology - Endocrinology and Metabolism Volume 323 ; 323 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2022 ; American Journal of Physiology - Endocrinology and Metabolism Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Endocrinology and Metabolism Volume 324 ; 324 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Endocrinology and Metabolism Volume 325 ; 325 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; American Journal of Physiology - Endocrinology and Metabolism Volume 326 ; 326 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; American Journal of Physiology - Endocrinology and Metabolism Volume 326 ; 326 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Endocrinology and Metabolism Volume 327 ; 327 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Endocrinology and Metabolism Volume 328 ; 328 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Endocrinology and Metabolism Volume 329 ; 329 ; https://journals.physiology.org/ ; >
@@ -515,14 +515,14 @@
       au < finished ; finished ; 2018 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 315 ; 315 ; https://www.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 316 ; 316 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 317 ; 317 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2021 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2021 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
-      au < frozen ; exists ; 2022 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2022 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 324 ; 324 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2023 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2023 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 327 ; 327 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Gastrointestinal and Liver Physiology Volume 328 ; 328 ; https://journals.physiology.org/ ; >
@@ -560,15 +560,15 @@
       au < superseded ; exists ; 2019 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 317 [superseded] ; 317 ; https://www.physiology.org/ ; >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 316 ; 316 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 317 ; 317 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2021 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 324 ; 324 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 327 ; 327 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 328 ; 328 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Heart and Circulatory Physiology Volume 329 ; 329 ; https://journals.physiology.org/ ; >
@@ -660,11 +660,11 @@
       au < finished ; finished ; 2018 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 315 ; 315 ; https://www.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 316 ; 316 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 317 ; 317 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2020 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
-      au < frozen ; exists ; 2022 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2022 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 324 ; 324 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Lung Cellular and Molecular Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; >
@@ -781,15 +781,15 @@
       au < superseded ; exists ; 2019 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 317 [superseded] ; 317 ; https://www.physiology.org/ ; >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 316 ; 316 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 317 ; 317 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
-      au < frozen ; exists ; 2021 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2021 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2022 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 324 ; 324 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2023 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2023 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2024 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 327 ; 327 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 328 ; 328 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; American Journal of Physiology - Regulatory, Integrative and Comparative Physiology Volume 329 ; 329 ; https://journals.physiology.org/ ; >
@@ -892,12 +892,12 @@
       au < superseded ; exists ; 2019 ; American Journal of Physiology - Renal Physiology Volume 317 [superseded] ; 317 ; https://www.physiology.org/ ; >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Renal Physiology Volume 316 ; 316 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < finished ; finished ; 2019 ; American Journal of Physiology - Renal Physiology Volume 317 ; 317 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Renal Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; American Journal of Physiology - Renal Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Renal Physiology Volume 318 ; 318 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2020 ; American Journal of Physiology - Renal Physiology Volume 319 ; 319 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2021 ; American Journal of Physiology - Renal Physiology Volume 320 ; 320 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
-      au < frozen ; exists ; 2021 ; American Journal of Physiology - Renal Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; American Journal of Physiology - Renal Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; American Journal of Physiology - Renal Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2021 ; American Journal of Physiology - Renal Physiology Volume 321 ; 321 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
+      au < finished ; manifest ; 2022 ; American Journal of Physiology - Renal Physiology Volume 322 ; 322 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2022 ; American Journal of Physiology - Renal Physiology Volume 323 ; 323 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Renal Physiology Volume 324 ; 324 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2023 ; American Journal of Physiology - Renal Physiology Volume 325 ; 325 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2024 ; American Journal of Physiology - Renal Physiology Volume 326 ; 326 ; https://journals.physiology.org/ ; >
@@ -938,15 +938,15 @@
       au < superseded ; exists ; 2019 ; Journal of Applied Physiology Volume 127 [superseded] ; 127 ; https://www.physiology.org/ ; >
       au < finished ; finished ; 2019 ; Journal of Applied Physiology Volume 126 ; 126 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; finished ; 2019 ; Journal of Applied Physiology Volume 127 ; 127 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
-      au < frozen ; exists ; 2020 ; Journal of Applied Physiology Volume 128 ; 128 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; Journal of Applied Physiology Volume 129 ; 129 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; Journal of Applied Physiology Volume 128 ; 128 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2020 ; Journal of Applied Physiology Volume 129 ; 129 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2021 ; Journal of Applied Physiology Volume 130 ; 130 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
-      au < frozen ; exists ; 2021 ; Journal of Applied Physiology Volume 131 ; 131 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Journal of Applied Physiology Volume 132 ; 132 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2021 ; Journal of Applied Physiology Volume 131 ; 131 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
+      au < finished ; manifest ; 2022 ; Journal of Applied Physiology Volume 132 ; 132 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2022 ; Journal of Applied Physiology Volume 133 ; 133 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; Journal of Applied Physiology Volume 134 ; 134 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2023 ; Journal of Applied Physiology Volume 135 ; 135 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; Journal of Applied Physiology Volume 136 ; 136 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; Journal of Applied Physiology Volume 136 ; 136 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < deepCrawl ; exists ; 2024 ; Journal of Applied Physiology Volume 137 ; 137 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Applied Physiology Volume 138 ; 138 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Applied Physiology Volume 139 ; 139 ; https://journals.physiology.org/ ; >
@@ -1083,18 +1083,18 @@
       au < finished ; finished ; 2018 ; Journal of Neurophysiology Volume 120 ; 120 ; https://www.physiology.org/ ; reingest1.clockss.org:8082 >
       au < superseded ; exists ; 2019 ; Journal of Neurophysiology Volume 121 [superseded] ; 121 ; https://www.physiology.org/ ; >
       au < superseded ; exists ; 2019 ; Journal of Neurophysiology Volume 122 [superseded] ; 122 ; https://www.physiology.org/ ; >
-      au < frozen ; exists ; 2019 ; Journal of Neurophysiology Volume 121 ; 121 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2019 ; Journal of Neurophysiology Volume 122 ; 122 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2019 ; Journal of Neurophysiology Volume 121 ; 121 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2019 ; Journal of Neurophysiology Volume 122 ; 122 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < finished ; manifest ; 2020 ; Journal of Neurophysiology Volume 123 ; 123 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
-      au < frozen ; exists ; 2020 ; Journal of Neurophysiology Volume 124 ; 124 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2020 ; Journal of Neurophysiology Volume 124 ; 124 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2021 ; Journal of Neurophysiology Volume 125 ; 125 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
-      au < frozen ; exists ; 2021 ; Journal of Neurophysiology Volume 126 ; 126 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Journal of Neurophysiology Volume 127 ; 127 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Journal of Neurophysiology Volume 128 ; 128 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2021 ; Journal of Neurophysiology Volume 126 ; 126 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2022 ; Journal of Neurophysiology Volume 127 ; 127 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2022 ; Journal of Neurophysiology Volume 128 ; 128 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < deepCrawl ; exists ; 2023 ; Journal of Neurophysiology Volume 129 ; 129 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2023 ; Journal of Neurophysiology Volume 130 ; 130 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2023 ; Journal of Neurophysiology Volume 130 ; 130 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2024 ; Journal of Neurophysiology Volume 131 ; 131 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; Journal of Neurophysiology Volume 132 ; 132 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; Journal of Neurophysiology Volume 132 ; 132 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Journal of Neurophysiology Volume 133 ; 133 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Neurophysiology Volume 134 ; 134 ; https://journals.physiology.org/ ; >
       au < crawling ; exists ; 2026 ; Journal of Neurophysiology Volume 135 ; 135 ; https://journals.physiology.org/ ; >
@@ -1158,11 +1158,11 @@
       au < finished ; finished ; 2017 ; Physiological Genomics Volume 49 ; 49 ; http://www.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; finished ; 2018 ; Physiological Genomics Volume 50 ; 50 ; https://www.physiology.org/ ; reingest4.clockss.org:8082 >
       au < superseded ; exists ; 2019 ; Physiological Genomics Volume 51 [superseded] ; 51 ; https://www.physiology.org/ ; >
-      au < frozen ; exists ; 2019 ; Physiological Genomics Volume 51 ; 51 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; Physiological Genomics Volume 52 ; 52 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; Physiological Genomics Volume 53 ; 53 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Physiological Genomics Volume 54 ; 54 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2023 ; Physiological Genomics Volume 55 ; 55 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2019 ; Physiological Genomics Volume 51 ; 51 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2020 ; Physiological Genomics Volume 52 ; 52 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2021 ; Physiological Genomics Volume 53 ; 53 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2022 ; Physiological Genomics Volume 54 ; 54 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
+      au < finished ; manifest ; 2023 ; Physiological Genomics Volume 55 ; 55 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2024 ; Physiological Genomics Volume 56 ; 56 ; https://journals.physiology.org/ ; >
       au < deepCrawl ; exists ; 2025 ; Physiological Genomics Volume 57 ; 57 ; https://journals.physiology.org/ ; >
       au < crawling ; exists ; 2026 ; Physiological Genomics Volume 58 ; 58 ; https://journals.physiology.org/ ; >
@@ -1204,12 +1204,12 @@
       au < finished ; finished ; 2017 ; Physiological Reviews Volume 97 ; 97 ; http://www.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; finished ; 2018 ; Physiological Reviews Volume 98 ; 98 ; https://www.physiology.org/ ; reingest5.clockss.org:8082 >
       au < superseded ; exists ; 2019 ; Physiological Reviews Volume 99 [superseded] ; 99 ; https://www.physiology.org/ ; >
-      au < frozen ; exists ; 2019 ; Physiological Reviews Volume 99 ; 99 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; Physiological Reviews Volume 100 ; 100 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; Physiological Reviews Volume 101 ; 101 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Physiological Reviews Volume 102 ; 102 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2019 ; Physiological Reviews Volume 99 ; 99 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2020 ; Physiological Reviews Volume 100 ; 100 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2021 ; Physiological Reviews Volume 101 ; 101 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2022 ; Physiological Reviews Volume 102 ; 102 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; Physiological Reviews Volume 103 ; 103 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; Physiological Reviews Volume 104 ; 104 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; Physiological Reviews Volume 104 ; 104 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Physiological Reviews Volume 105 ; 105 ; https://journals.physiology.org/ ; >
       au < crawling ; exists ; 2026 ; Physiological Reviews Volume 106 ; 106 ; https://journals.physiology.org/ ; >
 
@@ -1260,12 +1260,12 @@
       au < finished ; finished ; 2017 ; Physiology Volume 32 ; 32 ; http://www.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; finished ; 2018 ; Physiology Volume 33 ; 33 ; https://www.physiology.org/ ; reingest3.clockss.org:8083 >
       au < superseded ; exists ; 2019 ; Physiology Volume 34 [superseded] ; 34 ; https://www.physiology.org/ ; >
-      au < frozen ; exists ; 2019 ; Physiology Volume 34 ; 34 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2020 ; Physiology Volume 35 ; 35 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2021 ; Physiology Volume 36 ; 36 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2022 ; Physiology Volume 37 ; 37 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2019 ; Physiology Volume 34 ; 34 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
+      au < finished ; manifest ; 2020 ; Physiology Volume 35 ; 35 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
+      au < finished ; manifest ; 2021 ; Physiology Volume 36 ; 36 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
+      au < finished ; manifest ; 2022 ; Physiology Volume 37 ; 37 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2023 ; Physiology Volume 38 ; 38 ; https://journals.physiology.org/ ; >
-      au < frozen ; exists ; 2024 ; Physiology Volume 39 ; 39 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; Physiology Volume 39 ; 39 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Physiology Volume 40 ; 40 ; https://journals.physiology.org/ ; >
       au < crawling ; exists ; 2026 ; Physiology Volume 41 ; 41 ; https://journals.physiology.org/ ; >
 
@@ -1285,7 +1285,7 @@
       au < finished ; manifest ; 2021 ; Function Volume 2 ; 2 ; https://journals.physiology.org/ ; reingest2.clockss.org:8085 >
       au < finished ; manifest ; 2022 ; Function Volume 3 ; 3 ; https://journals.physiology.org/ ; reingest3.clockss.org:8083 >
       au < finished ; manifest ; 2023 ; Function Volume 4 ; 4 ; https://journals.physiology.org/ ; reingest4.clockss.org:8082 >
-      au < frozen ; exists ; 2024 ; Function Volume 5 ; 5 ; https://journals.physiology.org/ ; >
+      au < finished ; manifest ; 2024 ; Function Volume 5 ; 5 ; https://journals.physiology.org/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Function Volume 6 ; 6 ; https://journals.physiology.org/ ; reingest5.clockss.org:8082 >
       au < crawling ; exists ; 2026 ; Function Volume 7 ; 7 ; https://journals.physiology.org/ ; >
 

@@ -71,7 +71,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Adaptation Volume 12 ; 12 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Adaptation Volume 13 ; 13 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2021 ; 2021 ; Adaptation Volume 14 ; 14 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Adaptation Volume 15 ; 15 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Adaptation Volume 15 ; 15 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Adaptation Volume 16 ; 16 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Adaptation Volume 17 ; 17 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Adaptation Volume 18 ; 18 ; >
@@ -102,7 +102,7 @@
     au < finished ; finished ; 2019 ; 2019 ; Advances in Nutrition Volume 10 ; 10 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Advances in Nutrition Volume 11 ; 11 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; Advances in Nutrition Volume 12 ; 12 ; reingest4.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Advances in Nutrition Volume 13 ; 13 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Advances in Nutrition Volume 13 ; 13 ; reingest1.clockss.org:8082 >
 
   }
 
@@ -145,7 +145,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Aesthetic Surgery Journal Volume 39 ; 39 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Aesthetic Surgery Journal Volume 40 ; 40 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Aesthetic Surgery Journal Volume 41 ; 41 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; Aesthetic Surgery Journal Volume 42 ; 42 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Aesthetic Surgery Journal Volume 42 ; 42 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Aesthetic Surgery Journal Volume 43-44 ; 43-44 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Aesthetic Surgery Journal Volume 44 ; 44 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Aesthetic Surgery Journal Volume 45 ; 45 ; >
@@ -284,7 +284,7 @@
     au < finished ; finished ; 2019 ; 2019 ; African Affairs Volume 118 ; 118 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2020 ; 2020 ; African Affairs Volume 119 ; 119 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; African Affairs Volume 120 ; 120 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; African Affairs Volume 121 ; 121 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; African Affairs Volume 121 ; 121 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2023 ; 2023 ; African Affairs Volume 122 ; 122 ; reingest2.clockss.org:8085 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; African Affairs Volume 123 ; 123 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; African Affairs Volume 124 ; 124 ; >
@@ -429,7 +429,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Alcohol and Alcoholism Volume 54 ; 54 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Alcohol and Alcoholism Volume 55 ; 55 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; Alcohol and Alcoholism Volume 56 ; 56 ; reingest3.clockss.org:8083 >
-    au < frozen ; exists ; 2022 ; 2022 ; Alcohol and Alcoholism Volume 57 ; 57 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Alcohol and Alcoholism Volume 57 ; 57 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2023 ; 2023 ; Alcohol and Alcoholism Volume 58 ; 58 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2024 ; 2024 ; Alcohol and Alcoholism Volume 59 ; 59 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Alcohol and Alcoholism Volume 60 ; 60 ; >
@@ -615,7 +615,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; American Journal of Clinical Pathology Volume 151-152 ; 151-152 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; American Journal of Clinical Pathology Volume 153-154 ; 153-154 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2021 ; 2021 ; American Journal of Clinical Pathology Volume 155-156 ; 155-156 ; reingest3.clockss.org:8083 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Journal of Clinical Pathology Volume 157-158 ; 157-158 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Journal of Clinical Pathology Volume 157-158 ; 157-158 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Journal of Clinical Pathology Volume 159-160 ; 159-160 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2024 ; 2024 ; American Journal of Clinical Pathology Volume 161-162 ; 161-162 ; reingest4.clockss.org:8082 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; American Journal of Clinical Pathology Volume 163-164 ; 163-164 ; >
@@ -734,7 +734,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; American Journal of Epidemiology Volume 188 ; 188 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; American Journal of Epidemiology Volume 189 ; 189 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; American Journal of Epidemiology Volume 190 ; 190 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Journal of Epidemiology Volume 191 ; 191 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Journal of Epidemiology Volume 191 ; 191 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Journal of Epidemiology Volume 192 ; 192 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2024 ; 2024 ; American Journal of Epidemiology Volume 193 ; 193 ; reingest5.clockss.org:8082 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; American Journal of Epidemiology Volume 194 ; 194 ; >
@@ -838,7 +838,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; American Journal of Hypertension Volume 32 ; 32 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; American Journal of Hypertension Volume 33 ; 33 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; American Journal of Hypertension Volume 34 ; 34 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Journal of Hypertension Volume 35 ; 35 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Journal of Hypertension Volume 35 ; 35 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Journal of Hypertension Volume 36 ; 36 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; American Journal of Hypertension Volume 37 ; 37 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; American Journal of Hypertension Volume 38 ; 38 ; >
@@ -873,7 +873,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; American Journal of Legal History Volume 59 ; 59 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; American Journal of Legal History Volume 60 ; 60 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; American Journal of Legal History Volume 61 ; 61 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Journal of Legal History Volume 62 ; 62 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Journal of Legal History Volume 62 ; 62 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Journal of Legal History Volume 63 ; 63 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; American Journal of Legal History Volume 64 ; 64 ; >
     au < doesNotExist ; doesNotExist ; 2025 ; 2025 ; American Journal of Legal History Volume 65 ; 65 ; > #content not online
@@ -914,7 +914,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; American Law and Economics Review Volume 21 ; 21 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2020 ; 2020 ; American Law and Economics Review Volume 22 ; 22 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; American Law and Economics Review Volume 23 ; 23 ; reingest3.clockss.org:8083 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Law and Economics Review Volume 24 ; 24 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Law and Economics Review Volume 24 ; 24 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Law and Economics Review Volume 25 ; 25 ; reingest4.clockss.org:8082 >
 
   }
@@ -963,7 +963,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; American Literary History Volume 31 ; 31 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2020 ; 2020 ; American Literary History Volume 32 ; 32 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; American Literary History Volume 33 ; 33 ; reingest4.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; American Literary History Volume 34 ; 34 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; American Literary History Volume 34 ; 34 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; American Literary History Volume 35 ; 35 ; reingest5.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; American Literary History Volume 36 ; 36 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; American Literary History Volume 37 ; 37 ; >
@@ -1065,7 +1065,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Analysis Volume 79 ; 79 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2020 ; 2020 ; Analysis Volume 80 ; 80 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2021 ; 2021 ; Analysis Volume 81 ; 81 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Analysis Volume 82 ; 82 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Analysis Volume 82 ; 82 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Analysis Volume 83 ; 83 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Analysis Volume 84 ; 84 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Analysis Volume 85 ; 85 ; >
@@ -1094,7 +1094,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; Animal Frontiers Volume 9 ; 9 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Animal Frontiers Volume 10 ; 10 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; Animal Frontiers Volume 11 ; 11 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Animal Frontiers Volume 12 ; 12 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Animal Frontiers Volume 12 ; 12 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Animal Frontiers Volume 13 ; 13 ; reingest2.clockss.org:8085 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Animal Frontiers Volume 14 ; 14 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Animal Frontiers Volume 15 ; 15 ; >
@@ -1331,7 +1331,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; Annals of Botany Volume 123-124 ; 123-124 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Annals of Botany Volume 125-126 ; 125-126 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Annals of Botany Volume 127-128 ; 127-128 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Annals of Botany Volume 129-130 ; 129-130 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Annals of Botany Volume 129-130 ; 129-130 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Annals of Botany Volume 131-132 ; 131-132 ; reingest4.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Annals of Botany Volume 133-134 ; 133-134 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Annals of Botany Volume 135-136 ; 135-136 ; >
@@ -1432,7 +1432,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Annals of Work Exposures and Health Volume 63 ; 63 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Annals of Work Exposures and Health Volume 64 ; 64 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Annals of Work Exposures and Health Volume 65 ; 65 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; Annals of Work Exposures and Health Volume 66 ; 66 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Annals of Work Exposures and Health Volume 66 ; 66 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2023 ; 2023 ; Annals of Work Exposures and Health Volume 67 ; 67 ; reingest5.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Annals of Work Exposures and Health Volume 68 ; 68 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Annals of Work Exposures and Health Volume 69 ; 69 ; >
@@ -1482,7 +1482,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Annals of the Entomological Society of America Volume 112 ; 112 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Annals of the Entomological Society of America Volume 113 ; 113 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Annals of the Entomological Society of America Volume 114 ; 114 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; Annals of the Entomological Society of America Volume 115 ; 115 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Annals of the Entomological Society of America Volume 115 ; 115 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Annals of the Entomological Society of America Volume 116 ; 116 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Annals of the Entomological Society of America Volume 117 ; 117 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Annals of the Entomological Society of America Volume 118 ; 118 ; >
@@ -1937,7 +1937,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Arthropod Management Tests Volume 44 ; 44 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Arthropod Management Tests Volume 45 ; 45 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Arthropod Management Tests Volume 46 ; 46 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Arthropod Management Tests Volume 47 ; 47 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Arthropod Management Tests Volume 47 ; 47 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Arthropod Management Tests Volume 48 ; 48 ; reingest5.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Arthropod Management Tests Volume 49 ; 49 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Arthropod Management Tests Volume 50 ; 50 ; >
@@ -2241,7 +2241,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; British Journal of Dermatology Volume 180-181 ; 180-181 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; British Journal of Dermatology Volume 182-183 ; 182-183 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; British Journal of Dermatology Volume 184-185 ; 184-185 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; British Journal of Dermatology Volume 186-187 ; 186-187 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; British Journal of Dermatology Volume 186-187 ; 186-187 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; British Journal of Dermatology Volume 188-189 ; 188-189 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; British Journal of Dermatology Volume 190-191 ; 190-191 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; British Journal of Dermatology Volume 192-193 ; 192-193 ; >
@@ -2514,7 +2514,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; Biological Journal of the Linnean Society Volume 126-128 ; 126-128 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Biological Journal of the Linnean Society Volume 129-131 ; 129-131 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Biological Journal of the Linnean Society Volume 132-134 ; 132-134 ; reingest4.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Biological Journal of the Linnean Society Volume 135-137 ; 135-137 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Biological Journal of the Linnean Society Volume 135-137 ; 135-137 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Biological Journal of the Linnean Society Volume 138-140 ; 138-140 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Biological Journal of the Linnean Society Volume 141-143 ; 141-143 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Biological Journal of the Linnean Society Volume 144-146 ; 144-146 ; >
@@ -2608,7 +2608,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; Biology of Reproduction Volume 100-101 ; 100-101 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Biology of Reproduction Volume 102-103 ; 102-103 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Biology of Reproduction Volume 104-105 ; 104-105 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Biology of Reproduction Volume 106-107 ; 106-107 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Biology of Reproduction Volume 106-107 ; 106-107 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2023 ; 2023 ; Biology of Reproduction Volume 108-109 ; 108-109 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Biology of Reproduction Volume 110-111 ; 110-111 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Biology of Reproduction Volume 112-113 ; 112-113 ; >
@@ -3115,7 +3115,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Briefings in Bioinformatics Volume 20 ; 20 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Briefings in Bioinformatics Volume 21 ; 21 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; Briefings in Bioinformatics Volume 22 ; 22 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; Briefings in Bioinformatics Volume 23 ; 23 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Briefings in Bioinformatics Volume 23 ; 23 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Briefings in Bioinformatics Volume 24-25 ; 24 ; reingest2.clockss.org:8085 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Briefings in Bioinformatics Volume 25 ; 25 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Briefings in Bioinformatics Volume 26 ; 26 ; >
@@ -3255,7 +3255,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; British Journal of Surgery Volume 106 ; 106 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; British Journal of Surgery Volume 107 ; 107 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2021 ; 2021 ; British Journal of Surgery Volume 108 ; 108 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; British Journal of Surgery Volume 109 ; 109 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; British Journal of Surgery Volume 109 ; 109 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2023 ; 2023 ; British Journal of Surgery Volume 110 ; 110 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2024 ; 2024 ; British Journal of Surgery Volume 111 ; 111 ; reingest4.clockss.org:8082 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; British Journal of Surgery Volume 112 ; 112 ; >
@@ -3508,7 +3508,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; CESifo Economic Studies Volume 65 ; 65 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; CESifo Economic Studies Volume 66 ; 66 ; reingest3.clockss.org:8083 >
     au < finished ; manifest ; 2021 ; 2021 ; CESifo Economic Studies Volume 67 ; 67 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; CESifo Economic Studies Volume 68 ; 68 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; CESifo Economic Studies Volume 68 ; 68 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; CESifo Economic Studies Volume 69 ; 69 ; reingest2.clockss.org:8085 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; CESifo Economic Studies Volume 69-70 ; 69-70 ; >
 
@@ -3570,7 +3570,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Cambridge Journal of Economics Volume 43 ; 43 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Cambridge Journal of Economics Volume 44 ; 44 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2021 ; 2021 ; Cambridge Journal of Economics Volume 45 ; 45 ; reingest1.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Cambridge Journal of Economics Volume 46 ; 46 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Cambridge Journal of Economics Volume 46 ; 46 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Cambridge Journal of Economics Volume 47 ; 47 ; reingest3.clockss.org:8083 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Cambridge Journal of Economics Volume 48 ; 48 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Cambridge Journal of Economics Volume 49 ; 49 ; >
@@ -3696,7 +3696,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Carcinogenesis Volume 40 ; 40 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Carcinogenesis Volume 41 ; 41 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Carcinogenesis Volume 42 ; 42 ; reingest3.clockss.org:8083 >
-    au < frozen ; exists ; 2022 ; 2022 ; Carcinogenesis Volume 43 ; 43 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Carcinogenesis Volume 43 ; 43 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2023 ; 2023 ; Carcinogenesis Volume 44 ; 44 ; reingest4.clockss.org:8082 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Carcinogenesis Volume 45 ; 45 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Carcinogenesis Volume 46 ; 46 ; >
@@ -3818,7 +3818,7 @@
     au < finished ; crawling ; 2019 ; 2019 ; Cerebral Cortex Volume 29 ; 29 ; reingest2.clockss.org:8085 >
     au < finished ; manifest ; 2020 ; 2020 ; Cerebral Cortex Volume 30 ; 30 ; reingest1.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Cerebral Cortex Volume 31 ; 31 ; reingest2.clockss.org:8085 >
-    au < frozen ; exists ; 2022 ; 2022 ; Cerebral Cortex Volume 32 ; 32 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Cerebral Cortex Volume 32 ; 32 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Cerebral Cortex Volume 33 ; 33 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2024 ; 2024 ; Cerebral Cortex Volume 34 ; 34 ; reingest1.clockss.org:8082 >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Cerebral Cortex Volume 35 ; 35 ; >
@@ -4015,7 +4015,7 @@
     au < finished ; manifest ; 2019 ; 2019 ; Chinese Journal of International Law Volume 18 ; 18 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2020 ; 2020 ; Chinese Journal of International Law Volume 19 ; 19 ; reingest4.clockss.org:8082 >
     au < finished ; manifest ; 2021 ; 2021 ; Chinese Journal of International Law Volume 20 ; 20 ; reingest5.clockss.org:8082 >
-    au < frozen ; exists ; 2022 ; 2022 ; Chinese Journal of International Law Volume 21 ; 21 ; >
+    au < finished ; manifest ; 2022 ; 2022 ; Chinese Journal of International Law Volume 21 ; 21 ; reingest5.clockss.org:8082 >
     au < finished ; manifest ; 2023 ; 2023 ; Chinese Journal of International Law Volume 22 ; 22 ; reingest2.clockss.org:8085 >
     au < deepCrawl ; exists ; 2024 ; 2024 ; Chinese Journal of International Law Volume 23 ; 23 ; >
     au < deepCrawl ; exists ; 2025 ; 2025 ; Chinese Journal of International Law Volume 24 ; 24 ; >
