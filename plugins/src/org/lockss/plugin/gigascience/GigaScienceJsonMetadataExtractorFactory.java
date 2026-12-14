@@ -78,7 +78,7 @@ public class GigaScienceJsonMetadataExtractorFactory implements FileMetadataExtr
 
         static String stripBrackets(String value) {
             if (value.matches("\\[.*\\]")) {
-                return value.substring(1, value.length() - 2);
+                return value.substring(1, value.length() - 1);
             }
             return value;
         }
@@ -93,24 +93,24 @@ public class GigaScienceJsonMetadataExtractorFactory implements FileMetadataExtr
                 String pathPrefix = currentPath.isEmpty() ? "" : currentPath + ".";
 
                 while (iter.hasNext()) {
-                Map.Entry<String, JsonNode> entry = iter.next();
-                processKeys(pathPrefix + entry.getKey(), entry.getValue(), map, suffix);
+                    Map.Entry<String, JsonNode> entry = iter.next();
+                    processKeys(pathPrefix + entry.getKey(), entry.getValue(), map, suffix);
                 }
             } else if (jsonNode.isArray()) {
                 ArrayNode arrayNode = (ArrayNode) jsonNode;
 
                 for (int i = 0; i < arrayNode.size(); i++) {
-                processKeys(currentPath, arrayNode.get(i), map, suffix);
+                    processKeys(currentPath, arrayNode.get(i), map, suffix);
                 }
 
             } else if (jsonNode.isValueNode()) {
                 ValueNode valueNode = (ValueNode) jsonNode;
                 if (map.containsKey(currentPath)) {
-                String oldValues = stripBrackets(map.get(currentPath));
-                map.put(
+                    String oldValues = stripBrackets(map.get(currentPath));
+                    map.put(
                         currentPath,
                         "[" + oldValues + ", " + valueNode.asText() + "]"
-                );
+                    );
                 } else {
                 map.put(currentPath, valueNode.asText());
                 }
