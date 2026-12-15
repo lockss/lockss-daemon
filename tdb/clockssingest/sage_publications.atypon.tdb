@@ -2087,7 +2087,7 @@
       #continues = 1082-5207
 
       au < frozen ; exists ; 2000 ; American Journal of Alzheimer's Disease and Other Dementias Volume 15 issue 5-6 ; 15 ; ajae ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2001 ; American Journal of Alzheimer's Disease and Other Dementias Volume 16 ; 16 ; ajae ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2001 ; American Journal of Alzheimer's Disease and Other Dementias Volume 16 ; 16 ; ajae ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2002 ; American Journal of Alzheimer's Disease and Other Dementias Volume 17 ; 17 ; ajae ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2003 ; American Journal of Alzheimer's Disease and Other Dementias Volume 18 ; 18 ; ajae ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
       au < finished ; manifest ; 2004 ; American Journal of Alzheimer's Disease and Other Dementias Volume 19 ; 19 ; ajae ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
@@ -11490,7 +11490,7 @@
       au < frozen ; exists ; 2023 ; Computability Volume 12 ; 12 ; coea ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; Computability Volume 13 ; 13 ; coea ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Computability Volume 14 ; 14 ; coea ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Computability Volume 15 ; 15 ; coea ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Computability Volume 15 ; 15 ; coea ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -19475,7 +19475,7 @@
        au < ready ; exists ; 2023 ; FPSAM Video Journal Volume 1 ; 1 ; fvja ; https://journals.sagepub.com/ ; >
        au < manifest ; exists ; 2024 ; FPSAM Video Journal Volume 2 ; 2 ; fvja ; https://journals.sagepub.com/ ; >
        au < manifest ; exists ; 2025 ; FPSAM Video Journal Volume 3 ; 3 ; fvja ; https://journals.sagepub.com/ ; >
-       au < ready ; exists ; 2026 ; FPSAM Video Journal Volume 4 ; 4 ; fvja ; https://journals.sagepub.com/ ; >
+       au < crawling ; exists ; 2026 ; FPSAM Video Journal Volume 4 ; 4 ; fvja ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -28532,7 +28532,7 @@
       au < frozen ; exists ; 2023 ; Isokinetics and Exercise Science Volume 31 ; 31 ; isoa ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; Isokinetics and Exercise Science Volume 32 ; 32 ; isoa ; https://journals.sagepub.com/ ; reingest4.clockss.org:8082 >
       au < deepCrawl ; exists ; 2025 ; Isokinetics and Exercise Science Volume 33 ; 33 ; isoa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Isokinetics and Exercise Science Volume 34 ; 34 ; isoa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Isokinetics and Exercise Science Volume 34 ; 34 ; isoa ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -29883,7 +29883,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Bioactive and Compatible Polymers Volume 38 ; 38 ; jbca ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Bioactive and Compatible Polymers Volume 39 ; 39 ; jbca ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Bioactive and Compatible Polymers Volume 40 ; 40 ; jbca ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Bioactive and Compatible Polymers Volume 41 ; 41 ; jbca ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Bioactive and Compatible Polymers Volume 41 ; 41 ; jbca ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -34019,7 +34019,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of European Studies Volume 53 ; 53 ; jesa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of European Studies Volume 54 ; 54 ; jesa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of European Studies Volume 55 ; 55 ; jesa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of European Studies Volume 56 ; 56 ; jesa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of European Studies Volume 56 ; 56 ; jesa ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -36153,7 +36153,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Intellectual Disabilities Volume 27 ; 27 ; jldc ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Intellectual Disabilities Volume 28 ; 28 ; jldc ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Intellectual Disabilities Volume 29 ; 29 ; jldc ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Intellectual Disabilities Volume 30 ; 30 ; jldc ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Intellectual Disabilities Volume 30 ; 30 ; jldc ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -39278,7 +39278,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Planning History Volume 22 ; 22 ; jpha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Planning History Volume 23 ; 23 ; jpha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Planning History Volume 24 ; 24 ; jpha ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Planning History Volume 25 ; 25 ; jpha ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Planning History Volume 25 ; 25 ; jpha ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -39914,7 +39914,7 @@
       au < deepCrawl ; exists ; 2023 ; Journal of Reinforced Plastics and Composites Volume 42 ; 42 ; jrpa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Journal of Reinforced Plastics and Composites Volume 43 ; 43 ; jrpa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Journal of Reinforced Plastics and Composites Volume 44 ; 44 ; jrpa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Journal of Reinforced Plastics and Composites Volume 45 ; 45 ; jrpa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Journal of Reinforced Plastics and Composites Volume 45 ; 45 ; jrpa ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -43730,7 +43730,7 @@
       au < deepCrawl ; exists ; 2023 ; Latin American Perspectives Volume 50 ; 50 ; lapa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Latin American Perspectives Volume 51 ; 51 ; lapa ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Latin American Perspectives Volume 52 ; 52 ; lapa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Latin American Perspectives Volume 53 ; 53 ; lapa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Latin American Perspectives Volume 53 ; 53 ; lapa ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -43764,7 +43764,7 @@
       au < deepCrawl ; exists ; 2023 ; Law, Culture and the Humanities Volume 19 ; 19 ; lcha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Law, Culture and the Humanities Volume 20 ; 20 ; lcha ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Law, Culture and the Humanities Volume 21 ; 21 ; lcha ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Law, Culture and the Humanities Volume 22 ; 22 ; lcha ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Law, Culture and the Humanities Volume 22 ; 22 ; lcha ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -49259,7 +49259,7 @@
       au < frozen ; exists ; 2023 ; Palliative Medicine Reports Volume 4 ; 4 ; pmra ; https://journals.sagepub.com/ ; >
       au < finished ; manifest ; 2024 ; Palliative Medicine Reports Volume 5 ; 5 ; pmra ; https://journals.sagepub.com/ ; reingest5.clockss.org:8082 >
       au < finished ; manifest ; 2025 ; Palliative Medicine Reports Volume 6 ; 6 ; pmra ; https://journals.sagepub.com/ ; reingest1.clockss.org:8082 >
-      au < ready ; exists ; 2026 ; Palliative Medicine Reports Volume 7 ; 7 ; pmra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Palliative Medicine Reports Volume 7 ; 7 ; pmra ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -49648,7 +49648,7 @@
       au < deepCrawl ; exists ; 2023 ; Personality and Social Psychology Review Volume 27 ; 27 ; psra ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Personality and Social Psychology Review Volume 28 ; 28 ; psra ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Personality and Social Psychology Review Volume 29 ; 29 ; psra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Personality and Social Psychology Review Volume 30 ; 30 ; psra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Personality and Social Psychology Review Volume 30 ; 30 ; psra ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -50054,7 +50054,7 @@
     au < deepCrawl ; exists ; 2023 ; Pharmacognosy Magazine Volume 19 ; 19 ; phma ; https://journals.sagepub.com/ ; >
     au < deepCrawl ; exists ; 2024 ; Pharmacognosy Magazine Volume 20 ; 20 ; phma ; https://journals.sagepub.com/ ; >
     au < deepCrawl ; exists ; 2025 ; Pharmacognosy Magazine Volume 21 ; 21 ; phma ; https://journals.sagepub.com/ ; >
-    au < ready ; exists ; 2026 ; Pharmacognosy Magazine Volume 22 ; 22 ; phma ; https://journals.sagepub.com/ ; >
+    au < crawling ; exists ; 2026 ; Pharmacognosy Magazine Volume 22 ; 22 ; phma ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -52253,7 +52253,7 @@
       au < deepCrawl ; exists ; 2023 ; Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology Volume 237 ; 237 ; pija ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology Volume 238 ; 238 ; pija ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology Volume 239 ; 239 ; pija ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology Volume 240 ; 240 ; pija ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology Volume 240 ; 240 ; pija ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -52708,7 +52708,7 @@
       au < deepCrawl ; exists ; 2023 ; Progress in Physical Geography Volume 47 ; 47 ; ppga ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2024 ; Progress in Physical Geography Volume 48 ; 48 ; ppga ; https://journals.sagepub.com/ ; >
       au < deepCrawl ; exists ; 2025 ; Progress in Physical Geography Volume 49 ; 49 ; ppga ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2026 ; Progress in Physical Geography Volume 50 ; 50 ; ppga ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2026 ; Progress in Physical Geography Volume 50 ; 50 ; ppga ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -62414,7 +62414,7 @@
       au < ready ; exists ; 2003 ; Transportation Research Record Volume 1820 ; 1820 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1821 ; 1821 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1822 ; 1822 ; trra ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2003 ; Transportation Research Record Volume 1823 ; 1823 ; trra ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2003 ; Transportation Research Record Volume 1823 ; 1823 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1824 ; 1824 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1825 ; 1825 ; trra ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2003 ; Transportation Research Record Volume 1826 ; 1826 ; trra ; https://journals.sagepub.com/ ; >
@@ -64606,7 +64606,7 @@
       au < frozen ; exists ; 2004 ; Viral Immunology Volume 17 ; 17 ; vima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2005 ; Viral Immunology Volume 18 ; 18 ; vima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2006 ; Viral Immunology Volume 19 ; 19 ; vima ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2007 ; Viral Immunology Volume 20 ; 20 ; vima ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2007 ; Viral Immunology Volume 20 ; 20 ; vima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2008 ; Viral Immunology Volume 21 ; 21 ; vima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2009 ; Viral Immunology Volume 22 ; 22 ; vima ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2010 ; Viral Immunology Volume 23 ; 23 ; vima ; https://journals.sagepub.com/ ; >
