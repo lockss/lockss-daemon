@@ -1,0 +1,50 @@
+{
+
+  publisher <
+    name = Iraqi Board for Medical Specializations ;
+    info[contract] = 2008 ;
+    info[back] = 2006 ;
+    info[tester] = 5 ;
+    info[platform] = bepress
+  >
+  provider = bepress
+
+    implicit < status ; status2 ; year ; name ; param[volume] ; hidden[proxy] >
+    plugin = org.lockss.plugin.bepress.ClockssBerkeleyElectronicPressPlugin
+
+  {
+
+    title <
+      name = Iraqi Postgraduate Medical Journal ;
+      issn = 1608-8360 ;
+      eissn = 2706-9893
+    >
+
+    param[base_url] = https://www.ipmj.org/
+    param[journal_abbr] = journal
+
+    au < expected ; exists ; 2006 ; Iraqi Postgraduate Medical Journal Volume 5 ; 5 ; >
+    au < expected ; exists ; 2007 ; Iraqi Postgraduate Medical Journal Volume 6 ; 6 ; >
+    au < expected ; exists ; 2008 ; Iraqi Postgraduate Medical Journal Volume 7 ; 7 ; >
+    au < expected ; exists ; 2009 ; Iraqi Postgraduate Medical Journal Volume 8 ; 8 ; >
+    au < expected ; exists ; 2010 ; Iraqi Postgraduate Medical Journal Volume 9 ; 9 ; >
+    au < expected ; exists ; 2011 ; Iraqi Postgraduate Medical Journal Volume 10 ; 10 ; >
+    au < expected ; exists ; 2012 ; Iraqi Postgraduate Medical Journal Volume 11 ; 11 ; >
+    au < expected ; exists ; 2013 ; Iraqi Postgraduate Medical Journal Volume 12 ; 12 ; >
+    au < expected ; exists ; 2014 ; Iraqi Postgraduate Medical Journal Volume 13 ; 13 ; >
+    au < expected ; exists ; 2015 ; Iraqi Postgraduate Medical Journal Volume 14 ; 14 ; >
+    au < expected ; exists ; 2016 ; Iraqi Postgraduate Medical Journal Volume 15 ; 15 ; >
+    au < expected ; exists ; 2017 ; Iraqi Postgraduate Medical Journal Volume 16 ; 16 ; >
+    au < expected ; exists ; 2018 ; Iraqi Postgraduate Medical Journal Volume 17 ; 17 ; >
+    au < expected ; exists ; 2019 ; Iraqi Postgraduate Medical Journal Volume 18 ; 18 ; >
+    au < expected ; exists ; 2020 ; Iraqi Postgraduate Medical Journal Volume 19 ; 19 ; >
+    au < expected ; exists ; 2021 ; Iraqi Postgraduate Medical Journal Volume 20 ; 20 ; >
+    au < expected ; exists ; 2022 ; Iraqi Postgraduate Medical Journal Volume 21 ; 21 ; >
+    au < expected ; exists ; 2023 ; Iraqi Postgraduate Medical Journal Volume 22 ; 22 ; >
+    au < expected ; exists ; 2024 ; Iraqi Postgraduate Medical Journal Volume 23 ; 23 ; >
+    au < expected ; exists ; 2025 ; Iraqi Postgraduate Medical Journal Volume 24 ; 24 ; >
+    au < expected ; exists ; 2026 ; Iraqi Postgraduate Medical Journal Volume 25 ; 25 ; >
+
+  }
+
+}
