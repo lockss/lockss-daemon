@@ -1,0 +1,34 @@
+{
+
+  publisher <
+    name = Mansoura University, Faculty of Dentistry ;
+    info[contract] = 2008 ;
+    info[back] = 2022 ;
+    info[tester] = 5 ;
+    info[platform] = bepress
+  >
+  provider = bepress
+
+    implicit < status ; status2 ; year ; name ; param[volume] ; hidden[proxy] >
+    plugin = org.lockss.plugin.bepress.ClockssBerkeleyElectronicPressPlugin
+
+  {
+
+    title <
+      name = Mansoura Journal of Dentistry ;
+      issn = 2735-4172 ;
+      eissn = 2812-5479
+    >
+
+    param[base_url] = https://www.mansjdent.com/
+    param[journal_abbr] = home
+
+    au < manifest ; exists ; 2022 ; Mansoura Journal of Dentistry Volume 9 ; 9 ; >
+    au < manifest ; exists ; 2023 ; Mansoura Journal of Dentistry Volume 10 ; 10 ; >
+    au < manifest ; exists ; 2024 ; Mansoura Journal of Dentistry Volume 11 ; 11 ; >
+    au < manifest ; exists ; 2025 ; Mansoura Journal of Dentistry Volume 12 ; 12 ; >
+    au < manifest ; exists ; 2026 ; Mansoura Journal of Dentistry Volume 13 ; 13 ; >
+
+  }
+
+}
