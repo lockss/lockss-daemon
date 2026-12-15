@@ -10,7 +10,7 @@
     </entry>
     <entry>
         <string>plugin_version</string>
-        <string>50</string>
+        <string>51</string>
     </entry>
     <entry>
         <string>plugin_name</string>
@@ -147,6 +147,10 @@
             Themes/Client/app/img/favicons/manifest.json
             -->
             <string>2,"^https?://(trs\.silverchair-cdn\.com)/Themes/Client/app/img/favicons/.*"</string>
+            <!--Exclude this particular jpg based on publisher's request
+            https://aacr.silverchair-cdn.com/aacr/content_public/journal/cancerres/61/13/canres_61_13_1122/2/canzajchosuppfig1.jpg
+            -->
+            <string>2,"^https?://aacr\.silverchair-cdn\.com/aacr/content_public/journal/cancerres/61/13/canres_61_13_1122/2/canzajchosuppfig1\.jpg"</string>
             <!--This is Video API call entry point: https?://movie-usa.glencoesoftware.com/metadata/
                 For example: http://movie-usa.glencoesoftware.com/metadata/10.1083/jcb.202111095
             -->
@@ -306,7 +310,12 @@
     <entry>
         <string>plugin_cache_result_list</string>
         <list>
-            <string>org.lockss.plugin.ContentValidationException=org.lockss.plugin.silverchair.BaseScHtmlHttpResponseHandler</string>
+            <string>org.lockss.plugin.ContentValidationException=org.lockss.plugin.silverchair.SilverchairCommonThemeHttpResponseHandler</string>
+            <!-- Route 403 to the handler so that URLs ending in
+                 /Themes/Client/app/img/split-view_figures-tables.svg
+                 (e.g. https://aap2.silverchair-cdn.com/Themes/Client/app/img/split-view_figures-tables.svg)
+                 are non-fatal instead of aborting the crawl -->
+            <string>403=org.lockss.plugin.silverchair.SilverchairCommonThemeHttpResponseHandler</string>
         </list>
     </entry>
     <entry>
