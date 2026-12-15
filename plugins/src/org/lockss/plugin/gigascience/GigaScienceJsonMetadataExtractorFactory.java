@@ -34,6 +34,7 @@ package org.lockss.plugin.gigascience;
 import org.lockss.daemon.PluginException;
 import org.lockss.extractor.*;
 import org.lockss.plugin.CachedUrl;
+import org.lockss.plugin.AuUtil;
 
 import java.io.IOException;
 import java.io.Reader;
@@ -45,6 +46,7 @@ import java.util.Map;
 
 import org.apache.commons.collections.MultiMap;
 import org.apache.commons.collections.map.MultiValueMap;
+import org.apache.commons.io.FilenameUtils;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
@@ -143,10 +145,39 @@ public class GigaScienceJsonMetadataExtractorFactory implements FileMetadataExtr
 
                 am.putRaw(key, value);
             }
+            
+            am.put(MetadataField.FIELD_ARTICLE_TYPE, MetadataField.ARTICLE_TYPE_FILE);
+            am.put(MetadataField.FIELD_PUBLICATION_TYPE, MetadataField.PUBLICATION_TYPE_FILE);
 
+            Map<String, String> FILE_MAP = new HashMap<String,String>();
+
+            //default is "file"
+            FILE_MAP.put("FileType", MetadataField.ARTICLE_TYPE_FILE);
+            // default is base filename
+            FILE_MAP.put("FileIdentifier", getFileIdentifier(cu));
+            FILE_MAP.put("FileSizeBytes", getFileSize(cu));
+            FILE_MAP.put("FileMime", getFileMime(cu));
+            am.putRaw(MetadataField.FIELD_MD_MAP.getKey(), FILE_MAP);
+            
             am.cook(jsonPathToMetadataField);
 
             emitter.emitMetadata(cu, am);
+        }
+
+        protected String getFileIdentifier(CachedUrl cu) {
+            return FilenameUtils.getBaseName(cu.getUrl());
+        }
+
+        protected String getFileSize(CachedUrl cu) {
+            long content_size = cu.getContentSize();
+            return Long.toString(content_size);
+        }
+        
+        protected String getFileMime(CachedUrl cu) {
+            String content_mime = cu.getContentType();
+            // needed after the getContentType
+            AuUtil.safeRelease(cu);
+            return content_mime;
         }
     }
 }
