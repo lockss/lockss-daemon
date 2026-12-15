@@ -8,7 +8,7 @@
     info[contract] = 2024 ;
     info[back] = 2015 ;
     info[tester] = 8 ;
-    comment[platform] = Fulcrum
+    info[platform] = Fulcrum
   >
   provider = Lived Places Publishing
   plugin = org.lockss.plugin.michigan.ClockssUMichFulcrumBooksPlugin

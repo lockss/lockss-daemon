@@ -4,7 +4,8 @@
     name = Resilience Alliance ;
     info[contract] = 2020 ;
     info[back] = 1997 ;
-    info[tester] = 8
+    info[tester] = 8 ;
+    info[platform] = Custom
   >
 
   plugin = org.lockss.plugin.resiliencealliance.ClockssResilienceAlliancePlugin
