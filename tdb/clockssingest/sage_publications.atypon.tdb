@@ -29,7 +29,7 @@
        au < ready ; exists ; 2014 ; 3D Printing and Additive Manufacturing Volume 1 ; 1 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2015 ; 3D Printing and Additive Manufacturing Volume 2 ; 2 ; tdpa ; https://journals.sagepub.com/ ; >
        au < frozen ; exists ; 2016 ; 3D Printing and Additive Manufacturing Volume 3 ; 3 ; tdpa ; https://journals.sagepub.com/ ; >
-       au < ready ; exists ; 2017 ; 3D Printing and Additive Manufacturing Volume 4 ; 4 ; tdpa ; https://journals.sagepub.com/ ; >
+       au < crawling ; exists ; 2017 ; 3D Printing and Additive Manufacturing Volume 4 ; 4 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2018 ; 3D Printing and Additive Manufacturing Volume 5 ; 5 ; tdpa ; https://journals.sagepub.com/ ; >
        au < ready ; exists ; 2019 ; 3D Printing and Additive Manufacturing Volume 6 ; 6 ; tdpa ; https://journals.sagepub.com/ ; >
        au < frozen ; exists ; 2020 ; 3D Printing and Additive Manufacturing Volume 7 ; 7 ; tdpa ; https://journals.sagepub.com/ ; >
@@ -124,7 +124,7 @@
 
       au < frozen ; exists ; 1970 ; Abstracts in Anthropology Volume 1 ; 1 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1971 ; Abstracts in Anthropology Volume 2 ; 2 ; aaxa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1972 ; Abstracts in Anthropology Volume 3 ; 3 ; aaxa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1972 ; Abstracts in Anthropology Volume 3 ; 3 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1973 ; Abstracts in Anthropology Volume 4 ; 4 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1974 ; Abstracts in Anthropology Volume 5 ; 5 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1975 ; Abstracts in Anthropology Volume 6 ; 6 ; aaxa ; https://journals.sagepub.com/ ; >
@@ -151,7 +151,7 @@
       au < frozen ; exists ; 1993 ; Abstracts in Anthropology Volume 27 ; 27 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1994 ; Abstracts in Anthropology Volume 28 ; 28 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1994 ; Abstracts in Anthropology Volume 29 ; 29 ; aaxa ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1995 ; Abstracts in Anthropology Volume 30 ; 30 ; aaxa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1995 ; Abstracts in Anthropology Volume 30 ; 30 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1995 ; Abstracts in Anthropology Volume 31 ; 31 ; aaxa ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1996 ; Abstracts in Anthropology Volume 32 ; 32 ; aaxa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996 ; Abstracts in Anthropology Volume 33 ; 33 ; aaxa ; https://journals.sagepub.com/ ; >
@@ -277,7 +277,7 @@
       au < frozen ; exists ; 1971 ; Acta Sociologica Volume 14 ; 14 ; asja ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1972 ; Acta Sociologica Volume 15 ; 15 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1973 ; Acta Sociologica Volume 16 ; 16 ; asja ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1974 ; Acta Sociologica Volume 17 ; 17 ; asja ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1974 ; Acta Sociologica Volume 17 ; 17 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1975 ; Acta Sociologica Volume 18 ; 18 ; asja ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1976 ; Acta Sociologica Volume 19 ; 19 ; asja ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1977 ; Acta Sociologica Volume 20 ; 20 ; asja ; https://journals.sagepub.com/ ; >
@@ -642,11 +642,11 @@
       #contines = 0021-9932
 
       au < frozen ; exists ; 1974-1975 ; Administration & Society Volume 6 ; 6 ; aasb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1975-1976 ; Administration & Society Volume 7 ; 7 ; aasb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1975-1976 ; Administration & Society Volume 7 ; 7 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1976-1977 ; Administration & Society Volume 8 ; 8 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1977-1978 ; Administration & Society Volume 9 ; 9 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1978-1979 ; Administration & Society Volume 10 ; 10 ; aasb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1979-1980 ; Administration & Society Volume 11 ; 11 ; aasb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1979-1980 ; Administration & Society Volume 11 ; 11 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1980-1981 ; Administration & Society Volume 12 ; 12 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1981-1982 ; Administration & Society Volume 13 ; 13 ; aasb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1982-1983 ; Administration & Society Volume 14 ; 14 ; aasb ; https://journals.sagepub.com/ ; >
@@ -1483,7 +1483,7 @@
       au < frozen ; exists ; 1991 ; AIDS Research and Human Retroviruses Volume 7 ; 7 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1992 ; AIDS Research and Human Retroviruses Volume 8 ; 8 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1993 ; AIDS Research and Human Retroviruses Volume 9 ; 9 ; aida ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1994 ; AIDS Research and Human Retroviruses Volume 10 ; 10 ; aida ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1994 ; AIDS Research and Human Retroviruses Volume 10 ; 10 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1995 ; AIDS Research and Human Retroviruses Volume 11 ; 11 ; aida ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996 ; AIDS Research and Human Retroviruses Volume 12 ; 12 ; aida ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1997 ; AIDS Research and Human Retroviruses Volume 13 ; 13 ; aida ; https://journals.sagepub.com/ ; >
@@ -1527,7 +1527,7 @@
     >
       #param[base_url] = http://ala.sagepub.com/
 
-      au < ready ; exists ; 1989 ; Alexandria Volume 1 ; 1 ; alaa ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1989 ; Alexandria Volume 1 ; 1 ; alaa ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1990 ; Alexandria Volume 2 ; 2 ; alaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1991 ; Alexandria Volume 3 ; 3 ; alaa ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1992 ; Alexandria Volume 4 ; 4 ; alaa ; https://journals.sagepub.com/ ; >
@@ -1826,7 +1826,7 @@
       au < frozen ; exists ; 1986-1987 ; American Behavioral Scientist Volume 30 ; 30 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1987-1988 ; American Behavioral Scientist Volume 31 ; 31 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1988-1989 ; American Behavioral Scientist Volume 32 ; 32 ; absb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1989-1990 ; American Behavioral Scientist Volume 33 ; 33 ; absb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1989-1990 ; American Behavioral Scientist Volume 33 ; 33 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1990-1991 ; American Behavioral Scientist Volume 34 ; 34 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1991-1992 ; American Behavioral Scientist Volume 35 ; 35 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1992-1993 ; American Behavioral Scientist Volume 36 ; 36 ; absb ; https://journals.sagepub.com/ ; >
@@ -1834,7 +1834,7 @@
       au < frozen ; exists ; 1994-1995 ; American Behavioral Scientist Volume 38 ; 38 ; absb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1995-1996 ; American Behavioral Scientist Volume 39 ; 39 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1996-1997 ; American Behavioral Scientist Volume 40 ; 40 ; absb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1997-1998 ; American Behavioral Scientist Volume 41 ; 41 ; absb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1997-1998 ; American Behavioral Scientist Volume 41 ; 41 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1998-1999 ; American Behavioral Scientist Volume 42 ; 42 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1999-2000 ; American Behavioral Scientist Volume 43 ; 43 ; absb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2000-2001 ; American Behavioral Scientist Volume 44 ; 44 ; absb ; https://journals.sagepub.com/ ; >
@@ -1887,7 +1887,7 @@
       au < frozen ; exists ; 1968 ; The American Economist Volume 12 ; 12 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1969 ; The American Economist Volume 13 ; 13 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1970 ; The American Economist Volume 14 ; 14 ; aexb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1971 ; The American Economist Volume 15 ; 15 ; aexb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1971 ; The American Economist Volume 15 ; 15 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1972 ; The American Economist Volume 16 ; 16 ; aexb ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1973 ; The American Economist Volume 17 ; 17 ; aexb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1974 ; The American Economist Volume 18 ; 18 ; aexb ; https://journals.sagepub.com/ ; >
@@ -1959,7 +1959,7 @@
       au < ready ; exists ; 1964 ; American Educational Research Journal Volume 1 ; 1 ; aera ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1965 ; American Educational Research Journal Volume 2 ; 2 ; aera ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 1966 ; American Educational Research Journal Volume 3 ; 3 ; aera ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 1967 ; American Educational Research Journal Volume 4 ; 4 ; aera ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 1967 ; American Educational Research Journal Volume 4 ; 4 ; aera ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 1968 ; American Educational Research Journal Volume 5 ; 5 ; aera ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 1969 ; American Educational Research Journal Volume 6 ; 6 ; aera ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 1970 ; American Educational Research Journal Volume 7 ; 7 ; aera ; https://journals.sagepub.com/ ; >
@@ -6759,7 +6759,7 @@
       au < frozen ; exists ; 2013 ; Biopreservation and Biobanking Volume 11 ; 11 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2014 ; Biopreservation and Biobanking Volume 12 ; 12 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2015 ; Biopreservation and Biobanking Volume 13 ; 13 ; bpba ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2016 ; Biopreservation and Biobanking Volume 14 ; 14 ; bpba ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2016 ; Biopreservation and Biobanking Volume 14 ; 14 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2017 ; Biopreservation and Biobanking Volume 15 ; 15 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2018 ; Biopreservation and Biobanking Volume 16 ; 16 ; bpba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2019 ; Biopreservation and Biobanking Volume 17 ; 17 ; bpba ; https://journals.sagepub.com/ ; >
@@ -7118,7 +7118,7 @@
       au < frozen ; exists ; 2015 ; Breastfeeding Medicine Volume 10 ; 10 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2016 ; Breastfeeding Medicine Volume 11 ; 11 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2017 ; Breastfeeding Medicine Volume 12 ; 12 ; bfma ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2018 ; Breastfeeding Medicine Volume 13 ; 13 ; bfma ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2018 ; Breastfeeding Medicine Volume 13 ; 13 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2019 ; Breastfeeding Medicine Volume 14 ; 14 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2020 ; Breastfeeding Medicine Volume 15 ; 15 ; bfma ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2021 ; Breastfeeding Medicine Volume 16 ; 16 ; bfma ; https://journals.sagepub.com/ ; >
@@ -14211,7 +14211,7 @@
       #no longer being published.
 
       au < manifest ; exists ; 2024 ; DNA and Cell Biology Reports Volume 5 ; 5 ; dcba ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2025 ; DNA and Cell Biology Reports Volume 6 ; 6 ; dcba ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2025 ; DNA and Cell Biology Reports Volume 6 ; 6 ; dcba ; https://journals.sagepub.com/ ; >
 
   }
 
@@ -55078,7 +55078,7 @@
       au < manifest ; exists ; 2017 ; Respiratory Care Volume 62 ; 62 ; rspb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2018 ; Respiratory Care Volume 63 ; 63 ; rspb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2019 ; Respiratory Care Volume 64 ; 64 ; rspb ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2020 ; Respiratory Care Volume 65 ; 65 ; rspb ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2020 ; Respiratory Care Volume 65 ; 65 ; rspb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2021 ; Respiratory Care Volume 66 ; 66 ; rspb ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2022 ; Respiratory Care Volume 67 ; 67 ; rspb ; https://journals.sagepub.com/ ; >
       au < manifest ; exists ; 2023 ; Respiratory Care Volume 68 ; 68 ; rspb ; https://journals.sagepub.com/ ; >
@@ -61441,7 +61441,7 @@
       au < frozen ; exists ; 2013 ; Tissue Engineering Part B: Reviews Volume 19 ; 19 ; teba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2014 ; Tissue Engineering Part B: Reviews Volume 20 ; 20 ; teba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2015 ; Tissue Engineering Part B: Reviews Volume 21 ; 21 ; teba ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2016 ; Tissue Engineering Part B: Reviews Volume 22 ; 22 ; teba ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2016 ; Tissue Engineering Part B: Reviews Volume 22 ; 22 ; teba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2017 ; Tissue Engineering Part B: Reviews Volume 23 ; 23 ; teba ; https://journals.sagepub.com/ ; >
       au < ready ; exists ; 2018 ; Tissue Engineering Part B: Reviews Volume 24 ; 24 ; teba ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2019 ; Tissue Engineering Part B: Reviews Volume 25 ; 25 ; teba ; https://journals.sagepub.com/ ; >
@@ -64563,7 +64563,7 @@
       #journal_id = VLG
 
       au < frozen ; exists ; 2014 ; Violence and Gender Volume 1 ; 1 ; vlga ; https://journals.sagepub.com/ ; >
-      au < ready ; exists ; 2015 ; Violence and Gender Volume 2 ; 2 ; vlga ; https://journals.sagepub.com/ ; >
+      au < crawling ; exists ; 2015 ; Violence and Gender Volume 2 ; 2 ; vlga ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2016 ; Violence and Gender Volume 3 ; 3 ; vlga ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2017 ; Violence and Gender Volume 4 ; 4 ; vlga ; https://journals.sagepub.com/ ; >
       au < frozen ; exists ; 2018 ; Violence and Gender Volume 5 ; 5 ; vlga ; https://journals.sagepub.com/ ; >
