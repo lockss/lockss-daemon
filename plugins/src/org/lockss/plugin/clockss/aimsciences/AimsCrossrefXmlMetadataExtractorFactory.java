@@ -32,9 +32,13 @@ POSSIBILITY OF SUCH DAMAGE.
 
 package org.lockss.plugin.clockss.aimsciences;
 
+import java.io.IOException;
 import java.net.URLEncoder;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.List;
+
+import org.xml.sax.SAXException;
 
 import org.apache.commons.io.FilenameUtils;
 import org.apache.commons.lang.StringUtils;
@@ -81,13 +85,15 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
     @Override
     protected SourceXmlSchemaHelper setUpSchema(CachedUrl cu) {
       // DIAGNOSTIC: record every XML file handed to this extractor, and flag
-      // any whose filename is not crossref.xml (e.g. PorticoArchive.xml).
+      // any whose filename is not a known CrossRef deposit file. Both
+      // *crossref.xml and *PorticoArchive.xml (e.g. AMC-2020-V14-3-PorticoArchive.xml)
+      // use the CrossRef doi_batch schema.
       String url = cu.getUrl();
       String fname = FilenameUtils.getName(url);
-      if (fname == null || !fname.toLowerCase().endsWith("crossref.xml")) {
-        log.warning(DIAG + "NON-CROSSREF file sent to CrossRef extractor: " + url);
+      if (fname == null || !fname.toLowerCase().matches(".*(crossref|porticoarchive)\\.xml")) {
+        log.debug3(DIAG + "NON-CROSSREF file sent to CrossRef extractor: " + url);
       } else {
-        log.info(DIAG + "parsing " + url);
+        log.debug3(DIAG + "parsing " + url);
       }
 
       // Once you have it, just keep returning the same one. It won't change.
@@ -95,6 +101,55 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
           AimsCRPublishingHelper = new CrossRefSchemaHelper();
       }
       return AimsCRPublishingHelper;
+    }
+
+    /*
+     * Parse-failure logging. The parent's handlers log the exception but not
+     * the file, and setUpSchema() above is only reached AFTER the document
+     * tree is built, so a file that fails to parse never logs "parsing <url>".
+     * These overrides add the file URL. Kept at siteWarning (same level the
+     * parent already uses) so a broken file is visible without debug3.
+     */
+    @Override
+    protected void handleSAXException(CachedUrl cu, Emitter emitter, SAXException ex) {
+      log.siteWarning(DIAG + "PARSE FAILED (SAX) for " + cu.getUrl(), ex);
+    }
+
+    @Override
+    protected void handleIOException(CachedUrl cu, Emitter emitter, IOException ex) {
+      log.siteWarning(DIAG + "PARSE FAILED (IO) for " + cu.getUrl(), ex);
+    }
+
+    /*
+     * Called once per XML file after a successful parse, with every record
+     * found. Logs files that parsed but matched no
+     * /doi_batch/body/journal/journal_article records.
+     */
+    @Override
+    protected Collection<ArticleMetadata> modifyAMList(SourceXmlSchemaHelper helper,
+        CachedUrl cu, List<ArticleMetadata> allAMs) {
+      int n = (allAMs == null) ? 0 : allAMs.size();
+      if (n == 0) {
+        log.debug3(DIAG + "0 records extracted from " + cu.getUrl());
+      } else {
+        log.debug3(DIAG + n + " records extracted from " + cu.getUrl());
+      }
+      return super.modifyAMList(helper, cu, allAMs);
+    }
+
+    /*
+     * Logs records that are dropped because none of the candidate PDF names
+     * exist in the AU (the parent only logs this without file or DOI).
+     */
+    @Override
+    protected boolean preEmitCheck(SourceXmlSchemaHelper helper,
+        CachedUrl cu, ArticleMetadata thisAM) {
+      boolean found = super.preEmitCheck(helper, cu, thisAM);
+      if (!found) {
+        log.debug3(DIAG + "no PDF found, record dropped | xml=" + cu.getUrl()
+            + " | doi=" + thisAM.getRaw(helper.getFilenameXPathKey()));
+      }
+      return found;
     }
 
 
@@ -134,7 +189,7 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
       // is missing the values, then continue instead of killing the reindex.
       if (pubJID == null || doiValue == null || pubYear == null
           || pubIssue == null || artPage == null) {
-        log.warning(DIAG + "record with missing fields in " + cu.getUrl()
+        log.debug3(DIAG + "record with missing fields in " + cu.getUrl()
             + " | doi=" + doiValue
             + " | pub_abbrev=" + pubJID
             + " | pub_year=" + pubYear
@@ -171,7 +226,7 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
 
       // 2018-style names need the journal abbreviation; skip them if absent
       if (pubJID == null) {
-        log.warning(DIAG + "no pub_abbrev, only 2017-style PDF names tried for doi="
+        log.debug3(DIAG + "no pub_abbrev, only 2017-style PDF names tried for doi="
             + doiValue + " in " + cu.getUrl() + " -> " + pdfName + " , " + altName);
         return returnList;
       }
@@ -184,16 +239,17 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
       String name2018Alt3WithDoi = cuBase + doiFirst + "/" + pubJIDAlt + "." + pubYear + "." + pubIssue + "." + artPage + "/paper.pdf";
       String name2018Alt3WithDoi2 = cuBase + doiFirst + "/" + pubJIDAlt2 + "." + pubYear + "." + pubIssue + "." + artPage + "/paper.pdf";
 
-      String name2018 = cuBase + "/" + pubJID + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
-      String name2018Alt = cuBase + "/" + pubJIDAlt + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
-      String name2018AltUpper = cuBase + "/" + pubJIDAlt2 + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
-
-      String name2018Alt2 = cuBase + "/" + pubJID + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
-      String name2018Alt3 = cuBase + "/" + pubJIDAlt + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
-      String name2018Alt3Upper = cuBase + "/" + pubJIDAlt2 + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
+      // Flat layout: PDF sits next to the XML, e.g.
+      //   AMC-2020-V14-3.zip!/AMC-2020-V14-3-PorticoArchive.xml
+      //   AMC-2020-V14-3.zip!/AMC.2020.3.397.pdf
+      // cuBase already ends in "/", so no extra separator here (the old
+      // cuBase + "/" produced "zip!//AMC...pdf").
+      String name2018 = cuBase + pubJID + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
+      String name2018Alt = cuBase + pubJIDAlt + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
+      String name2018AltUpper = cuBase + pubJIDAlt2 + "." + pubYear + "." + pubIssue + "." + artPage + ".pdf";
 
       log.debug3("looking for: " + pdfName + " or " + altName + " or " + name2018 + " or "
-              + name2018Alt + " or " + name2018Alt2 + " or " + name2018Alt3);
+              + name2018Alt + " or " + name2018AltUpper);
 
       log.debug3("adding name2018WithDoi = " + name2018WithDoi + ", name2018Alt2WithDoi = " + name2018Alt2WithDoi);
 
@@ -207,9 +263,6 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
       returnList.add(name2018);
       returnList.add(name2018Alt);
       returnList.add(name2018AltUpper);
-      returnList.add(name2018Alt2);
-      returnList.add(name2018Alt3);
-      returnList.add(name2018Alt3Upper);
 
 
       return returnList;
@@ -232,7 +285,7 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
 
       // DIAGNOSTIC: guard against the next NPE in this method
       if (originalUrl == null) {
-        log.warning(DIAG + "null access_url for record in " + cu.getUrl()
+        log.debug3(DIAG + "null access_url for record in " + cu.getUrl()
             + " | doi=" + thisAM.get(MetadataField.FIELD_DOI));
         return;
       }
@@ -242,7 +295,7 @@ public class AimsCrossrefXmlMetadataExtractorFactory extends SourceXmlMetadataEx
         String article_title = thisAM.get(MetadataField.FIELD_ARTICLE_TITLE);
 
         if (article_title == null) {
-          log.warning(DIAG + "MINE record with no article title in " + cu.getUrl()
+          log.debug3(DIAG + "MINE record with no article title in " + cu.getUrl()
               + " | access_url=" + originalUrl);
           return;
         }
