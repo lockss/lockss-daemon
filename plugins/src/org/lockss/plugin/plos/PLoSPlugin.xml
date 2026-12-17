@@ -44,7 +44,7 @@ POSSIBILITY OF SUCH DAMAGE.
   </entry>
   <entry>
     <string>plugin_version</string>
-    <string>6</string>
+    <string>7</string>
   </entry>
   <entry>
     <string>plugin_feature_version_map</string>
@@ -182,6 +182,12 @@ POSSIBILITY OF SUCH DAMAGE.
         <string>"%s%s/lockss-manifest/vol_%d", base_url, journal_id, year</string>
       </entry>
     </map>
+  </entry>
+  <entry>
+    <string>plugin_cache_result_list</string>
+    <list>
+      <string>500=org.lockss.plugin.plos.PLoSHttpResponseHandler</string>
+    </list>
   </entry>
   <entry>
     <string>au_permitted_host_pattern</string>
