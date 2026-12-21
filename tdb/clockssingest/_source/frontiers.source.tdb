@@ -20,7 +20,7 @@
       {
         param[base_url] = https://clockss-ingest.lockss.org/sourcefiles/frontiersjats-released/
 
-        au < readySource ; frozen ; 2025 ; Frontiers Journals JATS Source Content 2025_01 ; 2025_01 >
+        au < readySource ; finished ; 2025 ; Frontiers Journals JATS Source Content 2025_01 ; 2025_01 >
         au < readySource ; crawling ; 2026 ; Frontiers Journals JATS Source Content 2026_01 ; 2026_01 >
         au < readySource ; crawling ; 2026 ; Frontiers Journals JATS Source Content 2026_02 ; 2026_02 >
         au < readySource ; crawling ; 2026 ; Frontiers Journals JATS Source Content 2026_03 ; 2026_03 >
