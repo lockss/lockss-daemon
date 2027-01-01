@@ -108,6 +108,11 @@
       au < readySource ; crawling ; 2026 ; Wiley Source Content 2026_04 ; 2026_04 >
       au < readySource ; crawling ; 2026 ; Wiley Source Content 2026_05 ; 2026_05 >
       au < readySource ; crawling ; 2026 ; Wiley Source Content 2026_06 ; 2026_06 >
+      au < expected ; exists ; 2026 ; Wiley Source Content 2026_07 ; 2026_07 >
+
+      au < expected ; exists ; 2027 ; Wiley Source Content 2027_01 ; 2027_01 >
+      au < expected ; exists ; 2027 ; Wiley Source Content 2027_02 ; 2027_02 >
+      au < expected ; exists ; 2027 ; Wiley Source Content 2027_03 ; 2027_03 >
 
       }
     }

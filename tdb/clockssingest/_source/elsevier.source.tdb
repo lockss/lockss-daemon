@@ -439,6 +439,11 @@
         au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_83 ; 2026_83 >
         au < readySource ; crawling ; 2026 ; Elsevier Source Content 2026_84 ; 2026_84 >
         au < expected ; exists ; 2026 ; Elsevier Source Content 2026_85 ; 2026_85 >
+        au < expected ; exists ; 2026 ; Elsevier Source Content 2026_86 ; 2026_86 >
+        au < expected ; exists ; 2026 ; Elsevier Source Content 2026_87 ; 2026_87 >
+        au < expected ; exists ; 2026 ; Elsevier Source Content 2026_88 ; 2026_88 >
+        au < expected ; exists ; 2026 ; Elsevier Source Content 2026_89 ; 2026_89 >
+        au < expected ; exists ; 2026 ; Elsevier Source Content 2026_90 ; 2026_90 >
 
         au < expected ; exists ; 2027 ; Elsevier Source Content 2027_01 ; 2027_01 >
         au < expected ; exists ; 2027 ; Elsevier Source Content 2027_02 ; 2027_02 >
